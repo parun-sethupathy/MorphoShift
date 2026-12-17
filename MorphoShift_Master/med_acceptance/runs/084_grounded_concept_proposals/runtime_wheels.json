@@ -1,0 +1,29 @@
+{
+  "transformers": {
+    "filename": "transformers-4.57.3-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/6a/6b/2f416568b3c4c91c96e5a365d164f8a4a4a88030aa8ab4644181fdadce97/transformers-4.57.3-py3-none-any.whl",
+    "digests": {
+      "blake2b_256": "6a6b2f416568b3c4c91c96e5a365d164f8a4a4a88030aa8ab4644181fdadce97",
+      "md5": "39153e110cfec1f8d2ca4868b52a3807",
+      "sha256": "c77d353a4851b1880191603d36acb313411d3577f6e2897814f333841f7003f4"
+    }
+  },
+  "huggingface-hub": {
+    "filename": "huggingface_hub-0.36.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/cb/bd/1a875e0d592d447cbc02805fd3fe0f497714d6a2583f59d14fa9ebad96eb/huggingface_hub-0.36.0-py3-none-any.whl",
+    "digests": {
+      "blake2b_256": "cbbd1a875e0d592d447cbc02805fd3fe0f497714d6a2583f59d14fa9ebad96eb",
+      "md5": "e2de45511656bb70cae855a561077f0c",
+      "sha256": "7bcc9ad17d5b3f07b57c78e79d527102d08313caa278a641993acddcb894548d"
+    }
+  },
+  "tokenizers": {
+    "filename": "tokenizers-0.22.2-cp39-abi3-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/65/71/0670843133a43d43070abeb1949abfdef12a86d490bea9cd9e18e37c5ff7/tokenizers-0.22.2-cp39-abi3-win_amd64.whl",
+    "digests": {
+      "blake2b_256": "65710670843133a43d43070abeb1949abfdef12a86d490bea9cd9e18e37c5ff7",
+      "md5": "e9982454914dc3e7000d750e2932627d",
+      "sha256": "c9ea31edff2968b44a88f97d784c2f16dc0729b8b143ed004699ebca91f05c48"
+    }
+  }
+}

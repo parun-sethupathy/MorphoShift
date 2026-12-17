@@ -1,0 +1,57 @@
+{
+ "3_layer": {
+  "T_finite_positive": true,
+  "alpha": 200.0,
+  "grid_in_sample_for_layer": [
+   {
+    "alpha": 0.0,
+    "macro_f1": 94.85426866395647
+   },
+   {
+    "alpha": 25.0,
+    "macro_f1": 94.88877465563841
+   },
+   {
+    "alpha": 50.0,
+    "macro_f1": 94.90385447928352
+   },
+   {
+    "alpha": 100.0,
+    "macro_f1": 94.9264217916126
+   },
+   {
+    "alpha": 200.0,
+    "macro_f1": 94.95088582730189
+   },
+   {
+    "alpha": 400.0,
+    "macro_f1": 94.94478272106265
+   },
+   {
+    "alpha": 800.0,
+    "macro_f1": 94.90989088179568
+   },
+   {
+    "alpha": "inf",
+    "macro_f1": 94.37775268238425
+   }
+  ],
+  "fit_score": 94.95088582730189,
+  "rescored_from_json": 94.95088582730189,
+  "abs_diff": 0.0,
+  "nll_before": 0.18014659250349296,
+  "nll_after": 0.1386634255303457
+ },
+ "2_run122_hashes": {
+  "n_files": 46,
+  "n_inputs": 21,
+  "mismatches": []
+ },
+ "2_stored_model_path": {
+  "v3_in_sample_macro_f1": 96.47637581281522,
+  "run122_recorded": 96.47637581281522,
+  "abs_diff": 0.0,
+  "v3_2_in_sample_macro_f1_sanity_only": 96.62852503724704,
+  "crops_changed_v3_to_v3_2_in_sample": 853
+ }
+}

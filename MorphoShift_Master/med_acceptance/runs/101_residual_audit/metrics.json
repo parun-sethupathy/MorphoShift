@@ -1,0 +1,730 @@
+{
+ "run": "101_residual_audit",
+ "status": "exploratory, development-only",
+ "amendment": "AMENDMENT.md",
+ "m1_residual_share": {
+  "mean": 0.0709,
+  "p05": 0.0343,
+  "p50": 0.0653,
+  "p95": 0.1256,
+  "p99": 0.1552,
+  "max": 0.2249,
+  "share_of_crops_above_10pct": 0.1517,
+  "by_true_class": {
+   "Asterionellopsis_cf._glacialis": 0.0771,
+   "Centric_diatoms": 0.0455,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.0772,
+   "Chaetoceros_spp": 0.0884,
+   "Cryptophyceae": 0.061,
+   "Haslea_silbo": 0.0513,
+   "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.0728,
+   "Leptocylindrus_spp": 0.0605,
+   "Proboscia_spp._Rhizosolenia_spp": 0.0729,
+   "Prorocentrum_redfieldii": 0.0644,
+   "Pyramimonas_spp": 0.0622,
+   "Scrippsiella_acuminata_like": 0.0482,
+   "Tenuicylindrus_belgicus": 0.0598,
+   "Thalassionema_spp": 0.0654,
+   "Thalassiosira_gravida": 0.074
+  },
+  "by_predicted_class": {
+   "Asterionellopsis_cf._glacialis": 0.0773,
+   "Centric_diatoms": 0.045,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.0787,
+   "Chaetoceros_spp": 0.0895,
+   "Cryptophyceae": 0.0611,
+   "Haslea_silbo": 0.0513,
+   "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.0733,
+   "Leptocylindrus_spp": 0.0606,
+   "Proboscia_spp._Rhizosolenia_spp": 0.0726,
+   "Prorocentrum_redfieldii": 0.0648,
+   "Pyramimonas_spp": 0.0623,
+   "Scrippsiella_acuminata_like": 0.0475,
+   "Tenuicylindrus_belgicus": 0.0588,
+   "Thalassionema_spp": 0.066,
+   "Thalassiosira_gravida": 0.0745
+  },
+  "residual_terms": [
+   "residual_0",
+   "residual_1",
+   "residual_2",
+   "residual_3"
+  ],
+  "decisive_rate_terms_removed_pct": 5.06,
+  "decisive_rate_pcs_at_training_mean_pct": 5.39,
+  "decisive_by_true_class_terms_removed_pct": {
+   "Asterionellopsis_cf._glacialis": 5.98,
+   "Centric_diatoms": 3.37,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 8.26,
+   "Chaetoceros_spp": 9.47,
+   "Cryptophyceae": 0.23,
+   "Haslea_silbo": 0.0,
+   "Hemiaulus_hauckii_Hemiaulus_sinensis": 1.55,
+   "Leptocylindrus_spp": 6.87,
+   "Proboscia_spp._Rhizosolenia_spp": 6.21,
+   "Prorocentrum_redfieldii": 0.0,
+   "Pyramimonas_spp": 4.35,
+   "Scrippsiella_acuminata_like": 0.56,
+   "Tenuicylindrus_belgicus": 2.26,
+   "Thalassionema_spp": 1.29,
+   "Thalassiosira_gravida": 1.3
+  },
+  "f1_terms_removed": 89.87
+ },
+ "m1_rule_minor_channel": true,
+ "m2_triplet": {
+  "base_f1": 91.47,
+  "base_accuracy": 92.37,
+  "C_plus": {
+   "diff_pp": 2.05,
+   "lo_pp": 0.51,
+   "hi_pp": 4.54,
+   "fixes": 277,
+   "breaks": 155,
+   "f1": 93.52,
+   "accuracy": 93.64,
+   "accuracy_diff_pp": 1.27
+  },
+  "C_minus": {
+   "diff_pp": -65.61,
+   "lo_pp": -69.43,
+   "hi_pp": -61.99,
+   "fixes": 241,
+   "breaks": 5381,
+   "f1": 25.86,
+   "accuracy": 38.82,
+   "accuracy_diff_pp": -53.55
+  },
+  "R_minus": {
+   "diff_pp": -4.2,
+   "lo_pp": -6.46,
+   "hi_pp": -3.87,
+   "fixes": 130,
+   "breaks": 620,
+   "f1": 87.27,
+   "accuracy": 87.27,
+   "accuracy_diff_pp": -5.11
+  },
+  "R0": {
+   "diff_pp": -1.98,
+   "lo_pp": -3.27,
+   "hi_pp": -1.41,
+   "fixes": 82,
+   "breaks": 374,
+   "f1": 89.49,
+   "accuracy": 89.33,
+   "accuracy_diff_pp": -3.04
+  },
+  "C_plus_reproduces_096": {
+   "run096_pp": 2.05,
+   "here_pp": 2.05,
+   "within_0.05": true
+  },
+  "rule_named_inputs_signature": true
+ },
+ "m2_intervention_curve": {
+  "uncertainty": {
+   "k": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+   ],
+   "macro_f1": [
+    91.47,
+    92.04,
+    92.4,
+    92.79,
+    92.82,
+    93.09,
+    93.16,
+    93.42,
+    93.52
+   ],
+   "auc_f1_points": 92.777,
+   "auc_gain_over_k0": 1.307
+  },
+  "random": {
+   "k": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+   ],
+   "macro_f1": [
+    91.47,
+    91.77,
+    92.05,
+    92.46,
+    92.83,
+    93.17,
+    93.25,
+    93.52,
+    93.52
+   ],
+   "auc_f1_points": 92.693,
+   "auc_gain_over_k0": 1.223
+  },
+  "rule_uncertainty_ordering_informative": true
+ },
+ "m3_conditional_information": {
+  "n": 27385,
+  "days": 42,
+  "folds": "GroupKFold(5) over training days",
+  "nll_named46": 2.93391,
+  "nll_named_plus_residual50": 1.5092,
+  "delta_nats_per_crop": 1.42471,
+  "lo": 0.01551,
+  "hi": 3.336,
+  "delta_bits_per_crop": 2.05542,
+  "rule_residual_carries_label_info": true,
+  "leakage_probe": {
+   "nonlinear_r2": {
+    "Area": 0.0062,
+    "Eccentricity": 0.0084,
+    "Solidity": -0.004,
+    "numBlobs": 0.1199,
+    "FeretDiameter": 0.0363,
+    "MinorAxisLength": -0.003,
+    "Extent": 0.0427,
+    "Area_over_PerimeterSquared": 0.0362,
+    "texture_entropy": -0.0002,
+    "texture_average_contrast": 0.0526,
+    "texture_average_gray_level": 0.0401,
+    "mirror_asymmetry_over_span": 0.1099,
+    "half_turn_asymmetry_over_span": 0.0564,
+    "quarter_turn_asymmetry_over_span": 0.0214,
+    "gray_level_skew": -0.0003,
+    "estimated_biovolume": -0.0072,
+    "grid_edge_density": 0.0796,
+    "grid_edge_alignment": 0.1096,
+    "grid_repetition_strength": 0.0372,
+    "contrast_vertical_reflection_difference": 0.1183,
+    "contrast_horizontal_reflection_difference": 0.1278,
+    "contrast_half_turn_difference": 0.0639,
+    "contrast_quarter_turn_difference": 0.0253,
+    "efd_h2": 0.0066,
+    "efd_h3": 0.0375,
+    "efd_h4": 0.0257,
+    "efd_h5": 0.0225,
+    "efd_h6": 0.0283,
+    "efd_h7": 0.0259,
+    "efd_h8": 0.027,
+    "efd_entropy": 0.0275,
+    "skel_len_rel": 0.0472,
+    "skel_branch_pts": 0.1109,
+    "skel_end_pts": 0.154,
+    "skel_tortuosity": -0.0038,
+    "skel_width_mean_rel": 0.0311,
+    "skel_width_cv": 0.0444,
+    "chain_wprof_period_rel": -0.0067,
+    "chain_wprof_acf_peak": 0.0883,
+    "chain_width_minima": 0.0715,
+    "chain_iprof_period_rel": -0.0014,
+    "chain_iprof_acf_peak": 0.0211,
+    "sym_rot_best_iou": 0.076,
+    "sym_rot_best_angle": 0.0082,
+    "sym_mirror_best_iou": 0.0562,
+    "sym_mirror_best_angle": 0.0197
+   },
+   "linear_r2": {
+    "Area": -0.0699,
+    "Eccentricity": -0.049,
+    "Solidity": -0.0738,
+    "numBlobs": -0.0249,
+    "FeretDiameter": -0.0829,
+    "MinorAxisLength": -0.048,
+    "Extent": -0.0549,
+    "Area_over_PerimeterSquared": -0.0701,
+    "texture_entropy": -0.0615,
+    "texture_average_contrast": -0.0354,
+    "texture_average_gray_level": -0.0246,
+    "mirror_asymmetry_over_span": -0.0477,
+    "half_turn_asymmetry_over_span": -0.0265,
+    "quarter_turn_asymmetry_over_span": -0.041,
+    "gray_level_skew": -0.024,
+    "estimated_biovolume": -0.055,
+    "grid_edge_density": -0.0378,
+    "grid_edge_alignment": -0.0443,
+    "grid_repetition_strength": -0.049,
+    "contrast_vertical_reflection_difference": -0.0332,
+    "contrast_horizontal_reflection_difference": -0.025,
+    "contrast_half_turn_difference": -0.0355,
+    "contrast_quarter_turn_difference": -0.0437,
+    "efd_h2": -0.0168,
+    "efd_h3": -0.0105,
+    "efd_h4": -0.0128,
+    "efd_h5": -0.0038,
+    "efd_h6": -0.0036,
+    "efd_h7": 0.0004,
+    "efd_h8": -0.0006,
+    "efd_entropy": -0.015,
+    "skel_len_rel": -0.0258,
+    "skel_branch_pts": -0.0193,
+    "skel_end_pts": -0.025,
+    "skel_tortuosity": -0.0014,
+    "skel_width_mean_rel": -0.0603,
+    "skel_width_cv": -0.0297,
+    "chain_wprof_period_rel": -0.0088,
+    "chain_wprof_acf_peak": -0.0316,
+    "chain_width_minima": -0.0406,
+    "chain_iprof_period_rel": -0.0082,
+    "chain_iprof_acf_peak": -0.0319,
+    "sym_rot_best_iou": -0.0348,
+    "sym_rot_best_angle": -0.0166,
+    "sym_mirror_best_iou": -0.0464,
+    "sym_mirror_best_angle": -0.0087
+   },
+   "max_nonlinear_r2": 0.154,
+   "argmax": "skel_end_pts",
+   "n_inputs_r2_ge_0.10": 7,
+   "inputs_r2_ge_0.10": [
+    "skel_end_pts",
+    "contrast_horizontal_reflection_difference",
+    "numBlobs",
+    "contrast_vertical_reflection_difference",
+    "skel_branch_pts",
+    "mirror_asymmetry_over_span",
+    "grid_edge_alignment"
+   ]
+  }
+ },
+ "m3_addendum1_post_hoc": {
+  "prior_only_nll_by_fold": [
+   2.92051,
+   2.50512,
+   2.21632,
+   3.39293,
+   2.85957
+  ],
+  "declared": {
+   "folds": {
+    "named46": [
+     {
+      "nll": 0.3057,
+      "accuracy": 91.62,
+      "n_iter": 56,
+      "val_loss_min": 0.1132,
+      "val_loss_final": 0.1151,
+      "valid": true
+     },
+     {
+      "nll": 0.19815,
+      "accuracy": 93.79,
+      "n_iter": 60,
+      "val_loss_min": 0.1403,
+      "val_loss_final": 0.1441,
+      "valid": true
+     },
+     {
+      "nll": 0.11354,
+      "accuracy": 96.42,
+      "n_iter": 61,
+      "val_loss_min": 0.152,
+      "val_loss_final": 0.1554,
+      "valid": true
+     },
+     {
+      "nll": 7.09811,
+      "accuracy": 70.92,
+      "n_iter": 42,
+      "val_loss_min": 0.1665,
+      "val_loss_final": 93.2759,
+      "valid": false
+     },
+     {
+      "nll": 6.94795,
+      "accuracy": 71.17,
+      "n_iter": 34,
+      "val_loss_min": 0.1616,
+      "val_loss_final": 16.4651,
+      "valid": false
+     }
+    ],
+    "named_plus_residual50": [
+     {
+      "nll": 0.28979,
+      "accuracy": 92.02,
+      "n_iter": 53,
+      "val_loss_min": 0.1123,
+      "val_loss_final": 0.1163,
+      "valid": true
+     },
+     {
+      "nll": 0.18365,
+      "accuracy": 94.12,
+      "n_iter": 53,
+      "val_loss_min": 0.1305,
+      "val_loss_final": 0.1318,
+      "valid": true
+     },
+     {
+      "nll": 0.10929,
+      "accuracy": 96.66,
+      "n_iter": 53,
+      "val_loss_min": 0.1431,
+      "val_loss_final": 0.1458,
+      "valid": true
+     },
+     {
+      "nll": 2.53672,
+      "accuracy": 82.01,
+      "n_iter": 30,
+      "val_loss_min": 0.2031,
+      "val_loss_final": 33.4229,
+      "valid": false
+     },
+     {
+      "nll": 4.42201,
+      "accuracy": 79.5,
+      "n_iter": 33,
+      "val_loss_min": 0.149,
+      "val_loss_final": 25.1459,
+      "valid": false
+     }
+    ]
+   },
+   "nll_named46": 2.93391,
+   "nll_named_plus_residual50": 1.5092,
+   "delta_nats_per_crop": 1.42471,
+   "lo": 0.01551,
+   "hi": 3.336,
+   "delta_bits_per_crop": 2.05542,
+   "delta_by_fold": [
+    0.01592,
+    0.0145,
+    0.00425,
+    4.5614,
+    2.52594
+   ],
+   "all_folds_valid": false,
+   "rule_result": "inconclusive"
+  },
+  "stabilised": {
+   "folds": {
+    "named46": [
+     {
+      "nll": 0.25299,
+      "accuracy": 92.09,
+      "n_iter": 100,
+      "val_loss_min": 0.1055,
+      "val_loss_final": 0.1055,
+      "valid": true
+     },
+     {
+      "nll": 0.18228,
+      "accuracy": 94.03,
+      "n_iter": 100,
+      "val_loss_min": 0.1252,
+      "val_loss_final": 0.1252,
+      "valid": true
+     },
+     {
+      "nll": 0.11574,
+      "accuracy": 96.0,
+      "n_iter": 100,
+      "val_loss_min": 0.1384,
+      "val_loss_final": 0.1384,
+      "valid": true
+     },
+     {
+      "nll": 0.38633,
+      "accuracy": 90.3,
+      "n_iter": 100,
+      "val_loss_min": 0.128,
+      "val_loss_final": 0.128,
+      "valid": true
+     },
+     {
+      "nll": 0.26217,
+      "accuracy": 92.18,
+      "n_iter": 100,
+      "val_loss_min": 0.1145,
+      "val_loss_final": 0.1145,
+      "valid": true
+     }
+    ],
+    "named_plus_residual50": [
+     {
+      "nll": 0.24588,
+      "accuracy": 92.6,
+      "n_iter": 100,
+      "val_loss_min": 0.1051,
+      "val_loss_final": 0.1051,
+      "valid": true
+     },
+     {
+      "nll": 0.16663,
+      "accuracy": 94.36,
+      "n_iter": 100,
+      "val_loss_min": 0.1261,
+      "val_loss_final": 0.1261,
+      "valid": true
+     },
+     {
+      "nll": 0.10954,
+      "accuracy": 96.42,
+      "n_iter": 100,
+      "val_loss_min": 0.129,
+      "val_loss_final": 0.129,
+      "valid": true
+     },
+     {
+      "nll": 0.34923,
+      "accuracy": 91.01,
+      "n_iter": 100,
+      "val_loss_min": 0.1244,
+      "val_loss_final": 0.1244,
+      "valid": true
+     },
+     {
+      "nll": 0.24501,
+      "accuracy": 92.85,
+      "n_iter": 100,
+      "val_loss_min": 0.1031,
+      "val_loss_final": 0.1031,
+      "valid": true
+     }
+    ]
+   },
+   "nll_named46": 0.23991,
+   "nll_named_plus_residual50": 0.22326,
+   "delta_nats_per_crop": 0.01665,
+   "lo": 0.0059,
+   "hi": 0.03206,
+   "delta_bits_per_crop": 0.02402,
+   "delta_by_fold": [
+    0.00712,
+    0.01565,
+    0.0062,
+    0.03711,
+    0.01716
+   ],
+   "all_folds_valid": true,
+   "rule_result": "residual carries label information"
+  }
+ },
+ "m5_dropped_points": [],
+ "m4_sufficiency": {
+  "a_dev_frozen_true_vs_shuffled_pcs": {
+   "diff_pp": 4.2,
+   "lo_pp": 3.87,
+   "hi_pp": 6.46,
+   "fixes": 620,
+   "breaks": 130,
+   "passes": true
+  },
+  "b_training_cv_k4_vs_shuffled_pcs": {
+   "diff_pp": 1.0,
+   "lo_pp": 0.37,
+   "hi_pp": 1.47,
+   "fixes": 680,
+   "breaks": 344,
+   "passes": true
+  },
+  "operational_version": "closest implementable version of Espinosa Zarlenga 2026"
+ },
+ "m4_localisation": {
+  "operational_version": "per-concept single intervention effect, LIB-R4 vs LIB-R0 and vs LIB-R4 with PCs at mean",
+  "concepts": [
+   "Area",
+   "Eccentricity",
+   "Solidity",
+   "numBlobs",
+   "FeretDiameter",
+   "MinorAxisLength",
+   "Extent",
+   "Area_over_PerimeterSquared",
+   "texture_entropy",
+   "texture_average_contrast",
+   "texture_average_gray_level",
+   "mirror_asymmetry_over_span",
+   "half_turn_asymmetry_over_span",
+   "quarter_turn_asymmetry_over_span",
+   "gray_level_skew",
+   "estimated_biovolume"
+  ],
+  "dlogp_LIB_R4": [
+   0.0057,
+   0.0052,
+   0.0023,
+   0.0,
+   0.0121,
+   0.0053,
+   0.0006,
+   0.0009,
+   0.0081,
+   -0.0011,
+   -0.0041,
+   0.0065,
+   0.0258,
+   0.0026,
+   0.001,
+   -0.002
+  ],
+  "dlogp_LIB_R0": [
+   0.005,
+   0.004,
+   0.0008,
+   -0.0008,
+   0.0131,
+   0.0047,
+   0.0013,
+   0.0011,
+   0.0075,
+   -0.0005,
+   -0.0023,
+   0.0067,
+   0.0281,
+   0.0005,
+   0.001,
+   -0.0011
+  ],
+  "dlogp_LIB_R4_pcs_at_mean": [
+   0.0063,
+   0.0043,
+   0.0001,
+   -0.0002,
+   0.013,
+   0.0049,
+   0.0004,
+   0.0012,
+   0.0089,
+   -0.0006,
+   -0.0048,
+   0.0076,
+   0.024,
+   0.0006,
+   0.0001,
+   -0.004
+  ],
+  "df1_LIB_R4": [
+   0.39,
+   0.47,
+   0.0,
+   0.05,
+   0.17,
+   0.22,
+   0.02,
+   0.05,
+   0.07,
+   0.03,
+   -0.17,
+   0.25,
+   1.17,
+   0.45,
+   -0.06,
+   0.02
+  ],
+  "df1_LIB_R0": [
+   0.42,
+   0.21,
+   0.12,
+   0.01,
+   0.21,
+   0.18,
+   -0.16,
+   0.09,
+   0.09,
+   0.15,
+   0.05,
+   0.22,
+   1.18,
+   0.14,
+   0.02,
+   0.06
+  ],
+  "df1_LIB_R4_pcs_at_mean": [
+   0.43,
+   0.24,
+   0.12,
+   -0.03,
+   0.42,
+   0.16,
+   0.0,
+   0.1,
+   0.16,
+   -0.01,
+   -0.08,
+   0.19,
+   1.12,
+   0.24,
+   -0.04,
+   0.05
+  ],
+  "spearman_dlogp_R4_vs_R0": 0.938,
+  "spearman_dlogp_R4_vs_R4mean": 0.968,
+  "spearman_df1_R4_vs_R0": 0.784,
+  "mean_abs_diff_dlogp_R4_vs_R0": 0.0009,
+  "passes": true
+ },
+ "m5_budget_curve": {
+  "k0": {
+   "k": 0,
+   "cv_macro_f1": 90.5,
+   "accuracy": 90.74,
+   "mean_residual_share": 0.0
+  },
+  "k1": {
+   "k": 1,
+   "cv_macro_f1": 90.73,
+   "accuracy": 91.16,
+   "mean_residual_share": 0.0242
+  },
+  "k2": {
+   "k": 2,
+   "cv_macro_f1": 90.82,
+   "accuracy": 91.25,
+   "mean_residual_share": 0.0358
+  },
+  "k4": {
+   "k": 4,
+   "cv_macro_f1": 91.44,
+   "accuracy": 91.96,
+   "mean_residual_share": 0.0731
+  },
+  "k6": {
+   "k": 6,
+   "cv_macro_f1": 91.68,
+   "accuracy": 92.23,
+   "mean_residual_share": 0.0961
+  },
+  "k8": {
+   "k": 8,
+   "cv_macro_f1": 91.89,
+   "accuracy": 92.52,
+   "mean_residual_share": 0.1247
+  },
+  "k4_shuffled_pcs": {
+   "k": 4,
+   "cv_macro_f1": 90.44,
+   "accuracy": 90.73,
+   "mean_residual_share": 0.0103
+  }
+ },
+ "development_gate": {
+  "LIB_R4": 1.0,
+  "LIB_R0": 1.0,
+  "REF044": 1.0,
+  "LIB_R4_intervened": 1.0,
+  "IMG090": 1.0,
+  "IMG092": 1.0
+ },
+ "training_pc_mean": [
+  -0.0,
+  0.0,
+  -0.0,
+  0.0
+ ],
+ "reserved_accessed": false
+}

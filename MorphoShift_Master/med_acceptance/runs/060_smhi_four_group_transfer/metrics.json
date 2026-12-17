@@ -1,0 +1,84 @@
+{
+  "scores": {
+    "frozen_15": {
+      "macro_f1": 0.817565878892341,
+      "accuracy": 0.7637362637362637,
+      "outside": 0.19162087912087913,
+      "recall": {
+        "Chaetoceros_spp": 0.628,
+        "Leptocylindrus_spp": 0.8627450980392157,
+        "Proboscia_spp._Rhizosolenia_spp": 0.5959595959595959,
+        "Pyramimonas_spp": 0.862
+      }
+    },
+    "frozen_five": {
+      "macro_f1": 0.8634807681465738,
+      "accuracy": 0.8901098901098901,
+      "outside": 0.04189560439560439,
+      "recall": {
+        "Chaetoceros_spp": 0.86,
+        "Leptocylindrus_spp": 0.9047619047619048,
+        "Proboscia_spp._Rhizosolenia_spp": 0.5959595959595959,
+        "Pyramimonas_spp": 0.968
+      }
+    },
+    "image_med": {
+      "macro_f1": 0.9263990225560614,
+      "accuracy": 0.9498626373626373,
+      "outside": 0.01098901098901099,
+      "recall": {
+        "Chaetoceros_spp": 0.942,
+        "Leptocylindrus_spp": 0.9523809523809523,
+        "Proboscia_spp._Rhizosolenia_spp": 0.8181818181818182,
+        "Pyramimonas_spp": 0.982
+      }
+    },
+    "image_whoi": {
+      "macro_f1": 0.916587130656187,
+      "accuracy": 0.9409340659340659,
+      "outside": 0.006181318681318681,
+      "recall": {
+        "Chaetoceros_spp": 0.892,
+        "Leptocylindrus_spp": 0.9439775910364145,
+        "Proboscia_spp._Rhizosolenia_spp": 0.8888888888888888,
+        "Pyramimonas_spp": 0.998
+      },
+      "minus_med_95": [
+        -0.04024911482517869,
+        0.01762374727275111
+      ]
+    },
+    "concept_med": {
+      "macro_f1": 0.8588979683853322,
+      "accuracy": 0.9134615384615384,
+      "outside": 0.017170329670329672,
+      "recall": {
+        "Chaetoceros_spp": 0.876,
+        "Leptocylindrus_spp": 0.9523809523809523,
+        "Proboscia_spp._Rhizosolenia_spp": 0.5959595959595959,
+        "Pyramimonas_spp": 0.986
+      }
+    },
+    "concept_whoi": {
+      "macro_f1": 0.8363539915698772,
+      "accuracy": 0.8475274725274725,
+      "outside": 0.019917582417582416,
+      "recall": {
+        "Chaetoceros_spp": 0.676,
+        "Leptocylindrus_spp": 0.9215686274509803,
+        "Proboscia_spp._Rhizosolenia_spp": 0.797979797979798,
+        "Pyramimonas_spp": 0.976
+      },
+      "minus_med_95": [
+        -0.09756319098332536,
+        0.017441095133544766
+      ]
+    }
+  },
+  "rows": 1456,
+  "days": 94,
+  "whoi_unique_training_rois": 573,
+  "med_fit_rows": 7431,
+  "reserved_test_evaluated": false,
+  "da_flowcam_evaluated": false
+}

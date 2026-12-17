@@ -1,0 +1,5 @@
+{
+  "error": "Pandas returned a read-only NumPy view; in-place log1p failed before model fitting",
+  "effect": "No classifier fit or development score was produced in this attempt",
+  "repair": "Use an explicit writable array copy; rerun in numbered directory 003_feature_baseline"
+}

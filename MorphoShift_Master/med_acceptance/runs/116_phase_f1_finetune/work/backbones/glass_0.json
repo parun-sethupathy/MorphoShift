@@ -1,0 +1,11 @@
+{
+ "loss_per_epoch": [
+  0.26513,
+  0.19422,
+  0.16911
+ ],
+ "steps": 6543,
+ "seconds": 620.9,
+ "fit_crops": 17441,
+ "held_out_crops": 9944
+}

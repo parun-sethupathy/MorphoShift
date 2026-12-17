@@ -1,0 +1,78 @@
+{
+ "seed": 42,
+ "outer_field": "proba_base",
+ "folds": [
+  {
+   "fold": 0,
+   "pred_differences": 0,
+   "pred_differences_proba_base": 0,
+   "pred_differences_proba_without_offsets": 0,
+   "inner": {
+    "finite": true,
+    "positions": 28703,
+    "covered_once": true
+   },
+   "a9a8_max_abs_diff": 0.0,
+   "a9a8_max_abs_diff_proba_base": 0.0,
+   "a9a8_noise03_pred_differences": 0
+  },
+  {
+   "fold": 1,
+   "pred_differences": 0,
+   "pred_differences_proba_base": 0,
+   "pred_differences_proba_without_offsets": 0,
+   "inner": {
+    "finite": true,
+    "positions": 30797,
+    "covered_once": true
+   },
+   "a9a8_max_abs_diff": 0.0,
+   "a9a8_max_abs_diff_proba_base": 0.0,
+   "a9a8_noise03_pred_differences": 0
+  },
+  {
+   "fold": 2,
+   "pred_differences": 0,
+   "pred_differences_proba_base": 0,
+   "pred_differences_proba_without_offsets": 0,
+   "inner": {
+    "finite": true,
+    "positions": 28836,
+    "covered_once": true
+   },
+   "a9a8_max_abs_diff": 0.0,
+   "a9a8_max_abs_diff_proba_base": 0.0,
+   "a9a8_noise03_pred_differences": 0
+  },
+  {
+   "fold": 3,
+   "pred_differences": 0,
+   "pred_differences_proba_base": 0,
+   "pred_differences_proba_without_offsets": 0,
+   "inner": {
+    "finite": true,
+    "positions": 29851,
+    "covered_once": true
+   },
+   "a9a8_max_abs_diff": 0.0,
+   "a9a8_max_abs_diff_proba_base": 0.0,
+   "a9a8_noise03_pred_differences": 0
+  },
+  {
+   "fold": 4,
+   "pred_differences": 0,
+   "pred_differences_proba_base": 0,
+   "pred_differences_proba_without_offsets": 0,
+   "inner": {
+    "finite": true,
+    "positions": 29745,
+    "covered_once": true
+   },
+   "a9a8_max_abs_diff": 0.0,
+   "a9a8_max_abs_diff_proba_base": 0.0,
+   "a9a8_noise03_pred_differences": 0
+  }
+ ],
+ "failed": [],
+ "passed": true
+}

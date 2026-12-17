@@ -1,0 +1,42 @@
+{
+  "sample_count": 480,
+  "filter": "gauss06",
+  "unchanged_threshold": 0.011628247797489166,
+  "results": {
+    "0.01": {
+      "flag_rate": 0.9979166666666667,
+      "raw": {
+        "macro_f1": 0.8805582871100485,
+        "local_nmae": 0.0804451921461429
+      },
+      "filtered": {
+        "macro_f1": 0.8870591623130689,
+        "local_nmae": 0.10969385823419167
+      }
+    },
+    "0.03": {
+      "flag_rate": 1.0,
+      "raw": {
+        "macro_f1": 0.8092771261408903,
+        "local_nmae": 0.34412662384731446
+      },
+      "filtered": {
+        "macro_f1": 0.8339324744695494,
+        "local_nmae": 0.19926261174331686
+      }
+    },
+    "0.04": {
+      "flag_rate": 1.0,
+      "raw": {
+        "macro_f1": 0.7340780314356763,
+        "local_nmae": 0.46842277334186694
+      },
+      "filtered": {
+        "macro_f1": 0.7809949233989232,
+        "local_nmae": 0.2575406285937622
+      }
+    }
+  },
+  "reserved_test_evaluated": false,
+  "da_flowcam_evaluated": false
+}

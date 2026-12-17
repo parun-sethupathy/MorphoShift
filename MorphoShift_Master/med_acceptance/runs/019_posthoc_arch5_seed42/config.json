@@ -1,0 +1,18 @@
+{
+  "name": "strict PCBM-inspired CAV projection; numeric ridge control",
+  "source_run": "C:\\Users\\prune\\OneDrive\\Desktop\\XAI CBM STUFF\\XAI CBM Coalations\\MorphoShift_Master\\med_acceptance\\runs\\015_spatial_arch1_seed42",
+  "seed": 42,
+  "cav": "LinearSVC C=0.1 trained on each concept's source-training quartile extremes; one-dimensional Ridge alpha=10 calibration",
+  "ridge_alphas": [
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "primary_head": "frozen measured-concept-trained sparse OvR from architecture 1",
+  "auxiliary_head": "sparse OvR fitted on training projections, as in post-hoc PCBM",
+  "sample_sha256": "b14f9b21c6b3930b659923d89beb7993be47901f25beadb9f92cf0bd1bba1e5e",
+  "split_sha256": "cee2fa301502a8a16815a19f0e1f8afd04064cb20642797c920afd6131700161",
+  "class_head_sha256": "6539281d67755ca0a3402ad60797888dec3712321259032eed08f675576782c5",
+  "reserved_test_evaluated": false
+}

@@ -1,0 +1,14 @@
+{
+  "split_sha256": "cee2fa301502a8a16815a19f0e1f8afd04064cb20642797c920afd6131700161",
+  "additions": [
+    "mirror_asymmetry_over_span",
+    "half_turn_asymmetry_over_span",
+    "quarter_turn_asymmetry_over_span",
+    "gray_level_skew",
+    "estimated_biovolume"
+  ],
+  "selection_rule": "Full source-training finite, IQR, range and Spearman checks; source-only visual plausibility panel; no class scores",
+  "candidate_audit": "candidate_audit.json",
+  "visual_review": "VISUAL_REVIEW.md",
+  "reserved_test_evaluated": false
+}

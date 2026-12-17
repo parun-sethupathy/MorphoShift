@@ -1,0 +1,7 @@
+{
+  "reason": "Initial CAV bank pickled as __main__ when training script ran directly; resaved under canonical posthoc_arch5 module",
+  "old_sha256": "92a90193f4b0807688744dbbc7320fd72e3547a0e5f7fb34e4911ceca4beafea",
+  "new_sha256": "fea5d559b5112ab8fd16e272ce002c59c6cc0134b10ed9bc60532b19482fb6b8",
+  "max_prediction_difference_before_resave": 7.625139147648952e-06,
+  "class_scores_unchanged": true
+}

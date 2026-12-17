@@ -1,0 +1,6 @@
+{
+ "label": "post hoc (P2b)",
+ "n_pairs": 49099,
+ "observed_partner_at_nn_distance": 0.8185,
+ "chance_random_same_class_at_nn_distance": 0.0009
+}

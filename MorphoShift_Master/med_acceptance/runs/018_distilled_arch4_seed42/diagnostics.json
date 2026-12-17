@@ -1,0 +1,199 @@
+{
+  "paired_macro_f1": {
+    "distilled_minus_undistilled": 0.14294927908360433,
+    "station_day_groups": 12,
+    "bootstrap_resamples": 2000,
+    "percentile_95_interval": [
+      0.09675696605036127,
+      0.2051106717678971
+    ],
+    "fraction_positive": 1.0
+  },
+  "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": {
+      "undistilled": 0.875,
+      "distilled": 0.952755905511811
+    },
+    "Centric_diatoms": {
+      "undistilled": 0.6815642458100558,
+      "distilled": 0.7213114754098361
+    },
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": {
+      "undistilled": 0.40860215053763443,
+      "distilled": 0.46153846153846156
+    },
+    "Chaetoceros_spp": {
+      "undistilled": 0.8060263653483992,
+      "distilled": 0.8936170212765957
+    },
+    "Cryptophyceae": {
+      "undistilled": 0.44776119402985076,
+      "distilled": 0.8181818181818182
+    },
+    "Haslea_silbo": {
+      "undistilled": 0.9552238805970149,
+      "distilled": 1.0
+    },
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": {
+      "undistilled": 0.8888888888888888,
+      "distilled": 0.9508196721311475
+    },
+    "Leptocylindrus_spp": {
+      "undistilled": 0.8458149779735683,
+      "distilled": 0.8898678414096917
+    },
+    "Proboscia_spp._Rhizosolenia_spp": {
+      "undistilled": 0.6666666666666666,
+      "distilled": 0.7391304347826086
+    },
+    "Prorocentrum_redfieldii": {
+      "undistilled": 0.41025641025641024,
+      "distilled": 0.8983050847457628
+    },
+    "Pyramimonas_spp": {
+      "undistilled": 0.06060606060606061,
+      "distilled": 0.13333333333333333
+    },
+    "Scrippsiella_acuminata_like": {
+      "undistilled": 0.2978723404255319,
+      "distilled": 0.22727272727272727
+    },
+    "Tenuicylindrus_belgicus": {
+      "undistilled": 0.4,
+      "distilled": 0.6666666666666666
+    },
+    "Thalassionema_spp": {
+      "undistilled": 0.36,
+      "distilled": 0.7575757575757576
+    },
+    "Thalassiosira_gravida": {
+      "undistilled": 0.7254901960784313,
+      "distilled": 0.8636363636363636
+    }
+  },
+  "per_concept_error": {
+    "Area": {
+      "undistilled_normalized_mae": 0.3297218680381775,
+      "distilled_normalized_mae": 0.33868589997291565
+    },
+    "Eccentricity": {
+      "undistilled_normalized_mae": 0.5035145878791809,
+      "distilled_normalized_mae": 0.5000463724136353
+    },
+    "Solidity": {
+      "undistilled_normalized_mae": 0.3625901937484741,
+      "distilled_normalized_mae": 0.37466830015182495
+    },
+    "numBlobs": {
+      "undistilled_normalized_mae": 0.5174919366836548,
+      "distilled_normalized_mae": 0.5231414437294006
+    },
+    "FeretDiameter": {
+      "undistilled_normalized_mae": 0.1724308878183365,
+      "distilled_normalized_mae": 0.18054044246673584
+    },
+    "MinorAxisLength": {
+      "undistilled_normalized_mae": 0.3034965991973877,
+      "distilled_normalized_mae": 0.3294190764427185
+    },
+    "Extent": {
+      "undistilled_normalized_mae": 0.24173402786254883,
+      "distilled_normalized_mae": 0.24788270890712738
+    },
+    "Area_over_PerimeterSquared": {
+      "undistilled_normalized_mae": 0.18957893550395966,
+      "distilled_normalized_mae": 0.20074819028377533
+    },
+    "texture_entropy": {
+      "undistilled_normalized_mae": 0.39622992277145386,
+      "distilled_normalized_mae": 0.3934842348098755
+    },
+    "texture_average_contrast": {
+      "undistilled_normalized_mae": 0.38829195499420166,
+      "distilled_normalized_mae": 0.3845776915550232
+    },
+    "texture_average_gray_level": {
+      "undistilled_normalized_mae": 0.4058960974216461,
+      "distilled_normalized_mae": 0.39935222268104553
+    }
+  },
+  "single_concept_replacements": {
+    "Area": {
+      "macro_f1": 0.7365353667109595,
+      "corrected": 31,
+      "broken": 38
+    },
+    "Eccentricity": {
+      "macro_f1": 0.6999907953630501,
+      "corrected": 13,
+      "broken": 29
+    },
+    "Solidity": {
+      "macro_f1": 0.7222974373227177,
+      "corrected": 39,
+      "broken": 49
+    },
+    "numBlobs": {
+      "macro_f1": 0.7350533156636029,
+      "corrected": 16,
+      "broken": 20
+    },
+    "FeretDiameter": {
+      "macro_f1": 0.7144542270952712,
+      "corrected": 9,
+      "broken": 27
+    },
+    "MinorAxisLength": {
+      "macro_f1": 0.6906419806745884,
+      "corrected": 16,
+      "broken": 56
+    },
+    "Extent": {
+      "macro_f1": 0.7167938692652535,
+      "corrected": 9,
+      "broken": 24
+    },
+    "Area_over_PerimeterSquared": {
+      "macro_f1": 0.7107317286816042,
+      "corrected": 21,
+      "broken": 42
+    },
+    "texture_entropy": {
+      "macro_f1": 0.7345957579448972,
+      "corrected": 20,
+      "broken": 20
+    },
+    "texture_average_contrast": {
+      "macro_f1": 0.7409605893538648,
+      "corrected": 38,
+      "broken": 47
+    },
+    "texture_average_gray_level": {
+      "macro_f1": 0.7595408461537965,
+      "corrected": 31,
+      "broken": 23
+    }
+  },
+  "residual_only_class_probe": {
+    "undistilled": {
+      "macro_f1": 0.3489300111534446,
+      "accuracy": 0.345
+    },
+    "distilled": {
+      "macro_f1": 0.3801590329791008,
+      "accuracy": 0.382
+    }
+  },
+  "predicted_ratio_outside_0_1": 236,
+  "clipped_macro_f1": 0.7297148862853315,
+  "ece_10_bins": {
+    "undistilled": 0.34804555300574863,
+    "distilled": 0.4288787393703343,
+    "teacher": 0.010208754241466562
+  },
+  "agreement_with_teacher": {
+    "undistilled": 0.731,
+    "distilled": 0.845
+  },
+  "reserved_test_evaluated": false
+}

@@ -1,0 +1,126 @@
+{
+  "calibration_ece_10_bins": {
+    "measured": 0.41971259710827263,
+    "global": 0.44746606954583257,
+    "region": 0.44374361308782057
+  },
+  "single_concept_interventions": {
+    "global": {
+      "Area": {
+        "macro_f1": 0.7814004436087444,
+        "corrected": 19,
+        "broken": 42
+      },
+      "Eccentricity": {
+        "macro_f1": 0.8038575739082551,
+        "corrected": 20,
+        "broken": 24
+      },
+      "Solidity": {
+        "macro_f1": 0.7842037059589753,
+        "corrected": 33,
+        "broken": 46
+      },
+      "numBlobs": {
+        "macro_f1": 0.7794030675141482,
+        "corrected": 15,
+        "broken": 32
+      },
+      "FeretDiameter": {
+        "macro_f1": 0.7846993299995206,
+        "corrected": 13,
+        "broken": 26
+      },
+      "MinorAxisLength": {
+        "macro_f1": 0.7670518157693765,
+        "corrected": 21,
+        "broken": 46
+      },
+      "Extent": {
+        "macro_f1": 0.7800720353000165,
+        "corrected": 15,
+        "broken": 37
+      },
+      "Area_over_PerimeterSquared": {
+        "macro_f1": 0.7580541461268375,
+        "corrected": 12,
+        "broken": 46
+      },
+      "texture_entropy": {
+        "macro_f1": 0.7973863422212244,
+        "corrected": 19,
+        "broken": 19
+      },
+      "texture_average_contrast": {
+        "macro_f1": 0.7924818645609537,
+        "corrected": 25,
+        "broken": 34
+      },
+      "texture_average_gray_level": {
+        "macro_f1": 0.7945594023753446,
+        "corrected": 21,
+        "broken": 21
+      }
+    },
+    "region": {
+      "Area": {
+        "macro_f1": 0.7718130418921763,
+        "corrected": 17,
+        "broken": 45
+      },
+      "Eccentricity": {
+        "macro_f1": 0.794269065972836,
+        "corrected": 24,
+        "broken": 30
+      },
+      "Solidity": {
+        "macro_f1": 0.7826788274121033,
+        "corrected": 33,
+        "broken": 42
+      },
+      "numBlobs": {
+        "macro_f1": 0.7851367558806127,
+        "corrected": 13,
+        "broken": 23
+      },
+      "FeretDiameter": {
+        "macro_f1": 0.7902003813867347,
+        "corrected": 17,
+        "broken": 23
+      },
+      "MinorAxisLength": {
+        "macro_f1": 0.7700928042446615,
+        "corrected": 25,
+        "broken": 47
+      },
+      "Extent": {
+        "macro_f1": 0.7760645097303516,
+        "corrected": 14,
+        "broken": 33
+      },
+      "Area_over_PerimeterSquared": {
+        "macro_f1": 0.7565032428980979,
+        "corrected": 11,
+        "broken": 42
+      },
+      "texture_entropy": {
+        "macro_f1": 0.7927039190298644,
+        "corrected": 22,
+        "broken": 21
+      },
+      "texture_average_contrast": {
+        "macro_f1": 0.7825738133210606,
+        "corrected": 26,
+        "broken": 39
+      },
+      "texture_average_gray_level": {
+        "macro_f1": 0.7868340354934795,
+        "corrected": 14,
+        "broken": 18
+      }
+    }
+  },
+  "reserved_test_evaluated": false,
+  "region_residual_only_class_macro_f1": 0.06691888248042635,
+  "region_residual_probe_max_iterations": 15
+}

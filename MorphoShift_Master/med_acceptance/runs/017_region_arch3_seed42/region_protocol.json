@@ -1,0 +1,14 @@
+{
+  "name": "DCBM-inspired SLIC region-to-named-concept bounded pilot",
+  "frozen_before_development_scoring": true,
+  "region_selection": "top 2 of 16 grayscale SLIC superpixels ranked by mean absolute contrast from corner background times square root of area",
+  "slic_n_segments": 16,
+  "slic_compactness": 0.08,
+  "region_count": 2,
+  "rationale": "30 source-training images were visually screened; the third and fourth selected crops frequently showed mostly background or halo artifacts",
+  "fallback": "four fixed quadrants for degenerate SLIC; use first two as already frozen",
+  "reference_masks_claimed": false,
+  "published_dcbm_reproduction": false,
+  "sample_source": "architecture 1 fixed 6000-image sample_manifest.csv",
+  "reserved_test_evaluated": false
+}

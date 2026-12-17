@@ -1,0 +1,25 @@
+{
+  "manifest_sha256": "8c402c5f3f1f22aca82a8336c4f08dac96d0c2c7f5b81e0f5d8af9c07dd57a56",
+  "design_sha256": "40f3930711009b952cfbbfccda1dd4bccf638c6a4f1617cfd8093efc0e095021",
+  "script_sha256": "35013040e9ef05b33ff2841e988d2882767e9ffc87cfc90789a33994e7204f19",
+  "heads_sha256": "77c96035eb9b77df533e479bbf5a7ca044d5532171b2547f6659ec8337c90b35",
+  "fit_labels_sha256": "13b912332703789824a939767971e2ff450a1045181b5540d3b6bc5653dbe045",
+  "replayed_predictions": 19060,
+  "source_044_checkpoint_hashes": {
+    "matched_ebm.joblib": "c475233e23ccb7638680764b13cc1d95d11f69d8900dec98b4587177b457e646",
+    "clean_seed42.pt": "13b1bf60df46c2df6ee7b89a14680bb5c5196252940605c2769c655c01cb7e1a",
+    "clean_seed43.pt": "4141b3c4a9040a40923f8036bcf3553a2148a735bef2cd4bf92da35d148bf993",
+    "clean_seed44.pt": "45d26731b7da0c688172bd334cc1b3062375a102486fa6715de213c689d74ae4",
+    "noise_seed42.pt": "ade3c6b0294eda6ebc81556f044e81c4b201f57be14a270e6820485b10fc63d0",
+    "noise_seed43.pt": "b5fd647f17a247e1bd6d7758a34575c97dd72889446da229e1ebd47611707d68",
+    "noise_seed44.pt": "8f3309c0c1c4a910b04a712777172a90c246f61ab19effe2d07a71b37186fec2"
+  },
+  "output_groups": [
+    "Chaetoceros_spp",
+    "Leptocylindrus_spp",
+    "Proboscia_spp._Rhizosolenia_spp",
+    "Pyramimonas_spp",
+    "Thalassionema_spp"
+  ],
+  "reserved_tests_used": false
+}

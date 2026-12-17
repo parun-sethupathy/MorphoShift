@@ -1,0 +1,34 @@
+{
+  "candidate_sha256": "f432225c39c31e045730706dd9ba39ea3ad9ee6223a1b0a5812471b9904d465d",
+  "clean_cache_sha256": "e907185102172ef0a6e93c06f889fb3401c89ddbaa48ecb505836729864de9ab",
+  "manifest_sha256": "5b79bd3d21d9c4743cc4e7fb6a545bf984b6e8c5c510303b08d618a78a865150",
+  "code_sha256": "ef88c705b8d5d214ca2eb1ec86afda1ee5ff0a1e054d409a0b98497fe156f51e",
+  "source_split_sha256": "cee2fa301502a8a16815a19f0e1f8afd04064cb20642797c920afd6131700161",
+  "image_archive_md5": "545596d0ec137e70b44cdddf5d28bec5",
+  "calibration_days": [
+    "LTER-MC|20230104",
+    "Sarno river|20230720",
+    "Torre del Greco|20230720",
+    "LTER-MC|20231004"
+  ],
+  "scoring_days": [
+    "LTER-MC|20240123",
+    "Torre del Greco|20240205",
+    "LTER-MC|20240206",
+    "LTER-MC|20240315",
+    "LTER-MC|20240405",
+    "LTER-MC|20240423",
+    "Sarno river|20240430",
+    "Torre del Greco|20250203",
+    "Capri canyon|20250225"
+  ],
+  "modes": [
+    "clean",
+    "noise03",
+    "contrast_blur"
+  ],
+  "filter": "gauss06",
+  "filter_threshold": 0.011628247797489166,
+  "reserved_test_evaluated": false,
+  "da_flowcam_evaluated": false
+}

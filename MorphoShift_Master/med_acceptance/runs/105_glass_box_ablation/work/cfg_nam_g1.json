@@ -1,0 +1,56 @@
+{
+ "config": "nam_g1",
+ "cv_macro_f1": 91.36,
+ "accuracy": 91.66,
+ "noise03_macro_f1": 88.98,
+ "noise03_accuracy": 89.12,
+ "mean_residual_share": 0.1135,
+ "mean_residual_share_noise03": 0.1136,
+ "n_terms": 60.0,
+ "n_terms_by_fold": [
+  60,
+  60,
+  60,
+  60,
+  60
+ ],
+ "median_terms_90pct": 30.0,
+ "median_terms_90pct_margin": 31.0,
+ "per_class_f1": {
+  "Asterionellopsis_cf._glacialis": 98.15,
+  "Centric_diatoms": 92.73,
+  "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 54.12,
+  "Chaetoceros_spp": 90.15,
+  "Cryptophyceae": 94.93,
+  "Haslea_silbo": 99.18,
+  "Hemiaulus_hauckii_Hemiaulus_sinensis": 96.27,
+  "Leptocylindrus_spp": 87.77,
+  "Proboscia_spp._Rhizosolenia_spp": 86.72,
+  "Prorocentrum_redfieldii": 97.61,
+  "Pyramimonas_spp": 92.25,
+  "Scrippsiella_acuminata_like": 92.67,
+  "Tenuicylindrus_belgicus": 95.23,
+  "Thalassionema_spp": 98.34,
+  "Thalassiosira_gravida": 94.32
+ },
+ "noise03_drop": 2.38,
+ "gain_vs_base": {
+  "diff_pp": -0.08,
+  "lo_pp": -0.69,
+  "hi_pp": 0.54,
+  "fixes": 670,
+  "breaks": 751,
+  "per_fold_pp": [
+   0.13,
+   -0.77,
+   -0.23,
+   1.15,
+   2.21
+  ]
+ },
+ "drop_change_vs_base": {
+  "diff_pp": 0.76,
+  "lo_pp": -0.26,
+  "hi_pp": 1.48
+ }
+}

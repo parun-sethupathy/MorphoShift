@@ -1,0 +1,26 @@
+{
+  "split_roles": "training station-days only for selection",
+  "options": {
+    "base": [
+      400,
+      1.0
+    ],
+    "rounds600": [
+      600,
+      1.0
+    ],
+    "weight075": [
+      400,
+      0.75
+    ]
+  },
+  "folds": 3,
+  "seed": 42,
+  "ensemble_config_sha256": "21d7bdf534f34b44cb67afa77424f0d84339e0731356abc20043bb1be27adbcf",
+  "criteria": {
+    "predicted_f1_gain": 0.005,
+    "max_measured_f1_loss": 0.003,
+    "net_replacements_nonnegative": true,
+    "min_folds_improved": 2
+  }
+}

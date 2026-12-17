@@ -1,0 +1,44 @@
+{
+ "seconds_per_crop_first200": 0.0816,
+ "seconds_per_crop_next400": 0.1096,
+ "mean_pixels_first600": 12900.8,
+ "library_nan_rate": 0.0,
+ "failed": 0,
+ "ebm_fits": [
+  {
+   "rows": 300,
+   "classes": 18,
+   "ebm_seconds": 13.2,
+   "logreg_seconds": 0.1
+  },
+  {
+   "rows": 600,
+   "classes": 32,
+   "ebm_seconds": 9.7,
+   "logreg_seconds": 0.5
+  }
+ ],
+ "scaling_exponent_ebm": 1.0,
+ "unique_images_all": 38318,
+ "cap_None": {
+  "train_rows": {
+   "zl": 12558,
+   "zl2": 23599
+  },
+  "unique_images": 38318,
+  "features_h": 1.17,
+  "fits_h": 0.85,
+  "projected_total_h": 2.01
+ },
+ "cap_1500": {
+  "train_rows": {
+   "zl": 12558,
+   "zl2": 21344
+  },
+  "unique_images": 37546,
+  "features_h": 1.14,
+  "fits_h": 0.79,
+  "projected_total_h": 1.94
+ },
+ "rule": "projected_total_h with no cap > 10 -> cap ZooLake2 training at 1500 per class"
+}

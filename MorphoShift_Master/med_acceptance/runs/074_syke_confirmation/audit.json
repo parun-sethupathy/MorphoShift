@@ -1,0 +1,84 @@
+{
+  "dataset": "SYKE-plankton_IFCB_2025",
+  "doi": "10.5281/zenodo.17601020",
+  "license": "cc-by-4.0",
+  "acquisition": {
+    "full_md5_verified": false,
+    "expected_md5": "md5:badd9f0db1bd4d6584f8a6125fb11763",
+    "ranges": [
+      {
+        "group": "Chaetoceros_spp",
+        "start": 802219320,
+        "stop": 823198087,
+        "file": "part_0.bin",
+        "members": 1687,
+        "sha256": "70dfee5a5d8625901094c47368b6cedcf572aea73fd10173529b01895b88bc87"
+      },
+      {
+        "group": "Pyramimonas_spp",
+        "start": 1451043447,
+        "stop": 1452039632,
+        "file": "part_1.bin",
+        "members": 392,
+        "sha256": "8bddb5d453bb16c8afac581de48572d591a02c6b6440607aec3d1aeaf1ed22bd"
+      },
+      {
+        "group": "Thalassionema_spp",
+        "start": 1528248428,
+        "stop": 1528325304,
+        "file": "part_2.bin",
+        "members": 2,
+        "sha256": "095449e34bb33b06a8fc9fdcbadc02f9213f87c25d472fa7d5093c88c1cca009"
+      },
+      {
+        "group": "directory",
+        "start": 1565192947,
+        "stop": 1577775859,
+        "file": "directory.bin",
+        "sha256": "1489c9e34b2104a97b4a23a250f5783b1581d52244866bf112ead802441e3c94"
+      }
+    ]
+  },
+  "manifest_sha256": "8c402c5f3f1f22aca82a8336c4f08dac96d0c2c7f5b81e0f5d8af9c07dd57a56",
+  "duplicate_roi_rows": 0,
+  "prior_roi_overlap_rows": 0,
+  "duplicate_pixel_rows": 0,
+  "unreadable": [],
+  "undated": 0,
+  "dated_candidates_by_group": {
+    "Chaetoceros_spp": 1687,
+    "Pyramimonas_spp": 392,
+    "Thalassionema_spp": 2
+  },
+  "support": {
+    "Chaetoceros_spp": {
+      "images": 1687,
+      "dates": 51,
+      "instruments": 2,
+      "eligible": true
+    },
+    "Pyramimonas_spp": {
+      "images": 392,
+      "dates": 38,
+      "instruments": 2,
+      "eligible": true
+    },
+    "Thalassionema_spp": {
+      "images": 2,
+      "dates": 1,
+      "instruments": 1,
+      "eligible": false
+    }
+  },
+  "score_support": {
+    "Chaetoceros_spp": {
+      "images": 500,
+      "dates": 51
+    },
+    "Pyramimonas_spp": {
+      "images": 392,
+      "dates": 38
+    }
+  },
+  "passes": true
+}

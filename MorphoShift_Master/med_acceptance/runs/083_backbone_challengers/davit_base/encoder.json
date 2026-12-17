@@ -1,0 +1,12 @@
+{
+  "model": "davit_base.msft_in1k",
+  "block": 2,
+  "checkpoint": {
+    "sha256": "cd12f8bd194e17d9e7faa4d34a7634a185b2f2d20f8cdf543a2b83831a43ed84",
+    "size": 351859600,
+    "url": "https://huggingface.co/timm/davit_base.msft_in1k/resolve/67a8d7bc5f9c24978590dffab45c4bec6bcacef9/model.safetensors",
+    "revision": "67a8d7bc5f9c24978590dffab45c4bec6bcacef9"
+  },
+  "torch": "2.8.0+cu128",
+  "timm": "1.0.31"
+}

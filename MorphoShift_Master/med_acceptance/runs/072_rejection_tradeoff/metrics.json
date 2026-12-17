@@ -1,0 +1,130 @@
+{
+  "concept": {
+    "best_known_at_20_unknown": 0.26370548219287715,
+    "all_known_correct_and_accepted": 0.2541016406562625,
+    "unknown_by_panel": {
+      "neighbor": 0.19999999999999996,
+      "nuisance": 0.07344632768361581
+    },
+    "known_by_group": {
+      "Chaetoceros_spp": 0.124,
+      "Leptocylindrus_spp": 0.156312625250501,
+      "Proboscia_spp._Rhizosolenia_spp": 0.182,
+      "Pyramimonas_spp": 0.222,
+      "Thalassionema_spp": 0.634
+    },
+    "best_worst_unknown_at_90_known": 0.875
+  },
+  "image": {
+    "best_known_at_20_unknown": 0.47458983593437376,
+    "all_known_correct_and_accepted": 0.4673869547819128,
+    "unknown_by_panel": {
+      "neighbor": 0.19999999999999996,
+      "nuisance": 0.1694915254237288
+    },
+    "known_by_group": {
+      "Chaetoceros_spp": 0.402,
+      "Leptocylindrus_spp": 0.28256513026052105,
+      "Proboscia_spp._Rhizosolenia_spp": 0.42,
+      "Pyramimonas_spp": 0.52,
+      "Thalassionema_spp": 0.748
+    },
+    "best_worst_unknown_at_90_known": 0.753125
+  },
+  "concept_knn": {
+    "best_known_at_20_unknown": 0.4897959183673469,
+    "all_known_correct_and_accepted": 0.38375350140056025,
+    "unknown_by_panel": {
+      "neighbor": 0.14687499999999998,
+      "nuisance": 0.19774011299435024
+    },
+    "known_by_group": {
+      "Chaetoceros_spp": 0.362,
+      "Leptocylindrus_spp": 0.4969939879759519,
+      "Proboscia_spp._Rhizosolenia_spp": 0.512,
+      "Pyramimonas_spp": 0.868,
+      "Thalassionema_spp": 0.21
+    },
+    "best_worst_unknown_at_90_known": 0.652542372881356
+  },
+  "concept_cosine": {
+    "best_known_at_20_unknown": 0.5014005602240896,
+    "all_known_correct_and_accepted": 0.43297318927571027,
+    "unknown_by_panel": {
+      "neighbor": 0.13437500000000002,
+      "nuisance": 0.19774011299435024
+    },
+    "known_by_group": {
+      "Chaetoceros_spp": 0.212,
+      "Leptocylindrus_spp": 0.2865731462925852,
+      "Proboscia_spp._Rhizosolenia_spp": 0.596,
+      "Pyramimonas_spp": 0.716,
+      "Thalassionema_spp": 0.696
+    },
+    "best_worst_unknown_at_90_known": 0.768361581920904
+  },
+  "concept_mahalanobis": {
+    "best_known_at_20_unknown": 0.4657863145258103,
+    "all_known_correct_and_accepted": 0.3749499799919968,
+    "unknown_by_panel": {
+      "neighbor": 0.19999999999999996,
+      "nuisance": 0.19491525423728817
+    },
+    "known_by_group": {
+      "Chaetoceros_spp": 0.304,
+      "Leptocylindrus_spp": 0.4789579158316633,
+      "Proboscia_spp._Rhizosolenia_spp": 0.484,
+      "Pyramimonas_spp": 0.786,
+      "Thalassionema_spp": 0.276
+    },
+    "best_worst_unknown_at_90_known": 0.634375
+  },
+  "image_knn": {
+    "best_known_at_20_unknown": 0.45298119247699076,
+    "all_known_correct_and_accepted": 0.39135654261704683,
+    "unknown_by_panel": {
+      "neighbor": 0.19999999999999996,
+      "nuisance": 0.1271186440677966
+    },
+    "known_by_group": {
+      "Chaetoceros_spp": 0.128,
+      "Leptocylindrus_spp": 0.6713426853707415,
+      "Proboscia_spp._Rhizosolenia_spp": 0.876,
+      "Pyramimonas_spp": 0.52,
+      "Thalassionema_spp": 0.07
+    },
+    "best_worst_unknown_at_90_known": 0.75
+  },
+  "image_cosine": {
+    "best_known_at_20_unknown": 0.6250500200080031,
+    "all_known_correct_and_accepted": 0.5602240896358543,
+    "unknown_by_panel": {
+      "neighbor": 0.19999999999999996,
+      "nuisance": 0.09322033898305082
+    },
+    "known_by_group": {
+      "Chaetoceros_spp": 0.304,
+      "Leptocylindrus_spp": 0.4849699398797595,
+      "Proboscia_spp._Rhizosolenia_spp": 0.894,
+      "Pyramimonas_spp": 0.702,
+      "Thalassionema_spp": 0.74
+    },
+    "best_worst_unknown_at_90_known": 0.61875
+  },
+  "image_mahalanobis": {
+    "best_known_at_20_unknown": 0.4485794317727091,
+    "all_known_correct_and_accepted": 0.39255702280912363,
+    "unknown_by_panel": {
+      "neighbor": 0.19999999999999996,
+      "nuisance": 0.13559322033898302
+    },
+    "known_by_group": {
+      "Chaetoceros_spp": 0.152,
+      "Leptocylindrus_spp": 0.6733466933867736,
+      "Proboscia_spp._Rhizosolenia_spp": 0.84,
+      "Pyramimonas_spp": 0.466,
+      "Thalassionema_spp": 0.112
+    },
+    "best_worst_unknown_at_90_known": 0.75
+  }
+}

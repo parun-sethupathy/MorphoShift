@@ -1,0 +1,28 @@
+{
+  "architecture": "frozen OpenAI CLIP ViT-B/16 top-two SLIC region correction to 11 named concepts",
+  "published_dcbm_reproduction": false,
+  "seed": 42,
+  "max_epochs": 30,
+  "patience": 7,
+  "optimizer": "AdamW",
+  "lr": 0.0001,
+  "class_head_source": "C:\\Users\\prune\\OneDrive\\Desktop\\XAI CBM STUFF\\XAI CBM Coalations\\MorphoShift_Master\\med_acceptance\\runs\\016_clip_adapter_seed42\\scaled_rerun\\shared_measured_class_head.joblib",
+  "class_head_sha256": "776870c1d4920bf5f3954d7112d4d9e3388825167e796a44b50a0b9c7af70205",
+  "ridge_base_sha256": "58590c31a0a2582a306543e3e5f5466c68f4fe5f706f7695724c1f1ab11e8df1",
+  "protocol_sha256": "95bf8959723b42d415de60c24bc0519092606bc3cdc8225b396d99a1f40ed2e4",
+  "sample_sha256": "b14f9b21c6b3930b659923d89beb7993be47901f25beadb9f92cf0bd1bba1e5e",
+  "concepts": [
+    "Area",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "FeretDiameter",
+    "MinorAxisLength",
+    "Extent",
+    "Area_over_PerimeterSquared",
+    "texture_entropy",
+    "texture_average_contrast",
+    "texture_average_gray_level"
+  ],
+  "reserved_test_evaluated": false
+}

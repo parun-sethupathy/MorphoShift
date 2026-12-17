@@ -1,0 +1,186 @@
+{
+  "WHOI": [
+    {
+      "arm": "base",
+      "macro_f1": 0.7735921291581909,
+      "vs": "base",
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "full",
+      "macro_f1": 0.7962930755987927,
+      "vs": "base",
+      "interval": [
+        0.0064596309641499925,
+        0.03991974182792922
+      ]
+    },
+    {
+      "arm": "add_largest_blob_fraction",
+      "macro_f1": 0.7709783608855043,
+      "vs": "base",
+      "interval": [
+        -0.015380321327692752,
+        0.010582095019341563
+      ]
+    },
+    {
+      "arm": "drop_largest_blob_fraction",
+      "macro_f1": 0.7970830733054155,
+      "vs": "full",
+      "interval": [
+        -0.008912503457431742,
+        0.010367770371490231
+      ]
+    },
+    {
+      "arm": "add_foreground_occupancy",
+      "macro_f1": 0.7763558314172713,
+      "vs": "base",
+      "interval": [
+        -0.008196535666235526,
+        0.013864855213017504
+      ]
+    },
+    {
+      "arm": "drop_foreground_occupancy",
+      "macro_f1": 0.8039059460108859,
+      "vs": "full",
+      "interval": [
+        -0.003443738788157261,
+        0.019433821205177955
+      ]
+    },
+    {
+      "arm": "add_feret_aspect",
+      "macro_f1": 0.7802194264025072,
+      "vs": "base",
+      "interval": [
+        -0.0016651744030115351,
+        0.015555090809228941
+      ]
+    },
+    {
+      "arm": "drop_feret_aspect",
+      "macro_f1": 0.7909830495089132,
+      "vs": "full",
+      "interval": [
+        -0.013669371667317113,
+        0.0028345308021011824
+      ]
+    },
+    {
+      "arm": "add_convex_perimeter_ratio",
+      "macro_f1": 0.7970736095182023,
+      "vs": "base",
+      "interval": [
+        0.009408832042949428,
+        0.038636769476631826
+      ]
+    },
+    {
+      "arm": "drop_convex_perimeter_ratio",
+      "macro_f1": 0.7762321407680789,
+      "vs": "full",
+      "interval": [
+        -0.034522881008689665,
+        -0.00585906476649537
+      ]
+    }
+  ],
+  "SMHI": [
+    {
+      "arm": "base",
+      "macro_f1": 0.881377100916434,
+      "vs": "base",
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "arm": "full",
+      "macro_f1": 0.8413379117865125,
+      "vs": "base",
+      "interval": [
+        -0.07019326291545004,
+        -0.0013161238917057858
+      ]
+    },
+    {
+      "arm": "add_largest_blob_fraction",
+      "macro_f1": 0.8681677840843256,
+      "vs": "base",
+      "interval": [
+        -0.03386160866785832,
+        -0.0008271254789052994
+      ]
+    },
+    {
+      "arm": "drop_largest_blob_fraction",
+      "macro_f1": 0.8467360321845555,
+      "vs": "full",
+      "interval": [
+        -0.004936917682156006,
+        0.021669571722842784
+      ]
+    },
+    {
+      "arm": "add_foreground_occupancy",
+      "macro_f1": 0.8784133779892502,
+      "vs": "base",
+      "interval": [
+        -0.019648546816051226,
+        0.01106270627023632
+      ]
+    },
+    {
+      "arm": "drop_foreground_occupancy",
+      "macro_f1": 0.8661491041059268,
+      "vs": "full",
+      "interval": [
+        -0.013087958205345793,
+        0.053064221808292976
+      ]
+    },
+    {
+      "arm": "add_feret_aspect",
+      "macro_f1": 0.8816997381227685,
+      "vs": "base",
+      "interval": [
+        -0.006601069805103718,
+        0.009277142607791911
+      ]
+    },
+    {
+      "arm": "drop_feret_aspect",
+      "macro_f1": 0.8372669992417884,
+      "vs": "full",
+      "interval": [
+        -0.011709740148474545,
+        0.0011994433763261759
+      ]
+    },
+    {
+      "arm": "add_convex_perimeter_ratio",
+      "macro_f1": 0.8754199029175839,
+      "vs": "base",
+      "interval": [
+        -0.019887192262877607,
+        0.007374396082358269
+      ]
+    },
+    {
+      "arm": "drop_convex_perimeter_ratio",
+      "macro_f1": 0.846913745612841,
+      "vs": "full",
+      "interval": [
+        -0.013110155535930066,
+        0.019245219265289944
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "temperature": 0.776477988584073,
+  "source_raw": {
+    "nll": 0.27579066303143973,
+    "ece_15_equal_width": 0.04702537737097029,
+    "multiclass_brier": 0.13343467780119944
+  },
+  "source_calibrated": {
+    "nll": 0.26290552340580947,
+    "ece_15_equal_width": 0.010836949013675962,
+    "multiclass_brier": 0.12943828409065386
+  },
+  "fold_temperatures": [
+    0.7731842003192735,
+    0.747397224910875,
+    0.8102960620956635
+  ],
+  "source_folds": 3,
+  "calibration_rule": "NLL improves >=.01 and ECE does not increase"
+}

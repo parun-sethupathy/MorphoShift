@@ -1,0 +1,193 @@
+{
+ "n_train_days": 32,
+ "n_test_days": 23,
+ "moved_by_same_date_rule": [
+  "LTER-MC|20240206"
+ ],
+ "last_train_date": "20240205",
+ "cut_date_first_test": "20240206",
+ "train_days": [
+  "LTER-MC|20221124",
+  "LTER-MC|20221125",
+  "Capri canyon|20221207",
+  "LTER-MC|20230104",
+  "LTER-MC|20230112",
+  "LTER-MC|20230131",
+  "LTER-MC|20230207",
+  "LTER-MC|20230214",
+  "LTER-MC|20230223",
+  "LTER-MC|20230228",
+  "LTER-MC|20230330",
+  "LTER-MC|20230623",
+  "Sarno river|20230719",
+  "Ammontatura|20230720",
+  "Sarno river|20230720",
+  "Torre del Greco|20230720",
+  "LTER-MC|20230901",
+  "LTER-MC|20230912",
+  "LTER-MC|20231004",
+  "LTER-MC|20231010",
+  "Sarno river|20231017",
+  "Torre del Greco|20231017",
+  "Ammontatura|20231018",
+  "LTER-MC|20231018",
+  "Napoli Porto|20231018",
+  "LTER-MC|20231109",
+  "LTER-MC|20231212",
+  "LTER-MC|20240123",
+  "LTER-MC|20240124",
+  "LTER-MC|20240129",
+  "Sarno river|20240205",
+  "Torre del Greco|20240205"
+ ],
+ "test_days": [
+  "LTER-MC|20240206",
+  "Napoli Porto|20240206",
+  "Torre del Greco|20240206",
+  "LTER-MC|20240214",
+  "LTER-MC|20240215",
+  "LTER-MC|20240220",
+  "LTER-MC|20240227",
+  "LTER-MC|20240308",
+  "LTER-MC|20240315",
+  "LTER-MC|20240404",
+  "LTER-MC|20240405",
+  "LTER-MC|20240422",
+  "LTER-MC|20240423",
+  "Sarno river|20240430",
+  "LTER-MC|20240506",
+  "LTER-MC|20240614",
+  "Napoli Porto|20240618",
+  "LTER-MC|20250121",
+  "Torre del Greco|20250203",
+  "LTER-MC|20250204",
+  "LTER-MC|20250205",
+  "Capri canyon|20250224",
+  "Capri canyon|20250225"
+ ],
+ "station_mix": {
+  "train": {
+   "Ammontatura": 2,
+   "Capri canyon": 1,
+   "LTER-MC": 21,
+   "Napoli Porto": 1,
+   "Sarno river": 4,
+   "Torre del Greco": 3
+  },
+  "test": {
+   "Capri canyon": 2,
+   "LTER-MC": 16,
+   "Napoli Porto": 2,
+   "Sarno river": 1,
+   "Torre del Greco": 2
+  }
+ },
+ "n_crops": {
+  "train": 18850,
+  "test": 18133
+ },
+ "class_counts": {
+  "Asterionellopsis_cf._glacialis": {
+   "train": 952,
+   "test": 3125
+  },
+  "Centric_diatoms": {
+   "train": 1993,
+   "test": 459
+  },
+  "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": {
+   "train": 750,
+   "test": 396
+  },
+  "Chaetoceros_spp": {
+   "train": 6008,
+   "test": 3859
+  },
+  "Cryptophyceae": {
+   "train": 1046,
+   "test": 595
+  },
+  "Haslea_silbo": {
+   "train": 1597,
+   "test": 180
+  },
+  "Hemiaulus_hauckii_Hemiaulus_sinensis": {
+   "train": 738,
+   "test": 1450
+  },
+  "Leptocylindrus_spp": {
+   "train": 1453,
+   "test": 1468
+  },
+  "Proboscia_spp._Rhizosolenia_spp": {
+   "train": 224,
+   "test": 1476
+  },
+  "Prorocentrum_redfieldii": {
+   "train": 520,
+   "test": 945
+  },
+  "Pyramimonas_spp": {
+   "train": 938,
+   "test": 153
+  },
+  "Scrippsiella_acuminata_like": {
+   "train": 593,
+   "test": 641
+  },
+  "Tenuicylindrus_belgicus": {
+   "train": 480,
+   "test": 1105
+  },
+  "Thalassionema_spp": {
+   "train": 298,
+   "test": 1917
+  },
+  "Thalassiosira_gravida": {
+   "train": 1260,
+   "test": 364
+  }
+ },
+ "scored_classes": [
+  "Asterionellopsis_cf._glacialis",
+  "Centric_diatoms",
+  "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus",
+  "Chaetoceros_spp",
+  "Cryptophyceae",
+  "Haslea_silbo",
+  "Hemiaulus_hauckii_Hemiaulus_sinensis",
+  "Leptocylindrus_spp",
+  "Proboscia_spp._Rhizosolenia_spp",
+  "Prorocentrum_redfieldii",
+  "Pyramimonas_spp",
+  "Scrippsiella_acuminata_like",
+  "Tenuicylindrus_belgicus",
+  "Thalassionema_spp",
+  "Thalassiosira_gravida"
+ ],
+ "excluded_classes": [],
+ "g8_days": {
+  "total": 42,
+  "in_test_block": 16
+ },
+ "inner_splits": [
+  {
+   "fit_crops": 13247,
+   "assess_crops": 5603,
+   "fit_days": 22,
+   "fit_classes": 15
+  },
+  {
+   "fit_crops": 12113,
+   "assess_crops": 6737,
+   "fit_days": 22,
+   "fit_classes": 15
+  },
+  {
+   "fit_crops": 12340,
+   "assess_crops": 6510,
+   "fit_days": 20,
+   "fit_classes": 15
+  }
+ ]
+}

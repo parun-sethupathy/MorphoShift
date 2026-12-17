@@ -1,0 +1,36 @@
+{
+ "identity_reproduction": {
+  "n": 200,
+  "sample_seed": 42,
+  "min_cosine": 0.9999997533863277,
+  "min_cosine_embedding_only": 0.999999745326612,
+  "max_abs_diff": 0.015625,
+  "passed": true
+ },
+ "panel_noise03": {
+  "n": 1000,
+  "pixels_equal_to_run044_corrupted": 1000,
+  "min_cosine": 0.9999999999999998,
+  "max_abs_diff": 0.0,
+  "passed": true
+ },
+ "augmentation_044": {
+  "n": 20,
+  "regeneration_deterministic": true,
+  "features_byte_equal": 20,
+  "max_abs_diff": 0.0,
+  "min_cosine": 0.9999999999999998,
+  "control_clean_vs_cached_max_abs_diff": 1.515625,
+  "passed": true
+ },
+ "default_path_reproduces_stage2_seed42_fold0": {
+  "IMG090": {
+   "clean_differences": 0,
+   "noise03_differences": 0
+  },
+  "IMG092": {
+   "clean_differences": 0,
+   "noise03_differences": 0
+  }
+ }
+}

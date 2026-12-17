@@ -1,0 +1,170 @@
+{
+  "checksums": {
+    "list_of_images.csv": {
+      "actual": "a35286d61debde1b58a317d6d5250eb7",
+      "expected": "a35286d61debde1b58a317d6d5250eb7"
+    },
+    "FeaturesV2.zip": {
+      "actual": "0edca551776177aab9b46e0a520665a6",
+      "expected": "0edca551776177aab9b46e0a520665a6"
+    },
+    "FeaturesV4.zip": {
+      "actual": "5201110f3e90c3a7ac965b7bf9ba7c3b",
+      "expected": "5201110f3e90c3a7ac965b7bf9ba7c3b"
+    }
+  },
+  "index_rows": 77271,
+  "index_unique_roi": 77265,
+  "ambiguous_roi": {
+    "D20240110T133217_IFCB181_03666": [
+      "Chaetoceros_spp",
+      "Phaeocystis_jahnii"
+    ],
+    "D20240206T173943_IFCB181_00187": [
+      "Ciliates",
+      "Mesodinium_spp"
+    ],
+    "D20240219T232316_IFCB181_04648": [
+      "Pseudo-nitzschia_spp._5_cells",
+      "Pseudo-nitzschia_spp._6_cells"
+    ],
+    "D20240220T091442_IFCB181_02000": [
+      "Pseudo-nitzschia_spp._5_cells",
+      "Pseudo-nitzschia_spp._6_cells"
+    ],
+    "D20240227T031917_IFCB181_00582": [
+      "Pseudo-nitzschia_spp._5_cells",
+      "Pseudo-nitzschia_spp._6_cells"
+    ],
+    "D20240315T144326_IFCB181_02966": [
+      "Chaetoceros_socialis",
+      "Chaetoceros_spp"
+    ]
+  },
+  "v2_unique_roi": 77265,
+  "v2_duplicate_rows": 6,
+  "v4_unique_roi": 77265,
+  "v4_duplicate_rows": 6,
+  "index_missing_v2": 0,
+  "index_missing_v4": 0,
+  "v2_extra_roi": 0,
+  "v4_extra_roi": 0,
+  "label_mismatch_count": 22,
+  "label_mismatch_examples": [
+    "D20221129T114643_IFCB181_02378",
+    "D20221129T121029_IFCB181_01127",
+    "D20221206T150427_IFCB181_00151",
+    "D20230104T131714_IFCB181_01272",
+    "D20230207T143717_IFCB181_00013",
+    "D20230623T132327_IFCB181_00122",
+    "D20230623T132327_IFCB181_00463",
+    "D20230719T072550_IFCB181_00373",
+    "D20230719T074647_IFCB181_00187",
+    "D20230719T080752_IFCB181_00403",
+    "D20230719T082857_IFCB181_00141",
+    "D20230719T123708_IFCB181_00355",
+    "D20230901T100332_IFCB181_00053",
+    "D20230901T102451_IFCB181_00014",
+    "D20231010T130230_IFCB181_00221",
+    "D20231018T075017_IFCB181_00793",
+    "D20240110T133217_IFCB181_02126",
+    "D20240110T133217_IFCB181_02719",
+    "D20240110T133217_IFCB181_05402",
+    "D20240129T170753_IFCB181_00106"
+  ],
+  "v2_nonfinite_raw": {},
+  "v4_nonfinite_raw": {},
+  "nonfinite_joined": {},
+  "invalid_range_joined": {},
+  "usable_joined_rows": 77237,
+  "selected_features": {
+    "V4": [
+      "Area",
+      "Eccentricity",
+      "Solidity",
+      "numBlobs"
+    ],
+    "V2": [
+      "texture_entropy"
+    ]
+  },
+  "feature_stats": {
+    "Area": {
+      "min": 0.0,
+      "p01": 119.0,
+      "median": 1990.0,
+      "p99": 27524.28,
+      "max": 972866.0,
+      "iqr": 3874.0
+    },
+    "Eccentricity": {
+      "min": 0.0,
+      "p01": 0.25533694068,
+      "median": 0.939253501,
+      "p99": 0.99983036608,
+      "max": 0.999979547,
+      "iqr": 0.195391392
+    },
+    "Solidity": {
+      "min": 0.0,
+      "p01": 0.13856440652000002,
+      "median": 0.806451613,
+      "p99": 0.9737454546400001,
+      "max": 0.994219653,
+      "iqr": 0.23096675899999997
+    },
+    "numBlobs": {
+      "min": 0.0,
+      "p01": 1.0,
+      "median": 1.0,
+      "p99": 8.0,
+      "max": 50.0,
+      "iqr": 1.0
+    },
+    "texture_entropy": {
+      "min": 0.0,
+      "p01": 4.836615999999999,
+      "median": 6.3958,
+      "p99": 7.0967,
+      "max": 7.5407,
+      "iqr": 0.5794000000000006
+    }
+  },
+  "feature_pearson": [
+    [
+      1.0,
+      0.09275996003784631,
+      -0.08058227244589522,
+      0.007935545096608817,
+      0.1725672995047575
+    ],
+    [
+      0.09275996003784631,
+      1.0,
+      -0.338904074196415,
+      0.06463792676245814,
+      -0.04752250546263322
+    ],
+    [
+      -0.08058227244589522,
+      -0.33890407419641494,
+      1.0,
+      -0.2043912159151085,
+      0.36992052010512705
+    ],
+    [
+      0.007935545096608815,
+      0.06463792676245814,
+      -0.2043912159151085,
+      1.0,
+      -0.2366345745517595
+    ],
+    [
+      0.17256729950475747,
+      -0.04752250546263322,
+      0.36992052010512705,
+      -0.23663457455175949,
+      0.9999999999999999
+    ]
+  ]
+}

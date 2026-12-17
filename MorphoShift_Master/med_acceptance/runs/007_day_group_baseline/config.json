@@ -1,0 +1,117 @@
+{
+  "source_sha256": "3fc88c663034296957ac75c75838a726e599ed750901a2b2dc42a28e8ca68e63",
+  "seed": 42,
+  "group": "same station and date encoded in ROI filename; time zone unspecified",
+  "classes": [
+    "Chaetoceros_spp",
+    "Asterionellopsis_cf._glacialis",
+    "Leptocylindrus_spp",
+    "Thalassionema_spp",
+    "Centric_diatoms",
+    "Hemiaulus_hauckii_Hemiaulus_sinensis",
+    "Haslea_silbo",
+    "Tenuicylindrus_belgicus",
+    "Proboscia_spp._Rhizosolenia_spp",
+    "Cryptophyceae",
+    "Thalassiosira_gravida",
+    "Pyramimonas_spp",
+    "Prorocentrum_redfieldii",
+    "Scrippsiella_acuminata_like",
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus"
+  ],
+  "features": [
+    "Area",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "texture_entropy"
+  ],
+  "role_counts": {
+    "train": 27385,
+    "reserved_test": 11223,
+    "development": 9598
+  },
+  "group_counts": {
+    "development": 13,
+    "reserved_test": 17,
+    "train": 42
+  },
+  "class_counts": {
+    "Chaetoceros_spp": {
+      "development": 2438,
+      "reserved_test": 2826,
+      "train": 7429
+    },
+    "Asterionellopsis_cf._glacialis": {
+      "development": 1221,
+      "reserved_test": 1469,
+      "train": 2856
+    },
+    "Leptocylindrus_spp": {
+      "development": 1048,
+      "reserved_test": 1166,
+      "train": 1873
+    },
+    "Thalassionema_spp": {
+      "development": 389,
+      "reserved_test": 730,
+      "train": 1826
+    },
+    "Centric_diatoms": {
+      "development": 652,
+      "reserved_test": 646,
+      "train": 1800
+    },
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": {
+      "development": 580,
+      "reserved_test": 463,
+      "train": 1608
+    },
+    "Haslea_silbo": {
+      "development": 320,
+      "reserved_test": 715,
+      "train": 1457
+    },
+    "Tenuicylindrus_belgicus": {
+      "development": 265,
+      "reserved_test": 636,
+      "train": 1320
+    },
+    "Proboscia_spp._Rhizosolenia_spp": {
+      "development": 419,
+      "reserved_test": 177,
+      "train": 1281
+    },
+    "Cryptophyceae": {
+      "development": 431,
+      "reserved_test": 381,
+      "train": 1210
+    },
+    "Thalassiosira_gravida": {
+      "development": 463,
+      "reserved_test": 788,
+      "train": 1161
+    },
+    "Pyramimonas_spp": {
+      "development": 115,
+      "reserved_test": 292,
+      "train": 976
+    },
+    "Prorocentrum_redfieldii": {
+      "development": 563,
+      "reserved_test": 229,
+      "train": 902
+    },
+    "Scrippsiella_acuminata_like": {
+      "development": 355,
+      "reserved_test": 161,
+      "train": 879
+    },
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": {
+      "development": 339,
+      "reserved_test": 544,
+      "train": 807
+    }
+  },
+  "reserved_test_evaluated": false
+}

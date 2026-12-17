@@ -1,0 +1,65 @@
+{
+  "winner": "interaction23",
+  "baseline": {
+    "macro_f1": 0.8814473346149396,
+    "accuracy": 0.8809126901437799,
+    "per_class_recall": {
+      "Asterionellopsis_cf._glacialis": 0.959049959049959,
+      "Centric_diatoms": 0.7822085889570553,
+      "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.799410029498525,
+      "Chaetoceros_spp": 0.7432321575061526,
+      "Cryptophyceae": 0.9976798143851509,
+      "Haslea_silbo": 0.996875,
+      "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.9655172413793104,
+      "Leptocylindrus_spp": 0.9122137404580153,
+      "Proboscia_spp._Rhizosolenia_spp": 0.8926014319809069,
+      "Prorocentrum_redfieldii": 1.0,
+      "Pyramimonas_spp": 0.6434782608695652,
+      "Scrippsiella_acuminata_like": 0.9887323943661972,
+      "Tenuicylindrus_belgicus": 0.9584905660377359,
+      "Thalassionema_spp": 0.9357326478149101,
+      "Thalassiosira_gravida": 0.9632829373650108
+    },
+    "measured_macro_f1": 0.8792401743134561,
+    "corrected": 401,
+    "broken": 440,
+    "replacement_net": -39,
+    "break_rate": 0.05204021289178001,
+    "global_nmae": 0.24857356018722934
+  },
+  "selected": {
+    "macro_f1": 0.88561418087803,
+    "accuracy": 0.8865388622629714,
+    "per_class_recall": {
+      "Asterionellopsis_cf._glacialis": 0.9672399672399672,
+      "Centric_diatoms": 0.7791411042944786,
+      "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.7787610619469026,
+      "Chaetoceros_spp": 0.748974569319114,
+      "Cryptophyceae": 0.9976798143851509,
+      "Haslea_silbo": 0.996875,
+      "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.9741379310344828,
+      "Leptocylindrus_spp": 0.9322519083969466,
+      "Proboscia_spp._Rhizosolenia_spp": 0.8949880668257757,
+      "Prorocentrum_redfieldii": 0.9982238010657194,
+      "Pyramimonas_spp": 0.6347826086956522,
+      "Scrippsiella_acuminata_like": 0.9887323943661972,
+      "Tenuicylindrus_belgicus": 0.9622641509433962,
+      "Thalassionema_spp": 0.9562982005141388,
+      "Thalassiosira_gravida": 0.9740820734341252
+    },
+    "measured_macro_f1": 0.8880728284538278,
+    "corrected": 390,
+    "broken": 407,
+    "replacement_net": -17,
+    "break_rate": 0.04783170760371371,
+    "global_nmae": 0.24857356018722934
+  },
+  "promoted": true,
+  "paired_f1_gain_interval_95": [
+    -0.0020247437804789214,
+    0.011696166229767824
+  ],
+  "recovered_from_saved_predictions": true,
+  "reserved_test_evaluated": false,
+  "da_flowcam_evaluated": false
+}

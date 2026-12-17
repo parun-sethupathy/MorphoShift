@@ -1,0 +1,47 @@
+{
+  "inputs": {
+    "config.json": "27bffb93098b5a29766fd34a782712872ef910d97d61e2ef109552e1233b6c3c",
+    "manifest.csv": "fdf74e01d4bd97ae284a71d005a9b4294d8e29d4603e46da5a85e9c3dd70e797",
+    "matched_ebm.joblib": "c475233e23ccb7638680764b13cc1d95d11f69d8900dec98b4587177b457e646",
+    "clean_scoring.npz": "8fb69b018100cba1865799ceef33a8a318d77f18266a4734a2cefe04c9c6e2c3",
+    "noise03_scoring.npz": "b833dd657def3ada0816dd25f918a76764b01746511aa5054a31a4cd9ad2d1b0",
+    "training_noise_augmentation.npz": "54e8fe245f537b5a2ddf4f72e4e7dbaa8765e571d997124f0f16d9de827678b2",
+    "source_md5": "545596d0ec137e70b44cdddf5d28bec5",
+    "clean_feature_sha256": "179d241c186097a4ae97df2f85efe09fbd8fd011e481532a63123c94db260949"
+  },
+  "manifest_sha256": "40b32b18f5fad71cd4ec976b74419c795ebb63e336322c0af9ecd03b7651c7c6",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 40,
+  "score_station_days": 9,
+  "schema": [
+    "Area",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "FeretDiameter",
+    "MinorAxisLength",
+    "Extent",
+    "Area_over_PerimeterSquared",
+    "texture_entropy",
+    "texture_average_contrast",
+    "texture_average_gray_level",
+    "mirror_asymmetry_over_span",
+    "half_turn_asymmetry_over_span",
+    "quarter_turn_asymmetry_over_span",
+    "gray_level_skew",
+    "estimated_biovolume",
+    "grid_edge_density",
+    "grid_edge_alignment",
+    "grid_repetition_strength",
+    "contrast_vertical_reflection_difference",
+    "contrast_horizontal_reflection_difference",
+    "contrast_half_turn_difference",
+    "contrast_quarter_turn_difference"
+  ],
+  "reserved_test_evaluated": false,
+  "da_flowcam_evaluated": false
+}

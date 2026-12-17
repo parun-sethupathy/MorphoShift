@@ -1,0 +1,98 @@
+{
+  "split_sha256": "cee2fa301502a8a16815a19f0e1f8afd04064cb20642797c920afd6131700161",
+  "sample_sha256": "b14f9b21c6b3930b659923d89beb7993be47901f25beadb9f92cf0bd1bba1e5e",
+  "source_zip_sha256": {
+    "FeaturesV2.zip": "63e3dc62b4d53f0a47cb76d2321fecf9d494239e9c95da2be6163f2af5bfd0ba",
+    "FeaturesV4.zip": "7bd56e876de3a598cd69557d2a76fb1d6d4a1a68ec13d47089a618c76d39e6d4"
+  },
+  "rows": {
+    "train": 27385,
+    "development": 9598
+  },
+  "candidate_audit": {
+    "mirror_asymmetry_over_span": {
+      "source_train_quantiles": [
+        0.0006937099960489925,
+        0.0014931593436898598,
+        0.0040762348641905895,
+        0.01931111111111111,
+        0.07278908216476188,
+        0.17061958045236142,
+        0.6689513108614232
+      ],
+      "source_train_iqr": 0.027175082316160573,
+      "max_abs_spearman_to_retained": 0.49294940333786014,
+      "fraction_raw_above_one": 0.0,
+      "problems": []
+    },
+    "half_turn_asymmetry_over_span": {
+      "source_train_quantiles": [
+        0.000870979865771812,
+        0.001992427711549852,
+        0.0049475435241729164,
+        0.02463393501805054,
+        0.08582679395293503,
+        0.20450194728348572,
+        0.6707557603686636
+      ],
+      "source_train_iqr": 0.03234031176702576,
+      "max_abs_spearman_to_retained": 0.8151494267576387,
+      "fraction_raw_above_one": 0.0,
+      "problems": []
+    },
+    "quarter_turn_asymmetry_over_span": {
+      "source_train_quantiles": [
+        0.0031909510086455327,
+        0.01237077140612726,
+        0.04210638903205855,
+        0.15983788546255506,
+        0.2618343850236271,
+        0.5958287328103367,
+        1.829172932330827
+      ],
+      "source_train_iqr": 0.12487757836569024,
+      "max_abs_spearman_to_retained": 0.6531793560707547,
+      "fraction_raw_above_one": 0.0009129085265656381,
+      "problems": []
+    },
+    "gray_level_skew": {
+      "source_train_quantiles": [
+        -9.4646,
+        -4.873944,
+        -2.5876599999999996,
+        -0.18925,
+        2.30376,
+        4.271547999999998,
+        8.0128
+      ],
+      "source_train_iqr": 2.5692000000000004,
+      "max_abs_spearman_to_retained": 0.9214751294555674,
+      "fraction_raw_above_one": 0.26857768851561076,
+      "problems": []
+    },
+    "estimated_biovolume": {
+      "source_train_quantiles": [
+        3.5929993390523634,
+        5.095417353366271,
+        7.581370290998745,
+        10.064764177543125,
+        11.78796554944318,
+        13.100525108205302,
+        16.28320457163144
+      ],
+      "source_train_iqr": 2.3716796616009717,
+      "max_abs_spearman_to_retained": 0.7912200594770428,
+      "fraction_raw_above_one": 1.0,
+      "problems": []
+    }
+  },
+  "proposed_retained": [
+    "mirror_asymmetry_over_span",
+    "half_turn_asymmetry_over_span",
+    "quarter_turn_asymmetry_over_span",
+    "gray_level_skew",
+    "estimated_biovolume"
+  ],
+  "uses_class_scores": false,
+  "reserved_test_evaluated": false
+}

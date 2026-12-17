@@ -1,0 +1,33 @@
+{
+ "rows": 36983,
+ "failures": 0,
+ "nan_rows": 0,
+ "nan_per_column": {
+  "ifcb_texture_average_gray_level": 0,
+  "ifcb_texture_average_contrast": 0,
+  "ifcb_texture_smoothness": 0,
+  "ifcb_texture_third_moment": 0,
+  "ifcb_texture_uniformity": 0,
+  "ifcb_texture_entropy": 0,
+  "rw_ring_band_1": 0,
+  "rw_ring_band_2": 0,
+  "rw_ring_band_3": 0,
+  "rw_ring_band_4": 0,
+  "rw_ring_band_5": 0,
+  "rw_ring_band_6": 0,
+  "rw_ring_band_7": 0,
+  "rw_ring_band_8": 0,
+  "rw_ring_band_9": 0,
+  "rw_ring_band_10": 0,
+  "rw_wedge_band_1": 0,
+  "rw_wedge_band_2": 0,
+  "rw_wedge_band_3": 0,
+  "rw_wedge_band_4": 0,
+  "rw_wedge_band_5": 0,
+  "rw_wedge_band_6": 0,
+  "rw_wedge_band_7": 0,
+  "rw_wedge_band_8": 0,
+  "rw_log_power_integral": 0,
+  "rw_power_ratio": 0
+ }
+}

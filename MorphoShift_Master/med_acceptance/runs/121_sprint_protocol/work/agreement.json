@@ -1,0 +1,120 @@
+{
+ "threshold_pct": 2.0,
+ "n_training_crops": 27385,
+ "space": "model-input space (log1p where run 020 applies it)",
+ "inputs": {
+  "Area": {
+   "median_abs_diff_pct_of_iqr": 0.0,
+   "iqr": 1.5577815757481348,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": true
+  },
+  "Eccentricity": {
+   "median_abs_diff_pct_of_iqr": 0.0357,
+   "iqr": 0.15262810599999999,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": true
+  },
+  "Solidity": {
+   "median_abs_diff_pct_of_iqr": 0.5157,
+   "iqr": 0.24122527100000002,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": true
+  },
+  "numBlobs": {
+   "median_abs_diff_pct_of_iqr": 0.0,
+   "iqr": 0.4054651081081645,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": true
+  },
+  "FeretDiameter": {
+   "median_abs_diff_pct_of_iqr": 28.2697,
+   "iqr": 1.109481960905013,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": false
+  },
+  "MinorAxisLength": {
+   "median_abs_diff_pct_of_iqr": 0.0618,
+   "iqr": 0.8115945422332453,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": true
+  },
+  "Extent": {
+   "median_abs_diff_pct_of_iqr": 0.0,
+   "iqr": 0.341219997,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": true
+  },
+  "Area_over_PerimeterSquared": {
+   "median_abs_diff_pct_of_iqr": 4.3577,
+   "iqr": 0.039175397,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": false
+  },
+  "texture_entropy": {
+   "median_abs_diff_pct_of_iqr": 25.6224,
+   "iqr": 0.5773999999999999,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": false
+  },
+  "texture_average_contrast": {
+   "median_abs_diff_pct_of_iqr": 38.2685,
+   "iqr": 10.576000000000008,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": false
+  },
+  "texture_average_gray_level": {
+   "median_abs_diff_pct_of_iqr": 69.0987,
+   "iqr": 20.659999999999982,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": false
+  },
+  "mirror_asymmetry_over_span": {
+   "median_abs_diff_pct_of_iqr": 21.4873,
+   "iqr": 0.027175082316160573,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": false
+  },
+  "half_turn_asymmetry_over_span": {
+   "median_abs_diff_pct_of_iqr": 22.056,
+   "iqr": 0.03234031176702576,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": false
+  },
+  "quarter_turn_asymmetry_over_span": {
+   "median_abs_diff_pct_of_iqr": 20.792,
+   "iqr": 0.12487757836569024,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": false
+  },
+  "gray_level_skew": {
+   "median_abs_diff_pct_of_iqr": 48.3871,
+   "iqr": 2.5692000000000004,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": false
+  },
+  "estimated_biovolume": {
+   "median_abs_diff_pct_of_iqr": 1.7312,
+   "iqr": 2.3716796616009717,
+   "n_compared": 27385,
+   "n_missing": 0,
+   "passed": true
+  }
+ },
+ "n_passed": 7
+}

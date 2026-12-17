@@ -1,0 +1,10 @@
+{
+  "images": 9598,
+  "predicted_concept_macro_f1": 0.5987325092465215,
+  "measured_concept_macro_f1": 0.655451118597458,
+  "corrected": 1566,
+  "broken": 1196,
+  "head_training": "published measured concepts only",
+  "human_reference": false,
+  "reserved_test_evaluated": false
+}

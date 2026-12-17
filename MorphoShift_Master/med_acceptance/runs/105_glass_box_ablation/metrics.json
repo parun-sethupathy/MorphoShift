@@ -1,0 +1,3924 @@
+{
+ "run": "105_glass_box_ablation",
+ "status": "exploratory, training days only",
+ "amendment": "AMENDMENT.md",
+ "folds": "GroupKFold(5) over the 42 training days, 27,385 crops",
+ "current_model": "LIB-R4 (run 096 frozen)",
+ "baseline_gate": {
+  "cv_macro_f1": 91.44,
+  "expected": 91.44,
+  "agreement_run103_base": 1.0,
+  "noise03_drop": 1.62,
+  "passed": true
+ },
+ "configs": {
+  "base": {
+   "config": "base",
+   "cv_macro_f1": 91.44,
+   "accuracy": 91.96,
+   "noise03_macro_f1": 89.82,
+   "noise03_accuracy": 90.12,
+   "mean_residual_share": 0.0731,
+   "mean_residual_share_noise03": 0.0743,
+   "n_terms": 53.0,
+   "n_terms_by_fold": [
+    53,
+    53,
+    53,
+    53,
+    53
+   ],
+   "median_terms_90pct": 30.0,
+   "median_terms_90pct_margin": 31.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 97.44,
+    "Centric_diatoms": 91.26,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 55.75,
+    "Chaetoceros_spp": 90.82,
+    "Cryptophyceae": 95.31,
+    "Haslea_silbo": 99.28,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 95.74,
+    "Leptocylindrus_spp": 89.74,
+    "Proboscia_spp._Rhizosolenia_spp": 88.02,
+    "Prorocentrum_redfieldii": 98.34,
+    "Pyramimonas_spp": 91.93,
+    "Scrippsiella_acuminata_like": 90.13,
+    "Tenuicylindrus_belgicus": 95.85,
+    "Thalassionema_spp": 98.24,
+    "Thalassiosira_gravida": 93.7
+   },
+   "noise03_drop": 1.62,
+   "roughness_native": 11.98454651656222,
+   "roughness_grid": 13.040709162299844,
+   "declared_curves_present": 50,
+   "declared_curves_non_monotonic": 43,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 3,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 5,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 5,
+    "FeretDiameter | Pyramimonas_spp | -": 5,
+    "Area | Cryptophyceae | -": 5,
+    "Eccentricity | Leptocylindrus_spp | +": 5,
+    "Eccentricity | Centric_diatoms | -": 4,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 1,
+    "Solidity | Scrippsiella_acuminata_like | +": 5
+   },
+   "selection": [
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  "g1": {
+   "config": "g1",
+   "cv_macro_f1": 91.32,
+   "accuracy": 91.79,
+   "noise03_macro_f1": 89.72,
+   "noise03_accuracy": 89.94,
+   "mean_residual_share": 0.0731,
+   "mean_residual_share_noise03": 0.0744,
+   "n_terms": 53.0,
+   "n_terms_by_fold": [
+    53,
+    53,
+    53,
+    53,
+    53
+   ],
+   "median_terms_90pct": 30.0,
+   "median_terms_90pct_margin": 31.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 97.44,
+    "Centric_diatoms": 91.17,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 54.92,
+    "Chaetoceros_spp": 90.5,
+    "Cryptophyceae": 95.31,
+    "Haslea_silbo": 99.28,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 95.63,
+    "Leptocylindrus_spp": 89.65,
+    "Proboscia_spp._Rhizosolenia_spp": 87.94,
+    "Prorocentrum_redfieldii": 98.28,
+    "Pyramimonas_spp": 91.87,
+    "Scrippsiella_acuminata_like": 90.14,
+    "Tenuicylindrus_belgicus": 95.85,
+    "Thalassionema_spp": 98.19,
+    "Thalassiosira_gravida": 93.58
+   },
+   "noise03_drop": 1.6,
+   "roughness_native": 11.957567954428898,
+   "roughness_grid": 13.011396488174961,
+   "declared_curves_present": 50,
+   "declared_curves_non_monotonic": 0,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 0,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "Solidity | Chaetoceros_spp | -": 0,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "FeretDiameter | Pyramimonas_spp | -": 0,
+    "Area | Cryptophyceae | -": 0,
+    "Eccentricity | Leptocylindrus_spp | +": 0,
+    "Eccentricity | Centric_diatoms | -": 0,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 0,
+    "Solidity | Scrippsiella_acuminata_like | +": 0
+   },
+   "selection": [
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "gain_vs_base": {
+    "diff_pp": -0.12,
+    "lo_pp": -0.25,
+    "hi_pp": -0.0,
+    "fixes": 28,
+    "breaks": 75,
+    "per_fold_pp": [
+     -0.07,
+     -0.64,
+     -0.16,
+     -0.28,
+     -0.06
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.02,
+    "lo_pp": -0.09,
+    "hi_pp": 0.1
+   }
+  },
+  "top10": {
+   "config": "top10",
+   "cv_macro_f1": 85.68,
+   "accuracy": 85.48,
+   "noise03_macro_f1": 84.82,
+   "noise03_accuracy": 84.45,
+   "mean_residual_share": 0.0,
+   "mean_residual_share_noise03": 0.0,
+   "n_terms": 10.0,
+   "n_terms_by_fold": [
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "median_terms_90pct": 7.0,
+   "median_terms_90pct_margin": 7.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 91.51,
+    "Centric_diatoms": 88.32,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 44.61,
+    "Chaetoceros_spp": 83.32,
+    "Cryptophyceae": 89.69,
+    "Haslea_silbo": 98.76,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 89.41,
+    "Leptocylindrus_spp": 77.59,
+    "Proboscia_spp._Rhizosolenia_spp": 78.37,
+    "Prorocentrum_redfieldii": 95.18,
+    "Pyramimonas_spp": 85.71,
+    "Scrippsiella_acuminata_like": 85.51,
+    "Tenuicylindrus_belgicus": 92.93,
+    "Thalassionema_spp": 94.68,
+    "Thalassiosira_gravida": 89.59
+   },
+   "noise03_drop": 0.86,
+   "roughness_native": 19.022927576746422,
+   "roughness_grid": 18.530202690246345,
+   "declared_curves_present": 34,
+   "declared_curves_non_monotonic": 31,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 0,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "FeretDiameter | Pyramimonas_spp | -": 5,
+    "Area | Cryptophyceae | -": 4,
+    "Eccentricity | Leptocylindrus_spp | +": 5,
+    "Eccentricity | Centric_diatoms | -": 3,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 5,
+    "Solidity | Scrippsiella_acuminata_like | +": 4
+   },
+   "selection": [
+    {
+     "terms": [
+      "MinorAxisLength",
+      "grid_edge_alignment",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Solidity",
+      "Eccentricity",
+      "quarter_turn_asymmetry_over_span",
+      "Area",
+      "FeretDiameter",
+      "Extent"
+     ]
+    },
+    {
+     "terms": [
+      "grid_edge_alignment",
+      "Eccentricity",
+      "MinorAxisLength",
+      "half_turn_asymmetry_over_span",
+      "Solidity",
+      "contrast_quarter_turn_difference",
+      "Area",
+      "FeretDiameter",
+      "quarter_turn_asymmetry_over_span",
+      "Extent"
+     ]
+    },
+    {
+     "terms": [
+      "MinorAxisLength",
+      "grid_edge_alignment",
+      "Eccentricity",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Solidity",
+      "Area",
+      "FeretDiameter",
+      "quarter_turn_asymmetry_over_span",
+      "skel_width_mean_rel"
+     ]
+    },
+    {
+     "terms": [
+      "MinorAxisLength",
+      "grid_edge_alignment",
+      "Eccentricity",
+      "half_turn_asymmetry_over_span",
+      "FeretDiameter",
+      "Solidity",
+      "contrast_quarter_turn_difference",
+      "quarter_turn_asymmetry_over_span",
+      "skel_width_cv",
+      "grid_edge_density"
+     ]
+    },
+    {
+     "terms": [
+      "grid_edge_alignment",
+      "MinorAxisLength",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Eccentricity",
+      "FeretDiameter",
+      "Solidity",
+      "quarter_turn_asymmetry_over_span",
+      "Area",
+      "grid_edge_density"
+     ]
+    }
+   ],
+   "gain_vs_base": {
+    "diff_pp": -5.76,
+    "lo_pp": -9.12,
+    "hi_pp": -4.61,
+    "fixes": 464,
+    "breaks": 2237,
+    "per_fold_pp": [
+     -7.42,
+     -12.35,
+     -8.88,
+     -5.38,
+     -11.44
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.76,
+    "lo_pp": -1.54,
+    "hi_pp": -0.22
+   }
+  },
+  "top15": {
+   "config": "top15",
+   "cv_macro_f1": 86.94,
+   "accuracy": 86.93,
+   "noise03_macro_f1": 86.2,
+   "noise03_accuracy": 86.05,
+   "mean_residual_share": 0.0113,
+   "mean_residual_share_noise03": 0.0122,
+   "n_terms": 15.0,
+   "n_terms_by_fold": [
+    15,
+    15,
+    15,
+    15,
+    15
+   ],
+   "median_terms_90pct": 10.0,
+   "median_terms_90pct_margin": 10.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 93.52,
+    "Centric_diatoms": 89.09,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 45.81,
+    "Chaetoceros_spp": 85.24,
+    "Cryptophyceae": 91.91,
+    "Haslea_silbo": 99.0,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 91.5,
+    "Leptocylindrus_spp": 78.63,
+    "Proboscia_spp._Rhizosolenia_spp": 78.34,
+    "Prorocentrum_redfieldii": 96.05,
+    "Pyramimonas_spp": 87.82,
+    "Scrippsiella_acuminata_like": 86.91,
+    "Tenuicylindrus_belgicus": 93.67,
+    "Thalassionema_spp": 96.41,
+    "Thalassiosira_gravida": 90.16
+   },
+   "noise03_drop": 0.74,
+   "roughness_native": 16.39175964966244,
+   "roughness_grid": 18.058689928324714,
+   "declared_curves_present": 37,
+   "declared_curves_non_monotonic": 33,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 0,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 2,
+    "FeretDiameter | Pyramimonas_spp | -": 5,
+    "Area | Cryptophyceae | -": 5,
+    "Eccentricity | Leptocylindrus_spp | +": 5,
+    "Eccentricity | Centric_diatoms | -": 5,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 1,
+    "Solidity | Scrippsiella_acuminata_like | +": 5
+   },
+   "selection": [
+    {
+     "terms": [
+      "MinorAxisLength",
+      "grid_edge_alignment",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Solidity",
+      "Eccentricity",
+      "quarter_turn_asymmetry_over_span",
+      "Area",
+      "FeretDiameter",
+      "Extent",
+      "grid_edge_density",
+      "skel_width_cv",
+      "efd_h3",
+      "contrast_vertical_reflection_difference",
+      "residual_2"
+     ]
+    },
+    {
+     "terms": [
+      "grid_edge_alignment",
+      "Eccentricity",
+      "MinorAxisLength",
+      "half_turn_asymmetry_over_span",
+      "Solidity",
+      "contrast_quarter_turn_difference",
+      "Area",
+      "FeretDiameter",
+      "quarter_turn_asymmetry_over_span",
+      "Extent",
+      "grid_edge_density",
+      "skel_width_cv",
+      "texture_entropy",
+      "contrast_horizontal_reflection_difference",
+      "skel_width_mean_rel"
+     ]
+    },
+    {
+     "terms": [
+      "MinorAxisLength",
+      "grid_edge_alignment",
+      "Eccentricity",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Solidity",
+      "Area",
+      "FeretDiameter",
+      "quarter_turn_asymmetry_over_span",
+      "skel_width_mean_rel",
+      "Area_over_PerimeterSquared",
+      "skel_width_cv",
+      "grid_edge_density",
+      "texture_entropy",
+      "chain_width_minima"
+     ]
+    },
+    {
+     "terms": [
+      "MinorAxisLength",
+      "grid_edge_alignment",
+      "Eccentricity",
+      "half_turn_asymmetry_over_span",
+      "FeretDiameter",
+      "Solidity",
+      "contrast_quarter_turn_difference",
+      "quarter_turn_asymmetry_over_span",
+      "skel_width_cv",
+      "grid_edge_density",
+      "Area",
+      "Extent",
+      "contrast_vertical_reflection_difference",
+      "residual_2",
+      "texture_entropy"
+     ]
+    },
+    {
+     "terms": [
+      "grid_edge_alignment",
+      "MinorAxisLength",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Eccentricity",
+      "FeretDiameter",
+      "Solidity",
+      "quarter_turn_asymmetry_over_span",
+      "Area",
+      "grid_edge_density",
+      "Extent",
+      "skel_width_cv",
+      "texture_entropy",
+      "chain_width_minima",
+      "Area_over_PerimeterSquared"
+     ]
+    }
+   ],
+   "gain_vs_base": {
+    "diff_pp": -4.5,
+    "lo_pp": -7.27,
+    "hi_pp": -3.53,
+    "fixes": 416,
+    "breaks": 1793,
+    "per_fold_pp": [
+     -5.62,
+     -9.6,
+     -7.81,
+     -4.12,
+     -7.84
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.88,
+    "lo_pp": -1.53,
+    "hi_pp": -0.07
+   }
+  },
+  "top20": {
+   "config": "top20",
+   "cv_macro_f1": 88.43,
+   "accuracy": 88.68,
+   "noise03_macro_f1": 87.4,
+   "noise03_accuracy": 87.42,
+   "mean_residual_share": 0.0428,
+   "mean_residual_share_noise03": 0.0446,
+   "n_terms": 20.0,
+   "n_terms_by_fold": [
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "median_terms_90pct": 13.0,
+   "median_terms_90pct_margin": 13.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 96.15,
+    "Centric_diatoms": 89.21,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 49.18,
+    "Chaetoceros_spp": 86.94,
+    "Cryptophyceae": 93.04,
+    "Haslea_silbo": 99.35,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 92.32,
+    "Leptocylindrus_spp": 84.04,
+    "Proboscia_spp._Rhizosolenia_spp": 81.87,
+    "Prorocentrum_redfieldii": 96.71,
+    "Pyramimonas_spp": 89.13,
+    "Scrippsiella_acuminata_like": 87.15,
+    "Tenuicylindrus_belgicus": 94.07,
+    "Thalassionema_spp": 96.62,
+    "Thalassiosira_gravida": 90.6
+   },
+   "noise03_drop": 1.03,
+   "roughness_native": 15.521067430779098,
+   "roughness_grid": 16.835521838368912,
+   "declared_curves_present": 39,
+   "declared_curves_non_monotonic": 34,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 0,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 4,
+    "FeretDiameter | Pyramimonas_spp | -": 5,
+    "Area | Cryptophyceae | -": 5,
+    "Eccentricity | Leptocylindrus_spp | +": 5,
+    "Eccentricity | Centric_diatoms | -": 4,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 1,
+    "Solidity | Scrippsiella_acuminata_like | +": 5
+   },
+   "selection": [
+    {
+     "terms": [
+      "MinorAxisLength",
+      "grid_edge_alignment",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Solidity",
+      "Eccentricity",
+      "quarter_turn_asymmetry_over_span",
+      "Area",
+      "FeretDiameter",
+      "Extent",
+      "grid_edge_density",
+      "skel_width_cv",
+      "efd_h3",
+      "contrast_vertical_reflection_difference",
+      "residual_2",
+      "chain_width_minima",
+      "texture_entropy",
+      "contrast_half_turn_difference",
+      "contrast_horizontal_reflection_difference",
+      "skel_len_rel"
+     ]
+    },
+    {
+     "terms": [
+      "grid_edge_alignment",
+      "Eccentricity",
+      "MinorAxisLength",
+      "half_turn_asymmetry_over_span",
+      "Solidity",
+      "contrast_quarter_turn_difference",
+      "Area",
+      "FeretDiameter",
+      "quarter_turn_asymmetry_over_span",
+      "Extent",
+      "grid_edge_density",
+      "skel_width_cv",
+      "texture_entropy",
+      "contrast_horizontal_reflection_difference",
+      "skel_width_mean_rel",
+      "estimated_biovolume",
+      "residual_2",
+      "efd_h3",
+      "grid_repetition_strength",
+      "skel_len_rel"
+     ]
+    },
+    {
+     "terms": [
+      "MinorAxisLength",
+      "grid_edge_alignment",
+      "Eccentricity",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Solidity",
+      "Area",
+      "FeretDiameter",
+      "quarter_turn_asymmetry_over_span",
+      "skel_width_mean_rel",
+      "Area_over_PerimeterSquared",
+      "skel_width_cv",
+      "grid_edge_density",
+      "texture_entropy",
+      "chain_width_minima",
+      "Extent",
+      "residual_2",
+      "contrast_horizontal_reflection_difference",
+      "contrast_half_turn_difference",
+      "contrast_vertical_reflection_difference"
+     ]
+    },
+    {
+     "terms": [
+      "MinorAxisLength",
+      "grid_edge_alignment",
+      "Eccentricity",
+      "half_turn_asymmetry_over_span",
+      "FeretDiameter",
+      "Solidity",
+      "contrast_quarter_turn_difference",
+      "quarter_turn_asymmetry_over_span",
+      "skel_width_cv",
+      "grid_edge_density",
+      "Area",
+      "Extent",
+      "contrast_vertical_reflection_difference",
+      "residual_2",
+      "texture_entropy",
+      "chain_width_minima",
+      "residual_0",
+      "texture_average_contrast",
+      "residual_3",
+      "skel_len_rel"
+     ]
+    },
+    {
+     "terms": [
+      "grid_edge_alignment",
+      "MinorAxisLength",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Eccentricity",
+      "FeretDiameter",
+      "Solidity",
+      "quarter_turn_asymmetry_over_span",
+      "Area",
+      "grid_edge_density",
+      "Extent",
+      "skel_width_cv",
+      "texture_entropy",
+      "chain_width_minima",
+      "Area_over_PerimeterSquared",
+      "residual_2",
+      "contrast_half_turn_difference",
+      "texture_average_gray_level",
+      "sym_rot_best_iou",
+      "estimated_biovolume"
+     ]
+    }
+   ],
+   "gain_vs_base": {
+    "diff_pp": -3.01,
+    "lo_pp": -5.02,
+    "hi_pp": -2.46,
+    "fixes": 411,
+    "breaks": 1309,
+    "per_fold_pp": [
+     -4.97,
+     -6.74,
+     -5.59,
+     -1.55,
+     -4.88
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.59,
+    "lo_pp": -1.21,
+    "hi_pp": 0.08
+   }
+  },
+  "top30": {
+   "config": "top30",
+   "cv_macro_f1": 90.34,
+   "accuracy": 90.79,
+   "noise03_macro_f1": 88.84,
+   "noise03_accuracy": 89.0,
+   "mean_residual_share": 0.0617,
+   "mean_residual_share_noise03": 0.0633,
+   "n_terms": 30.0,
+   "n_terms_by_fold": [
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "median_terms_90pct": 18.0,
+   "median_terms_90pct_margin": 19.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 97.27,
+    "Centric_diatoms": 91.13,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 53.39,
+    "Chaetoceros_spp": 89.38,
+    "Cryptophyceae": 93.55,
+    "Haslea_silbo": 99.42,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 94.59,
+    "Leptocylindrus_spp": 88.0,
+    "Proboscia_spp._Rhizosolenia_spp": 85.31,
+    "Prorocentrum_redfieldii": 97.63,
+    "Pyramimonas_spp": 90.63,
+    "Scrippsiella_acuminata_like": 89.06,
+    "Tenuicylindrus_belgicus": 95.31,
+    "Thalassionema_spp": 97.79,
+    "Thalassiosira_gravida": 92.7
+   },
+   "noise03_drop": 1.5,
+   "roughness_native": 14.776161805741655,
+   "roughness_grid": 15.53921348347792,
+   "declared_curves_present": 48,
+   "declared_curves_non_monotonic": 42,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 3,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 4,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 5,
+    "FeretDiameter | Pyramimonas_spp | -": 5,
+    "Area | Cryptophyceae | -": 5,
+    "Eccentricity | Leptocylindrus_spp | +": 5,
+    "Eccentricity | Centric_diatoms | -": 4,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 1,
+    "Solidity | Scrippsiella_acuminata_like | +": 5
+   },
+   "selection": [
+    {
+     "terms": [
+      "MinorAxisLength",
+      "grid_edge_alignment",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Solidity",
+      "Eccentricity",
+      "quarter_turn_asymmetry_over_span",
+      "Area",
+      "FeretDiameter",
+      "Extent",
+      "grid_edge_density",
+      "skel_width_cv",
+      "efd_h3",
+      "contrast_vertical_reflection_difference",
+      "residual_2",
+      "chain_width_minima",
+      "texture_entropy",
+      "contrast_half_turn_difference",
+      "contrast_horizontal_reflection_difference",
+      "skel_len_rel",
+      "residual_0",
+      "skel_end_pts",
+      "grid_edge_alignment & grid_repetition_strength",
+      "Area_over_PerimeterSquared",
+      "mirror_asymmetry_over_span",
+      "skel_width_mean_rel",
+      "texture_average_contrast",
+      "estimated_biovolume",
+      "sym_rot_best_iou",
+      "residual_3"
+     ]
+    },
+    {
+     "terms": [
+      "grid_edge_alignment",
+      "Eccentricity",
+      "MinorAxisLength",
+      "half_turn_asymmetry_over_span",
+      "Solidity",
+      "contrast_quarter_turn_difference",
+      "Area",
+      "FeretDiameter",
+      "quarter_turn_asymmetry_over_span",
+      "Extent",
+      "grid_edge_density",
+      "skel_width_cv",
+      "texture_entropy",
+      "contrast_horizontal_reflection_difference",
+      "skel_width_mean_rel",
+      "estimated_biovolume",
+      "residual_2",
+      "efd_h3",
+      "grid_repetition_strength",
+      "skel_len_rel",
+      "contrast_vertical_reflection_difference",
+      "texture_average_gray_level",
+      "chain_width_minima",
+      "skel_end_pts",
+      "grid_edge_alignment & grid_repetition_strength",
+      "sym_rot_best_iou",
+      "texture_average_contrast",
+      "mirror_asymmetry_over_span",
+      "residual_0",
+      "contrast_half_turn_difference"
+     ]
+    },
+    {
+     "terms": [
+      "MinorAxisLength",
+      "grid_edge_alignment",
+      "Eccentricity",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Solidity",
+      "Area",
+      "FeretDiameter",
+      "quarter_turn_asymmetry_over_span",
+      "skel_width_mean_rel",
+      "Area_over_PerimeterSquared",
+      "skel_width_cv",
+      "grid_edge_density",
+      "texture_entropy",
+      "chain_width_minima",
+      "Extent",
+      "residual_2",
+      "contrast_horizontal_reflection_difference",
+      "contrast_half_turn_difference",
+      "contrast_vertical_reflection_difference",
+      "skel_len_rel",
+      "efd_h3",
+      "sym_rot_best_iou",
+      "skel_tortuosity",
+      "residual_0",
+      "texture_average_gray_level",
+      "mirror_asymmetry_over_span",
+      "texture_average_contrast",
+      "estimated_biovolume",
+      "grid_repetition_strength"
+     ]
+    },
+    {
+     "terms": [
+      "MinorAxisLength",
+      "grid_edge_alignment",
+      "Eccentricity",
+      "half_turn_asymmetry_over_span",
+      "FeretDiameter",
+      "Solidity",
+      "contrast_quarter_turn_difference",
+      "quarter_turn_asymmetry_over_span",
+      "skel_width_cv",
+      "grid_edge_density",
+      "Area",
+      "Extent",
+      "contrast_vertical_reflection_difference",
+      "residual_2",
+      "texture_entropy",
+      "chain_width_minima",
+      "residual_0",
+      "texture_average_contrast",
+      "residual_3",
+      "skel_len_rel",
+      "grid_repetition_strength",
+      "contrast_half_turn_difference",
+      "estimated_biovolume",
+      "efd_h3",
+      "mirror_asymmetry_over_span",
+      "sym_rot_best_iou",
+      "Area_over_PerimeterSquared",
+      "contrast_horizontal_reflection_difference",
+      "skel_end_pts",
+      "skel_tortuosity"
+     ]
+    },
+    {
+     "terms": [
+      "grid_edge_alignment",
+      "MinorAxisLength",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Eccentricity",
+      "FeretDiameter",
+      "Solidity",
+      "quarter_turn_asymmetry_over_span",
+      "Area",
+      "grid_edge_density",
+      "Extent",
+      "skel_width_cv",
+      "texture_entropy",
+      "chain_width_minima",
+      "Area_over_PerimeterSquared",
+      "residual_2",
+      "contrast_half_turn_difference",
+      "texture_average_gray_level",
+      "sym_rot_best_iou",
+      "estimated_biovolume",
+      "skel_tortuosity",
+      "contrast_horizontal_reflection_difference",
+      "skel_width_mean_rel",
+      "efd_h3",
+      "chain_iprof_acf_peak",
+      "skel_end_pts",
+      "texture_average_contrast",
+      "residual_3",
+      "residual_0",
+      "skel_len_rel"
+     ]
+    }
+   ],
+   "gain_vs_base": {
+    "diff_pp": -1.09,
+    "lo_pp": -2.34,
+    "hi_pp": -0.86,
+    "fixes": 316,
+    "breaks": 635,
+    "per_fold_pp": [
+     -1.02,
+     -2.48,
+     -3.01,
+     -2.22,
+     -1.85
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.12,
+    "lo_pp": -0.55,
+    "hi_pp": 0.15
+   }
+  },
+  "l1_10": {
+   "config": "l1_10",
+   "cv_macro_f1": 85.67,
+   "accuracy": 85.52,
+   "noise03_macro_f1": 84.51,
+   "noise03_accuracy": 84.16,
+   "mean_residual_share": 0.0,
+   "mean_residual_share_noise03": 0.0,
+   "n_terms": 10.0,
+   "n_terms_by_fold": [
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "median_terms_90pct": 7.0,
+   "median_terms_90pct_margin": 7.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 91.6,
+    "Centric_diatoms": 88.53,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 44.76,
+    "Chaetoceros_spp": 83.66,
+    "Cryptophyceae": 91.25,
+    "Haslea_silbo": 98.69,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 90.23,
+    "Leptocylindrus_spp": 74.44,
+    "Proboscia_spp._Rhizosolenia_spp": 76.89,
+    "Prorocentrum_redfieldii": 95.28,
+    "Pyramimonas_spp": 87.2,
+    "Scrippsiella_acuminata_like": 85.77,
+    "Tenuicylindrus_belgicus": 92.69,
+    "Thalassionema_spp": 95.13,
+    "Thalassiosira_gravida": 88.95
+   },
+   "noise03_drop": 1.16,
+   "roughness_native": 18.18904070006724,
+   "roughness_grid": 17.887051056303825,
+   "declared_curves_present": 30,
+   "declared_curves_non_monotonic": 27,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 0,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "FeretDiameter | Pyramimonas_spp | -": 2,
+    "Area | Cryptophyceae | -": 5,
+    "Eccentricity | Leptocylindrus_spp | +": 4,
+    "Eccentricity | Centric_diatoms | -": 2,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 4,
+    "Solidity | Scrippsiella_acuminata_like | +": 5
+   },
+   "selection": [
+    {
+     "penalty": 0.2738419634264361,
+     "nonzero": 10,
+     "terms": [
+      "quarter_turn_asymmetry_over_span",
+      "MinorAxisLength",
+      "half_turn_asymmetry_over_span",
+      "Solidity",
+      "Area",
+      "contrast_quarter_turn_difference",
+      "Eccentricity",
+      "FeretDiameter",
+      "grid_edge_alignment",
+      "skel_width_cv"
+     ]
+    },
+    {
+     "penalty": 0.3050527890267025,
+     "nonzero": 10,
+     "terms": [
+      "Eccentricity",
+      "MinorAxisLength",
+      "Area",
+      "half_turn_asymmetry_over_span",
+      "quarter_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Solidity",
+      "grid_edge_alignment",
+      "efd_h3",
+      "texture_entropy"
+     ]
+    },
+    {
+     "penalty": 0.2738419634264361,
+     "nonzero": 10,
+     "terms": [
+      "quarter_turn_asymmetry_over_span",
+      "MinorAxisLength",
+      "contrast_quarter_turn_difference",
+      "Area",
+      "half_turn_asymmetry_over_span",
+      "Solidity",
+      "Eccentricity",
+      "grid_edge_alignment",
+      "skel_width_mean_rel",
+      "skel_width_cv"
+     ]
+    },
+    {
+     "penalty": 0.289026391002245,
+     "nonzero": 10,
+     "terms": [
+      "quarter_turn_asymmetry_over_span",
+      "Eccentricity",
+      "MinorAxisLength",
+      "half_turn_asymmetry_over_span",
+      "FeretDiameter",
+      "Solidity",
+      "Area",
+      "grid_edge_alignment",
+      "skel_width_cv",
+      "texture_average_contrast"
+     ]
+    },
+    {
+     "penalty": 0.2738419634264361,
+     "nonzero": 10,
+     "terms": [
+      "quarter_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "half_turn_asymmetry_over_span",
+      "Area",
+      "texture_entropy",
+      "MinorAxisLength",
+      "FeretDiameter",
+      "Solidity",
+      "grid_edge_alignment",
+      "skel_width_cv"
+     ]
+    }
+   ],
+   "gain_vs_base": {
+    "diff_pp": -5.77,
+    "lo_pp": -9.23,
+    "hi_pp": -4.59,
+    "fixes": 426,
+    "breaks": 2188,
+    "per_fold_pp": [
+     -7.63,
+     -10.84,
+     -9.81,
+     -6.02,
+     -9.19
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.46,
+    "lo_pp": -1.11,
+    "hi_pp": 0.08
+   }
+  },
+  "l1_15": {
+   "config": "l1_15",
+   "cv_macro_f1": 87.26,
+   "accuracy": 87.42,
+   "noise03_macro_f1": 86.61,
+   "noise03_accuracy": 86.55,
+   "mean_residual_share": 0.032,
+   "mean_residual_share_noise03": 0.0338,
+   "n_terms": 15.0,
+   "n_terms_by_fold": [
+    15,
+    15,
+    15,
+    15,
+    15
+   ],
+   "median_terms_90pct": 10.0,
+   "median_terms_90pct_margin": 10.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 94.73,
+    "Centric_diatoms": 89.18,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 46.92,
+    "Chaetoceros_spp": 85.78,
+    "Cryptophyceae": 91.63,
+    "Haslea_silbo": 99.11,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 92.36,
+    "Leptocylindrus_spp": 80.57,
+    "Proboscia_spp._Rhizosolenia_spp": 78.39,
+    "Prorocentrum_redfieldii": 95.55,
+    "Pyramimonas_spp": 87.29,
+    "Scrippsiella_acuminata_like": 87.53,
+    "Tenuicylindrus_belgicus": 94.21,
+    "Thalassionema_spp": 95.75,
+    "Thalassiosira_gravida": 89.9
+   },
+   "noise03_drop": 0.65,
+   "roughness_native": 15.813485836458307,
+   "roughness_grid": 15.815383960271566,
+   "declared_curves_present": 34,
+   "declared_curves_non_monotonic": 30,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 0,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "FeretDiameter | Pyramimonas_spp | -": 4,
+    "Area | Cryptophyceae | -": 5,
+    "Eccentricity | Leptocylindrus_spp | +": 5,
+    "Eccentricity | Centric_diatoms | -": 4,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 2,
+    "Solidity | Scrippsiella_acuminata_like | +": 5
+   },
+   "selection": [
+    {
+     "penalty": 0.09305720409296989,
+     "nonzero": 15,
+     "terms": [
+      "quarter_turn_asymmetry_over_span",
+      "MinorAxisLength",
+      "FeretDiameter",
+      "Solidity",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Area",
+      "Eccentricity",
+      "texture_entropy",
+      "skel_width_cv",
+      "grid_edge_alignment",
+      "Extent",
+      "texture_average_contrast",
+      "contrast_vertical_reflection_difference",
+      "residual_2"
+     ]
+    },
+    {
+     "penalty": 0.17782794100389226,
+     "nonzero": 15,
+     "terms": [
+      "Eccentricity",
+      "quarter_turn_asymmetry_over_span",
+      "texture_entropy",
+      "MinorAxisLength",
+      "Area",
+      "Solidity",
+      "efd_h3",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "Extent",
+      "grid_edge_alignment",
+      "skel_width_cv",
+      "grid_edge_density",
+      "grid_repetition_strength",
+      "texture_average_contrast"
+     ]
+    },
+    {
+     "penalty": 0.11547819846894582,
+     "nonzero": 15,
+     "terms": [
+      "quarter_turn_asymmetry_over_span",
+      "Solidity",
+      "MinorAxisLength",
+      "contrast_quarter_turn_difference",
+      "Area",
+      "texture_entropy",
+      "half_turn_asymmetry_over_span",
+      "skel_width_mean_rel",
+      "Eccentricity",
+      "grid_edge_alignment",
+      "skel_width_cv",
+      "texture_average_contrast",
+      "FeretDiameter",
+      "contrast_vertical_reflection_difference",
+      "residual_2"
+     ]
+    },
+    {
+     "penalty": 0.07498942093324558,
+     "nonzero": 15,
+     "terms": [
+      "quarter_turn_asymmetry_over_span",
+      "Eccentricity",
+      "Solidity",
+      "MinorAxisLength",
+      "FeretDiameter",
+      "contrast_vertical_reflection_difference",
+      "half_turn_asymmetry_over_span",
+      "texture_average_contrast",
+      "Area",
+      "texture_entropy",
+      "skel_width_cv",
+      "grid_edge_density",
+      "grid_edge_alignment",
+      "residual_2",
+      "residual_0"
+     ]
+    },
+    {
+     "penalty": 0.11547819846894582,
+     "nonzero": 15,
+     "terms": [
+      "quarter_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "texture_entropy",
+      "half_turn_asymmetry_over_span",
+      "Area",
+      "FeretDiameter",
+      "Solidity",
+      "MinorAxisLength",
+      "grid_edge_alignment",
+      "skel_width_cv",
+      "texture_average_contrast",
+      "texture_average_gray_level",
+      "Extent",
+      "residual_2",
+      "Eccentricity"
+     ]
+    }
+   ],
+   "gain_vs_base": {
+    "diff_pp": -4.18,
+    "lo_pp": -6.76,
+    "hi_pp": -3.46,
+    "fixes": 399,
+    "breaks": 1643,
+    "per_fold_pp": [
+     -6.04,
+     -8.48,
+     -6.57,
+     -4.54,
+     -6.74
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.97,
+    "lo_pp": -1.85,
+    "hi_pp": -0.12
+   }
+  },
+  "l1_20": {
+   "config": "l1_20",
+   "cv_macro_f1": 88.73,
+   "accuracy": 89.07,
+   "noise03_macro_f1": 87.83,
+   "noise03_accuracy": 87.98,
+   "mean_residual_share": 0.0618,
+   "mean_residual_share_noise03": 0.064,
+   "n_terms": 20.0,
+   "n_terms_by_fold": [
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "median_terms_90pct": 12.0,
+   "median_terms_90pct_margin": 13.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 96.39,
+    "Centric_diatoms": 90.01,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 50.76,
+    "Chaetoceros_spp": 87.52,
+    "Cryptophyceae": 92.2,
+    "Haslea_silbo": 99.38,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 92.94,
+    "Leptocylindrus_spp": 84.63,
+    "Proboscia_spp._Rhizosolenia_spp": 82.32,
+    "Prorocentrum_redfieldii": 96.43,
+    "Pyramimonas_spp": 88.41,
+    "Scrippsiella_acuminata_like": 88.32,
+    "Tenuicylindrus_belgicus": 94.38,
+    "Thalassionema_spp": 95.79,
+    "Thalassiosira_gravida": 91.42
+   },
+   "noise03_drop": 0.9,
+   "roughness_native": 16.20061615037173,
+   "roughness_grid": 16.28689956066815,
+   "declared_curves_present": 36,
+   "declared_curves_non_monotonic": 32,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 0,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 2,
+    "FeretDiameter | Pyramimonas_spp | -": 4,
+    "Area | Cryptophyceae | -": 5,
+    "Eccentricity | Leptocylindrus_spp | +": 5,
+    "Eccentricity | Centric_diatoms | -": 5,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 1,
+    "Solidity | Scrippsiella_acuminata_like | +": 5
+   },
+   "selection": [
+    {
+     "penalty": 0.034289112935751355,
+     "nonzero": 20,
+     "terms": [
+      "FeretDiameter",
+      "quarter_turn_asymmetry_over_span",
+      "Solidity",
+      "MinorAxisLength",
+      "half_turn_asymmetry_over_span",
+      "contrast_quarter_turn_difference",
+      "texture_entropy",
+      "Eccentricity",
+      "Area",
+      "skel_width_cv",
+      "grid_edge_alignment",
+      "Extent",
+      "contrast_vertical_reflection_difference",
+      "texture_average_contrast",
+      "efd_h3",
+      "residual_2",
+      "chain_iprof_acf_peak",
+      "residual_0",
+      "Area_over_PerimeterSquared",
+      "chain_width_minima"
+     ]
+    },
+    {
+     "penalty": 0.07498942093324558,
+     "nonzero": 20,
+     "terms": [
+      "quarter_turn_asymmetry_over_span",
+      "efd_h3",
+      "Eccentricity",
+      "Solidity",
+      "Area",
+      "texture_entropy",
+      "MinorAxisLength",
+      "Extent",
+      "contrast_quarter_turn_difference",
+      "half_turn_asymmetry_over_span",
+      "grid_edge_density",
+      "grid_edge_alignment",
+      "skel_width_cv",
+      "skel_width_mean_rel",
+      "grid_repetition_strength",
+      "mirror_asymmetry_over_span",
+      "texture_average_contrast",
+      "texture_average_gray_level",
+      "residual_2",
+      "residual_0"
+     ]
+    },
+    {
+     "penalty": 0.04141784514364405,
+     "nonzero": 20,
+     "terms": [
+      "Solidity",
+      "quarter_turn_asymmetry_over_span",
+      "MinorAxisLength",
+      "skel_width_mean_rel",
+      "contrast_quarter_turn_difference",
+      "texture_entropy",
+      "Area",
+      "half_turn_asymmetry_over_span",
+      "texture_average_contrast",
+      "contrast_vertical_reflection_difference",
+      "FeretDiameter",
+      "grid_edge_alignment",
+      "Eccentricity",
+      "skel_width_cv",
+      "Extent",
+      "residual_2",
+      "texture_average_gray_level",
+      "residual_0",
+      "Area_over_PerimeterSquared",
+      "chain_width_minima"
+     ]
+    },
+    {
+     "penalty": 0.03924189758484536,
+     "nonzero": 20,
+     "terms": [
+      "quarter_turn_asymmetry_over_span",
+      "Solidity",
+      "FeretDiameter",
+      "Eccentricity",
+      "contrast_vertical_reflection_difference",
+      "MinorAxisLength",
+      "texture_average_contrast",
+      "half_turn_asymmetry_over_span",
+      "Area",
+      "texture_entropy",
+      "skel_width_cv",
+      "grid_edge_density",
+      "grid_edge_alignment",
+      "residual_2",
+      "residual_0",
+      "contrast_quarter_turn_difference",
+      "texture_average_gray_level",
+      "skel_len_rel",
+      "Extent",
+      "residual_3"
+     ]
+    },
+    {
+     "penalty": 0.054246909370113255,
+     "nonzero": 20,
+     "terms": [
+      "contrast_quarter_turn_difference",
+      "quarter_turn_asymmetry_over_span",
+      "texture_entropy",
+      "FeretDiameter",
+      "Area",
+      "half_turn_asymmetry_over_span",
+      "Solidity",
+      "MinorAxisLength",
+      "texture_average_contrast",
+      "grid_edge_alignment",
+      "grid_edge_density",
+      "skel_width_cv",
+      "texture_average_gray_level",
+      "Extent",
+      "skel_width_mean_rel",
+      "residual_2",
+      "Eccentricity",
+      "estimated_biovolume",
+      "chain_iprof_acf_peak",
+      "residual_0"
+     ]
+    }
+   ],
+   "gain_vs_base": {
+    "diff_pp": -2.71,
+    "lo_pp": -4.76,
+    "hi_pp": -2.23,
+    "fixes": 373,
+    "breaks": 1163,
+    "per_fold_pp": [
+     -3.37,
+     -5.44,
+     -4.73,
+     -2.31,
+     -5.93
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.72,
+    "lo_pp": -1.43,
+    "hi_pp": -0.05
+   }
+  },
+  "l1_30": {
+   "config": "l1_30",
+   "cv_macro_f1": 90.34,
+   "accuracy": 90.66,
+   "noise03_macro_f1": 89.69,
+   "noise03_accuracy": 89.82,
+   "mean_residual_share": 0.0684,
+   "mean_residual_share_noise03": 0.0704,
+   "n_terms": 30.0,
+   "n_terms_by_fold": [
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "median_terms_90pct": 18.0,
+   "median_terms_90pct_margin": 19.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 97.23,
+    "Centric_diatoms": 91.5,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 52.64,
+    "Chaetoceros_spp": 88.96,
+    "Cryptophyceae": 93.32,
+    "Haslea_silbo": 99.45,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 94.76,
+    "Leptocylindrus_spp": 87.27,
+    "Proboscia_spp._Rhizosolenia_spp": 84.86,
+    "Prorocentrum_redfieldii": 97.85,
+    "Pyramimonas_spp": 90.5,
+    "Scrippsiella_acuminata_like": 89.89,
+    "Tenuicylindrus_belgicus": 95.46,
+    "Thalassionema_spp": 97.85,
+    "Thalassiosira_gravida": 93.51
+   },
+   "noise03_drop": 0.65,
+   "roughness_native": 14.482891788376259,
+   "roughness_grid": 15.184717297668545,
+   "declared_curves_present": 40,
+   "declared_curves_non_monotonic": 36,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 0,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 5,
+    "FeretDiameter | Pyramimonas_spp | -": 5,
+    "Area | Cryptophyceae | -": 5,
+    "Eccentricity | Leptocylindrus_spp | +": 5,
+    "Eccentricity | Centric_diatoms | -": 5,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 1,
+    "Solidity | Scrippsiella_acuminata_like | +": 5
+   },
+   "selection": [
+    {
+     "penalty": 0.011341944035027569,
+     "nonzero": 30,
+     "terms": [
+      "FeretDiameter",
+      "quarter_turn_asymmetry_over_span",
+      "Solidity",
+      "texture_entropy",
+      "MinorAxisLength",
+      "Eccentricity",
+      "half_turn_asymmetry_over_span",
+      "Area",
+      "contrast_quarter_turn_difference",
+      "Extent",
+      "skel_width_cv",
+      "grid_edge_alignment",
+      "grid_edge_density",
+      "contrast_vertical_reflection_difference",
+      "Area_over_PerimeterSquared",
+      "mirror_asymmetry_over_span",
+      "chain_iprof_acf_peak",
+      "texture_average_contrast",
+      "residual_2",
+      "chain_width_minima",
+      "efd_h3",
+      "residual_0",
+      "contrast_half_turn_difference",
+      "skel_len_rel",
+      "residual_3",
+      "grid_repetition_strength",
+      "sym_rot_best_iou",
+      "texture_average_gray_level",
+      "residual_1",
+      "contrast_horizontal_reflection_difference"
+     ]
+    },
+    {
+     "penalty": 0.01333521432163324,
+     "nonzero": 30,
+     "terms": [
+      "efd_h3",
+      "Solidity",
+      "Extent",
+      "Eccentricity",
+      "skel_width_mean_rel",
+      "mirror_asymmetry_over_span",
+      "grid_edge_density",
+      "texture_entropy",
+      "MinorAxisLength",
+      "quarter_turn_asymmetry_over_span",
+      "Area",
+      "contrast_quarter_turn_difference",
+      "grid_edge_alignment",
+      "half_turn_asymmetry_over_span",
+      "texture_average_contrast",
+      "skel_width_cv",
+      "estimated_biovolume",
+      "texture_average_gray_level",
+      "grid_repetition_strength",
+      "residual_2",
+      "residual_0",
+      "FeretDiameter",
+      "chain_iprof_acf_peak",
+      "contrast_horizontal_reflection_difference",
+      "chain_width_minima",
+      "efd_h2",
+      "contrast_vertical_reflection_difference",
+      "skel_len_rel",
+      "contrast_half_turn_difference",
+      "sym_rot_best_iou"
+     ]
+    },
+    {
+     "penalty": 0.016548170999431813,
+     "nonzero": 30,
+     "terms": [
+      "Solidity",
+      "skel_width_mean_rel",
+      "quarter_turn_asymmetry_over_span",
+      "MinorAxisLength",
+      "contrast_quarter_turn_difference",
+      "texture_entropy",
+      "Area",
+      "contrast_vertical_reflection_difference",
+      "half_turn_asymmetry_over_span",
+      "texture_average_contrast",
+      "Extent",
+      "FeretDiameter",
+      "grid_edge_alignment",
+      "Eccentricity",
+      "skel_width_cv",
+      "chain_width_minima",
+      "residual_2",
+      "texture_average_gray_level",
+      "residual_0",
+      "contrast_half_turn_difference",
+      "chain_iprof_acf_peak",
+      "grid_edge_density",
+      "efd_h2",
+      "grid_repetition_strength",
+      "Area_over_PerimeterSquared",
+      "contrast_horizontal_reflection_difference",
+      "efd_h5",
+      "skel_tortuosity",
+      "skel_len_rel",
+      "mirror_asymmetry_over_span"
+     ]
+    },
+    {
+     "penalty": 0.006978305848598664,
+     "nonzero": 30,
+     "terms": [
+      "quarter_turn_asymmetry_over_span",
+      "contrast_vertical_reflection_difference",
+      "Eccentricity",
+      "Area",
+      "Solidity",
+      "FeretDiameter",
+      "MinorAxisLength",
+      "texture_average_contrast",
+      "half_turn_asymmetry_over_span",
+      "grid_edge_alignment",
+      "skel_width_cv",
+      "grid_edge_density",
+      "residual_2",
+      "texture_entropy",
+      "efd_h3",
+      "sym_rot_best_iou",
+      "residual_3",
+      "texture_average_gray_level",
+      "residual_0",
+      "Extent",
+      "contrast_quarter_turn_difference",
+      "chain_width_minima",
+      "chain_iprof_acf_peak",
+      "skel_len_rel",
+      "mirror_asymmetry_over_span",
+      "contrast_half_turn_difference",
+      "grid_repetition_strength",
+      "skel_tortuosity",
+      "residual_1",
+      "gray_level_skew"
+     ]
+    },
+    {
+     "penalty": 0.02053525026457146,
+     "nonzero": 30,
+     "terms": [
+      "contrast_quarter_turn_difference",
+      "texture_entropy",
+      "FeretDiameter",
+      "Solidity",
+      "quarter_turn_asymmetry_over_span",
+      "Area",
+      "half_turn_asymmetry_over_span",
+      "grid_edge_density",
+      "MinorAxisLength",
+      "texture_average_gray_level",
+      "grid_edge_alignment",
+      "texture_average_contrast",
+      "skel_width_cv",
+      "skel_width_mean_rel",
+      "residual_2",
+      "Eccentricity",
+      "Extent",
+      "chain_width_minima",
+      "sym_rot_best_iou",
+      "chain_iprof_acf_peak",
+      "contrast_horizontal_reflection_difference",
+      "residual_0",
+      "estimated_biovolume",
+      "skel_tortuosity",
+      "Area_over_PerimeterSquared",
+      "residual_3",
+      "contrast_vertical_reflection_difference",
+      "efd_h3",
+      "contrast_half_turn_difference",
+      "skel_len_rel"
+     ]
+    }
+   ],
+   "gain_vs_base": {
+    "diff_pp": -1.1,
+    "lo_pp": -2.5,
+    "hi_pp": -0.76,
+    "fixes": 316,
+    "breaks": 672,
+    "per_fold_pp": [
+     -0.52,
+     -2.74,
+     -2.09,
+     -1.46,
+     -2.2
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.97,
+    "lo_pp": -1.6,
+    "hi_pp": -0.38
+   }
+  },
+  "s1": {
+   "config": "s1",
+   "cv_macro_f1": 91.4,
+   "accuracy": 91.92,
+   "noise03_macro_f1": 90.04,
+   "noise03_accuracy": 90.36,
+   "mean_residual_share": 0.0733,
+   "mean_residual_share_noise03": 0.0744,
+   "n_terms": 53.0,
+   "n_terms_by_fold": [
+    53,
+    53,
+    53,
+    53,
+    53
+   ],
+   "median_terms_90pct": 30.0,
+   "median_terms_90pct_margin": 31.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 97.55,
+    "Centric_diatoms": 91.36,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 55.58,
+    "Chaetoceros_spp": 90.7,
+    "Cryptophyceae": 94.97,
+    "Haslea_silbo": 99.31,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 95.47,
+    "Leptocylindrus_spp": 89.96,
+    "Proboscia_spp._Rhizosolenia_spp": 88.11,
+    "Prorocentrum_redfieldii": 98.44,
+    "Pyramimonas_spp": 91.56,
+    "Scrippsiella_acuminata_like": 90.26,
+    "Tenuicylindrus_belgicus": 95.98,
+    "Thalassionema_spp": 98.22,
+    "Thalassiosira_gravida": 93.61
+   },
+   "noise03_drop": 1.36,
+   "roughness_native": 13.063297160477308,
+   "roughness_grid": 13.910020001724675,
+   "declared_curves_present": 50,
+   "declared_curves_non_monotonic": 40,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 2,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 5,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 5,
+    "FeretDiameter | Pyramimonas_spp | -": 5,
+    "Area | Cryptophyceae | -": 5,
+    "Eccentricity | Leptocylindrus_spp | +": 5,
+    "Eccentricity | Centric_diatoms | -": 3,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 0,
+    "Solidity | Scrippsiella_acuminata_like | +": 5
+   },
+   "selection": [
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "gain_vs_base": {
+    "diff_pp": -0.03,
+    "lo_pp": -0.31,
+    "hi_pp": 0.23,
+    "fixes": 163,
+    "breaks": 175,
+    "per_fold_pp": [
+     0.41,
+     0.28,
+     -0.16,
+     -0.24,
+     -0.21
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.26,
+    "lo_pp": -0.57,
+    "hi_pp": 0.18
+   }
+  },
+  "s2": {
+   "config": "s2",
+   "cv_macro_f1": 91.42,
+   "accuracy": 91.84,
+   "noise03_macro_f1": 90.03,
+   "noise03_accuracy": 90.32,
+   "mean_residual_share": 0.0731,
+   "mean_residual_share_noise03": 0.0742,
+   "n_terms": 53.0,
+   "n_terms_by_fold": [
+    53,
+    53,
+    53,
+    53,
+    53
+   ],
+   "median_terms_90pct": 30.0,
+   "median_terms_90pct_margin": 31.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 97.52,
+    "Centric_diatoms": 91.52,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 55.12,
+    "Chaetoceros_spp": 90.46,
+    "Cryptophyceae": 95.24,
+    "Haslea_silbo": 99.41,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 95.61,
+    "Leptocylindrus_spp": 89.7,
+    "Proboscia_spp._Rhizosolenia_spp": 88.34,
+    "Prorocentrum_redfieldii": 98.72,
+    "Pyramimonas_spp": 91.85,
+    "Scrippsiella_acuminata_like": 90.21,
+    "Tenuicylindrus_belgicus": 95.64,
+    "Thalassionema_spp": 98.16,
+    "Thalassiosira_gravida": 93.83
+   },
+   "noise03_drop": 1.39,
+   "roughness_native": 12.406473387051312,
+   "roughness_grid": 21.419944274106932,
+   "declared_curves_present": 50,
+   "declared_curves_non_monotonic": 35,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 0,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 4,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 5,
+    "FeretDiameter | Pyramimonas_spp | -": 5,
+    "Area | Cryptophyceae | -": 5,
+    "Eccentricity | Leptocylindrus_spp | +": 5,
+    "Eccentricity | Centric_diatoms | -": 1,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 0,
+    "Solidity | Scrippsiella_acuminata_like | +": 5
+   },
+   "selection": [
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "gain_vs_base": {
+    "diff_pp": -0.01,
+    "lo_pp": -0.34,
+    "hi_pp": 0.38,
+    "fixes": 235,
+    "breaks": 268,
+    "per_fold_pp": [
+     0.6,
+     -0.12,
+     -0.11,
+     0.17,
+     0.27
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.23,
+    "lo_pp": -0.57,
+    "hi_pp": 0.1
+   }
+  },
+  "s3": {
+   "config": "s3",
+   "cv_macro_f1": 91.64,
+   "accuracy": 92.03,
+   "noise03_macro_f1": 89.45,
+   "noise03_accuracy": 89.65,
+   "mean_residual_share": 0.0689,
+   "mean_residual_share_noise03": 0.0688,
+   "n_terms": 53.0,
+   "n_terms_by_fold": [
+    53,
+    53,
+    53,
+    53,
+    53
+   ],
+   "median_terms_90pct": 31.0,
+   "median_terms_90pct_margin": 32.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 97.57,
+    "Centric_diatoms": 92.29,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 55.93,
+    "Chaetoceros_spp": 90.61,
+    "Cryptophyceae": 95.62,
+    "Haslea_silbo": 99.38,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 95.31,
+    "Leptocylindrus_spp": 89.38,
+    "Proboscia_spp._Rhizosolenia_spp": 87.76,
+    "Prorocentrum_redfieldii": 98.34,
+    "Pyramimonas_spp": 92.47,
+    "Scrippsiella_acuminata_like": 91.28,
+    "Tenuicylindrus_belgicus": 95.98,
+    "Thalassionema_spp": 98.6,
+    "Thalassiosira_gravida": 94.11
+   },
+   "noise03_drop": 2.19,
+   "roughness_native": 0.38310317614784967,
+   "roughness_grid": 1.6936669038372467,
+   "declared_curves_present": 50,
+   "declared_curves_non_monotonic": 40,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 1,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 5,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 5,
+    "FeretDiameter | Pyramimonas_spp | -": 5,
+    "Area | Cryptophyceae | -": 5,
+    "Eccentricity | Leptocylindrus_spp | +": 5,
+    "Eccentricity | Centric_diatoms | -": 0,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 4,
+    "Solidity | Scrippsiella_acuminata_like | +": 5
+   },
+   "selection": [
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "gain_vs_base": {
+    "diff_pp": 0.21,
+    "lo_pp": -0.14,
+    "hi_pp": 0.8,
+    "fixes": 385,
+    "breaks": 366,
+    "per_fold_pp": [
+     1.25,
+     -0.66,
+     0.26,
+     0.72,
+     1.27
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": 0.57,
+    "lo_pp": -0.22,
+    "hi_pp": 1.07
+   }
+  },
+  "g4": {
+   "config": "g4",
+   "cv_macro_f1": 91.43,
+   "accuracy": 91.94,
+   "noise03_macro_f1": 89.84,
+   "noise03_accuracy": 90.17,
+   "mean_residual_share": 0.07,
+   "mean_residual_share_noise03": 0.0712,
+   "n_terms": 53.0,
+   "n_terms_by_fold": [
+    53,
+    53,
+    53,
+    53,
+    53
+   ],
+   "median_terms_90pct": 30.0,
+   "median_terms_90pct_margin": 30.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 97.45,
+    "Centric_diatoms": 91.36,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 55.61,
+    "Chaetoceros_spp": 90.79,
+    "Cryptophyceae": 95.24,
+    "Haslea_silbo": 99.24,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 95.68,
+    "Leptocylindrus_spp": 89.65,
+    "Proboscia_spp._Rhizosolenia_spp": 87.96,
+    "Prorocentrum_redfieldii": 98.28,
+    "Pyramimonas_spp": 92.02,
+    "Scrippsiella_acuminata_like": 90.23,
+    "Tenuicylindrus_belgicus": 95.93,
+    "Thalassionema_spp": 98.24,
+    "Thalassiosira_gravida": 93.74
+   },
+   "noise03_drop": 1.59,
+   "roughness_native": 11.98454651656222,
+   "roughness_grid": 13.040709162299844,
+   "declared_curves_present": 50,
+   "declared_curves_non_monotonic": 43,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 3,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 5,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 5,
+    "FeretDiameter | Pyramimonas_spp | -": 5,
+    "Area | Cryptophyceae | -": 5,
+    "Eccentricity | Leptocylindrus_spp | +": 5,
+    "Eccentricity | Centric_diatoms | -": 4,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 1,
+    "Solidity | Scrippsiella_acuminata_like | +": 5
+   },
+   "selection": [
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "gain_vs_base": {
+    "diff_pp": -0.01,
+    "lo_pp": -0.16,
+    "hi_pp": 0.11,
+    "fixes": 69,
+    "breaks": 73,
+    "per_fold_pp": [
+     0.08,
+     -0.41,
+     -0.11,
+     -0.06,
+     0.01
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.03,
+    "lo_pp": -0.17,
+    "hi_pp": 0.14
+   }
+  },
+  "nam": {
+   "config": "nam",
+   "cv_macro_f1": 91.85,
+   "accuracy": 92.58,
+   "noise03_macro_f1": 89.58,
+   "noise03_accuracy": 90.21,
+   "mean_residual_share": 0.1135,
+   "mean_residual_share_noise03": 0.1136,
+   "n_terms": 60.0,
+   "n_terms_by_fold": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "median_terms_90pct": 30.0,
+   "median_terms_90pct_margin": 31.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 98.2,
+    "Centric_diatoms": 92.73,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 58.54,
+    "Chaetoceros_spp": 92.1,
+    "Cryptophyceae": 95.43,
+    "Haslea_silbo": 99.18,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 96.35,
+    "Leptocylindrus_spp": 87.85,
+    "Proboscia_spp._Rhizosolenia_spp": 86.61,
+    "Prorocentrum_redfieldii": 97.61,
+    "Pyramimonas_spp": 92.29,
+    "Scrippsiella_acuminata_like": 92.67,
+    "Tenuicylindrus_belgicus": 95.23,
+    "Thalassionema_spp": 98.73,
+    "Thalassiosira_gravida": 94.27
+   },
+   "noise03_drop": 2.27,
+   "gain_vs_base": {
+    "diff_pp": 0.42,
+    "lo_pp": -0.04,
+    "hi_pp": 1.05,
+    "fixes": 732,
+    "breaks": 563,
+    "per_fold_pp": [
+     0.16,
+     0.22,
+     0.6,
+     1.79,
+     2.04
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": 0.65,
+    "lo_pp": -0.3,
+    "hi_pp": 1.35
+   }
+  },
+  "nam_g1": {
+   "config": "nam_g1",
+   "cv_macro_f1": 91.36,
+   "accuracy": 91.66,
+   "noise03_macro_f1": 88.98,
+   "noise03_accuracy": 89.12,
+   "mean_residual_share": 0.1135,
+   "mean_residual_share_noise03": 0.1136,
+   "n_terms": 60.0,
+   "n_terms_by_fold": [
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "median_terms_90pct": 30.0,
+   "median_terms_90pct_margin": 31.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 98.15,
+    "Centric_diatoms": 92.73,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 54.12,
+    "Chaetoceros_spp": 90.15,
+    "Cryptophyceae": 94.93,
+    "Haslea_silbo": 99.18,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 96.27,
+    "Leptocylindrus_spp": 87.77,
+    "Proboscia_spp._Rhizosolenia_spp": 86.72,
+    "Prorocentrum_redfieldii": 97.61,
+    "Pyramimonas_spp": 92.25,
+    "Scrippsiella_acuminata_like": 92.67,
+    "Tenuicylindrus_belgicus": 95.23,
+    "Thalassionema_spp": 98.34,
+    "Thalassiosira_gravida": 94.32
+   },
+   "noise03_drop": 2.38,
+   "gain_vs_base": {
+    "diff_pp": -0.08,
+    "lo_pp": -0.69,
+    "hi_pp": 0.54,
+    "fixes": 670,
+    "breaks": 751,
+    "per_fold_pp": [
+     0.13,
+     -0.77,
+     -0.23,
+     1.15,
+     2.21
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": 0.76,
+    "lo_pp": -0.26,
+    "hi_pp": 1.48
+   }
+  },
+  "nam_top20": {
+   "config": "nam_top20",
+   "cv_macro_f1": 89.19,
+   "accuracy": 89.65,
+   "noise03_macro_f1": 88.07,
+   "noise03_accuracy": 88.26,
+   "mean_residual_share": 0.0534,
+   "mean_residual_share_noise03": 0.0556,
+   "n_terms": 20.0,
+   "n_terms_by_fold": [
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "median_terms_90pct": 12.0,
+   "median_terms_90pct_margin": 12.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 96.82,
+    "Centric_diatoms": 89.01,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 51.8,
+    "Chaetoceros_spp": 88.55,
+    "Cryptophyceae": 93.53,
+    "Haslea_silbo": 99.21,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 93.84,
+    "Leptocylindrus_spp": 85.78,
+    "Proboscia_spp._Rhizosolenia_spp": 82.55,
+    "Prorocentrum_redfieldii": 96.69,
+    "Pyramimonas_spp": 88.62,
+    "Scrippsiella_acuminata_like": 88.15,
+    "Tenuicylindrus_belgicus": 94.66,
+    "Thalassionema_spp": 97.59,
+    "Thalassiosira_gravida": 91.01
+   },
+   "noise03_drop": 1.12,
+   "gain_vs_base": {
+    "diff_pp": -2.25,
+    "lo_pp": -4.1,
+    "hi_pp": -1.69,
+    "fixes": 542,
+    "breaks": 1174,
+    "per_fold_pp": [
+     -3.55,
+     -6.21,
+     -3.18,
+     0.16,
+     -3.38
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.5,
+    "lo_pp": -1.31,
+    "hi_pp": 0.12
+   }
+  },
+  "g8": {
+   "config": "g8",
+   "cv_macro_f1": 91.58,
+   "accuracy": 92.12,
+   "noise03_macro_f1": 90.13,
+   "noise03_accuracy": 90.55,
+   "mean_residual_share": 0.0678,
+   "mean_residual_share_noise03": 0.0693,
+   "n_terms": 53.0,
+   "n_terms_by_fold": [
+    53,
+    53,
+    53,
+    53,
+    53
+   ],
+   "median_terms_90pct": 29.0,
+   "median_terms_90pct_margin": 30.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 97.77,
+    "Centric_diatoms": 91.62,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 56.2,
+    "Chaetoceros_spp": 90.99,
+    "Cryptophyceae": 95.3,
+    "Haslea_silbo": 99.35,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 96.15,
+    "Leptocylindrus_spp": 89.11,
+    "Proboscia_spp._Rhizosolenia_spp": 88.05,
+    "Prorocentrum_redfieldii": 98.67,
+    "Pyramimonas_spp": 91.8,
+    "Scrippsiella_acuminata_like": 90.86,
+    "Tenuicylindrus_belgicus": 95.9,
+    "Thalassionema_spp": 98.33,
+    "Thalassiosira_gravida": 93.63
+   },
+   "noise03_drop": 1.45,
+   "roughness_native": 12.46421110518318,
+   "roughness_grid": 12.852641784928931,
+   "declared_curves_present": 50,
+   "declared_curves_non_monotonic": 44,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 3,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 5,
+    "Solidity | Chaetoceros_spp | -": 5,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 5,
+    "FeretDiameter | Pyramimonas_spp | -": 5,
+    "Area | Cryptophyceae | -": 5,
+    "Eccentricity | Leptocylindrus_spp | +": 5,
+    "Eccentricity | Centric_diatoms | -": 5,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 1,
+    "Solidity | Scrippsiella_acuminata_like | +": 5
+   },
+   "selection": [
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "gain_vs_base": {
+    "diff_pp": 0.15,
+    "lo_pp": -0.23,
+    "hi_pp": 0.55,
+    "fixes": 343,
+    "breaks": 298,
+    "per_fold_pp": [
+     0.54,
+     -1.04,
+     0.09,
+     1.0,
+     0.13
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": -0.17,
+    "lo_pp": -0.45,
+    "hi_pp": 0.17
+   }
+  },
+  "combo": {
+   "config": "combo",
+   "cv_macro_f1": 91.48,
+   "accuracy": 91.86,
+   "noise03_macro_f1": 89.0,
+   "noise03_accuracy": 89.29,
+   "mean_residual_share": 0.0545,
+   "mean_residual_share_noise03": 0.0549,
+   "n_terms": 53.0,
+   "n_terms_by_fold": [
+    53,
+    53,
+    53,
+    53,
+    53
+   ],
+   "median_terms_90pct": 31.0,
+   "median_terms_90pct_margin": 32.0,
+   "per_class_f1": {
+    "Asterionellopsis_cf._glacialis": 97.61,
+    "Centric_diatoms": 91.67,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 55.55,
+    "Chaetoceros_spp": 90.41,
+    "Cryptophyceae": 95.75,
+    "Haslea_silbo": 99.35,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 95.79,
+    "Leptocylindrus_spp": 88.78,
+    "Proboscia_spp._Rhizosolenia_spp": 87.8,
+    "Prorocentrum_redfieldii": 98.17,
+    "Pyramimonas_spp": 92.32,
+    "Scrippsiella_acuminata_like": 91.17,
+    "Tenuicylindrus_belgicus": 95.73,
+    "Thalassionema_spp": 98.55,
+    "Thalassiosira_gravida": 93.58
+   },
+   "noise03_drop": 2.48,
+   "roughness_native": 0.3832660379254592,
+   "roughness_grid": 1.6818045775723636,
+   "declared_curves_present": 50,
+   "declared_curves_non_monotonic": 0,
+   "non_monotonic_by_pair": {
+    "skel_end_pts | Chaetoceros_spp | +": 0,
+    "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "Solidity | Chaetoceros_spp | -": 0,
+    "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+    "FeretDiameter | Pyramimonas_spp | -": 0,
+    "Area | Cryptophyceae | -": 0,
+    "Eccentricity | Leptocylindrus_spp | +": 0,
+    "Eccentricity | Centric_diatoms | -": 0,
+    "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 0,
+    "Solidity | Scrippsiella_acuminata_like | +": 0
+   },
+   "selection": [
+    {},
+    {},
+    {},
+    {},
+    {}
+   ],
+   "gain_vs_base": {
+    "diff_pp": 0.05,
+    "lo_pp": -0.42,
+    "hi_pp": 0.61,
+    "fixes": 427,
+    "breaks": 454,
+    "per_fold_pp": [
+     0.81,
+     -0.57,
+     -0.08,
+     0.3,
+     1.3
+    ]
+   },
+   "drop_change_vs_base": {
+    "diff_pp": 0.86,
+    "lo_pp": -0.07,
+    "hi_pp": 1.54
+   }
+  }
+ },
+ "skipped": {},
+ "verdicts": {
+  "G1": {
+   "kept": true,
+   "gain": -0.12,
+   "non_monotonic": [
+    43,
+    0
+   ]
+  },
+  "G2": {
+   "kept": false,
+   "config": null,
+   "within_0.5": [],
+   "full_terms": 53.0
+  },
+  "G3": {
+   "kept": true,
+   "config": "s3",
+   "settings": {
+    "s1": {
+     "gain": -0.03,
+     "roughness_native_cut": -0.09,
+     "roughness_grid_cut": -0.067,
+     "passes": false
+    },
+    "s2": {
+     "gain": -0.01,
+     "roughness_native_cut": -0.035,
+     "roughness_grid_cut": -0.643,
+     "passes": false
+    },
+    "s3": {
+     "gain": 0.21,
+     "roughness_native_cut": 0.968,
+     "roughness_grid_cut": 0.87,
+     "passes": true
+    }
+   }
+  },
+  "G4": {
+   "kept": true,
+   "gain": -0.01
+  },
+  "G8": {
+   "kept": true,
+   "gain": 0.15,
+   "replaced": 1,
+   "swaps": {
+    "FeretDiameter": {
+     "measurement": "qc_log_major_px",
+     "sign": 1,
+     "estimated_input_removed_only": false
+    }
+   }
+  },
+  "G5": {
+   "kept": false,
+   "head_switch_rule_met": [],
+   "gains": {
+    "nam": 0.42,
+    "nam_g1": -0.08,
+    "nam_top20": -2.25
+   }
+  }
+ },
+ "kept": [
+  "G1",
+  "G3",
+  "G4",
+  "G8"
+ ],
+ "combination": {
+  "combination": "combo",
+  "spec": {
+   "params": {
+    "min_samples_leaf": 50,
+    "max_bins": 128,
+    "outer_bags": 8,
+    "smoothing_rounds": 500,
+    "interaction_smoothing_rounds": 200
+   },
+   "mono": true,
+   "swap": true,
+   "allowed_pairs": true,
+   "select": null
+  },
+  "rule": {
+   "within_0.5": true,
+   "noise_drop_not_worse": false,
+   "more_readable": true,
+   "readability": {
+    "fewer_terms": false,
+    "smoother": true,
+    "fewer_non_monotonic_declared_curves": true,
+    "fewer_estimated_inputs": true,
+    "estimated_inputs": 15
+   }
+  },
+  "adopted": false,
+  "reason": null
+ },
+ "adopted": false,
+ "g5_reference": {
+  "agreement_with_run104_nam": 1.0,
+  "run104_macro_f1": 91.85,
+  "here_macro_f1": 91.85
+ },
+ "g6_scorecard": {
+  "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": {
+   "scorecard_f1_cv": 28.3,
+   "full_model_f1_cv": 55.75,
+   "gap_pp": -27.45,
+   "threshold": 7,
+   "conditions": [
+    {
+     "measurement": "Area",
+     "above": 8.326,
+     "points": 2
+    },
+    {
+     "measurement": "Extent",
+     "above": 0.568,
+     "points": -5
+    },
+    {
+     "measurement": "contrast_vertical_reflection_difference",
+     "above": 0.6499,
+     "points": 2
+    },
+    {
+     "measurement": "skel_branch_pts",
+     "above": 4.0,
+     "points": 3
+    },
+    {
+     "measurement": "sym_rot_best_iou",
+     "above": 0.743,
+     "points": -4
+    }
+   ]
+  },
+  "Chaetoceros_spp": {
+   "scorecard_f1_cv": 75.67,
+   "full_model_f1_cv": 90.82,
+   "gap_pp": -15.15,
+   "threshold": 3,
+   "conditions": [
+    {
+     "measurement": "grid_edge_alignment",
+     "above": 0.2269,
+     "points": -3
+    },
+    {
+     "measurement": "grid_edge_alignment",
+     "above": 0.3505,
+     "points": -4
+    },
+    {
+     "measurement": "contrast_vertical_reflection_difference",
+     "above": 0.4369,
+     "points": 5
+    },
+    {
+     "measurement": "chain_width_minima",
+     "above": 0.0,
+     "points": 1
+    }
+   ]
+  },
+  "Leptocylindrus_spp": {
+   "scorecard_f1_cv": 51.2,
+   "full_model_f1_cv": 89.74,
+   "gap_pp": -38.54,
+   "threshold": 5,
+   "conditions": [
+    {
+     "measurement": "Eccentricity",
+     "above": 0.9911,
+     "points": 4
+    },
+    {
+     "measurement": "MinorAxisLength",
+     "above": 3.318,
+     "points": -1
+    },
+    {
+     "measurement": "texture_average_gray_level",
+     "above": 134.2,
+     "points": 1
+    },
+    {
+     "measurement": "mirror_asymmetry_over_span",
+     "above": 0.00941,
+     "points": -4
+    },
+    {
+     "measurement": "half_turn_asymmetry_over_span",
+     "above": 0.01138,
+     "points": -5
+    },
+    {
+     "measurement": "contrast_quarter_turn_difference",
+     "above": 0.8932,
+     "points": 5
+    }
+   ]
+  },
+  "Thalassiosira_gravida": {
+   "scorecard_f1_cv": 39.73,
+   "full_model_f1_cv": 93.7,
+   "gap_pp": -53.97,
+   "threshold": 6,
+   "conditions": [
+    {
+     "measurement": "Eccentricity",
+     "above": 0.8385,
+     "points": -2
+    },
+    {
+     "measurement": "Eccentricity",
+     "above": 0.9529,
+     "points": -5
+    },
+    {
+     "measurement": "Area_over_PerimeterSquared",
+     "above": 0.05238,
+     "points": 3
+    },
+    {
+     "measurement": "texture_average_gray_level",
+     "above": 113.5,
+     "points": -1
+    },
+    {
+     "measurement": "estimated_biovolume",
+     "above": 10.06,
+     "points": 2
+    },
+    {
+     "measurement": "estimated_biovolume",
+     "above": 11.03,
+     "points": 2
+    },
+    {
+     "measurement": "grid_edge_alignment",
+     "above": 0.3505,
+     "points": -1
+    }
+   ]
+  },
+  "Tenuicylindrus_belgicus": {
+   "scorecard_f1_cv": 82.74,
+   "full_model_f1_cv": 95.85,
+   "gap_pp": -13.11,
+   "threshold": 2,
+   "conditions": [
+    {
+     "measurement": "Eccentricity",
+     "above": 0.9911,
+     "points": 1
+    },
+    {
+     "measurement": "MinorAxisLength",
+     "above": 2.69,
+     "points": -5
+    },
+    {
+     "measurement": "grid_edge_alignment",
+     "above": 0.5978,
+     "points": 1
+    }
+   ]
+  }
+ },
+ "g7_nearest_example": {
+  "top1_same_label": {
+   "overall_pct": 84.95,
+   "class_mean_pct": 82.17,
+   "per_class_pct": {
+    "Asterionellopsis_cf._glacialis": 91.88,
+    "Centric_diatoms": 85.33,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 38.04,
+    "Chaetoceros_spp": 89.29,
+    "Cryptophyceae": 96.03,
+    "Haslea_silbo": 96.98,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 89.43,
+    "Leptocylindrus_spp": 79.28,
+    "Proboscia_spp._Rhizosolenia_spp": 55.97,
+    "Prorocentrum_redfieldii": 91.46,
+    "Pyramimonas_spp": 77.46,
+    "Scrippsiella_acuminata_like": 89.87,
+    "Tenuicylindrus_belgicus": 95.08,
+    "Thalassionema_spp": 75.96,
+    "Thalassiosira_gravida": 80.53
+   }
+  },
+  "top5_any_same_label": {
+   "overall_pct": 94.56,
+   "class_mean_pct": 92.77,
+   "per_class_pct": {
+    "Asterionellopsis_cf._glacialis": 98.7,
+    "Centric_diatoms": 95.44,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 71.25,
+    "Chaetoceros_spp": 97.75,
+    "Cryptophyceae": 98.43,
+    "Haslea_silbo": 99.18,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 97.39,
+    "Leptocylindrus_spp": 94.07,
+    "Proboscia_spp._Rhizosolenia_spp": 76.27,
+    "Prorocentrum_redfieldii": 96.23,
+    "Pyramimonas_spp": 91.09,
+    "Scrippsiella_acuminata_like": 98.29,
+    "Tenuicylindrus_belgicus": 98.86,
+    "Thalassionema_spp": 87.24,
+    "Thalassiosira_gravida": 91.39
+   }
+  },
+  "top5_same_label_share": {
+   "overall_pct": 81.1,
+   "class_mean_pct": 77.82,
+   "per_class_pct": {
+    "Asterionellopsis_cf._glacialis": 87.11,
+    "Centric_diatoms": 82.59,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 35.22,
+    "Chaetoceros_spp": 87.68,
+    "Cryptophyceae": 95.49,
+    "Haslea_silbo": 96.57,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": 82.65,
+    "Leptocylindrus_spp": 75.62,
+    "Proboscia_spp._Rhizosolenia_spp": 51.19,
+    "Prorocentrum_redfieldii": 88.18,
+    "Pyramimonas_spp": 67.42,
+    "Scrippsiella_acuminata_like": 87.44,
+    "Tenuicylindrus_belgicus": 93.39,
+    "Thalassionema_spp": 64.84,
+    "Thalassiosira_gravida": 71.97
+   }
+  },
+  "top1_same_as_model_prediction_pct": 84.24
+ },
+ "g8_correlations": {
+  "n_candidates": 102,
+  "inputs": {
+   "Area": {
+    "best": "eq_area",
+    "best_r": 0.7373,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.9537,
+    "top5": [
+     {
+      "candidate": "eq_area",
+      "r_estimate": 0.7373,
+      "spearman_estimate": 0.893,
+      "r_recorded": 0.7261,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.8386
+     },
+     {
+      "candidate": "qc_log_major_px",
+      "r_estimate": 0.7363,
+      "spearman_estimate": 0.7255,
+      "r_recorded": 0.7082,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9975
+     },
+     {
+      "candidate": "eq_feret",
+      "r_estimate": 0.6803,
+      "spearman_estimate": 0.7502,
+      "r_recorded": 0.6577,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9967
+     },
+     {
+      "candidate": "mp_cell_count",
+      "r_estimate": 0.654,
+      "spearman_estimate": 0.7074,
+      "r_recorded": 0.6461,
+      "nan_rate": 0.0173,
+      "r_noise03_vs_clean": 0.9399
+     },
+     {
+      "candidate": "topo_holes",
+      "r_estimate": 0.6481,
+      "spearman_estimate": 0.7799,
+      "r_recorded": 0.6445,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.5314
+     }
+    ]
+   },
+   "Eccentricity": {
+    "best": "eq_eccentricity",
+    "best_r": 0.8747,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.9003,
+    "top5": [
+     {
+      "candidate": "eq_eccentricity",
+      "r_estimate": 0.8747,
+      "spearman_estimate": 0.8338,
+      "r_recorded": 0.8308,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.987
+     },
+     {
+      "candidate": "eq_quarter_turn_mismatch",
+      "r_estimate": 0.842,
+      "spearman_estimate": 0.6369,
+      "r_recorded": 0.7752,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9947
+     },
+     {
+      "candidate": "mom_hu2_log",
+      "r_estimate": 0.8138,
+      "spearman_estimate": 0.7268,
+      "r_recorded": 0.7588,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9871
+     },
+     {
+      "candidate": "contrast_quarter_turn_difference",
+      "r_estimate": 0.7742,
+      "spearman_estimate": 0.7137,
+      "r_recorded": 0.7069,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 1.0
+     },
+     {
+      "candidate": "rob_skel_width_mean_rel",
+      "r_estimate": -0.7657,
+      "spearman_estimate": -0.6448,
+      "r_recorded": -0.6935,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9641
+     }
+    ]
+   },
+   "Solidity": {
+    "best": "eq_mirror_mismatch",
+    "best_r": -0.8038,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.9322,
+    "top5": [
+     {
+      "candidate": "eq_mirror_mismatch",
+      "r_estimate": -0.8038,
+      "spearman_estimate": -0.6887,
+      "r_recorded": -0.7737,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9777
+     },
+     {
+      "candidate": "eq_solidity",
+      "r_estimate": 0.7693,
+      "spearman_estimate": 0.7499,
+      "r_recorded": 0.7285,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9601
+     },
+     {
+      "candidate": "sym_mirror_best_iou",
+      "r_estimate": 0.7372,
+      "spearman_estimate": 0.7094,
+      "r_recorded": 0.696,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9706
+     },
+     {
+      "candidate": "rob_sym_mirror_best_iou",
+      "r_estimate": 0.736,
+      "spearman_estimate": 0.7097,
+      "r_recorded": 0.6946,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9911
+     },
+     {
+      "candidate": "rob_sym_rot_best_iou",
+      "r_estimate": 0.7178,
+      "spearman_estimate": 0.6568,
+      "r_recorded": 0.6863,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9899
+     }
+    ]
+   },
+   "numBlobs": {
+    "best": "rob_skel_end_pts",
+    "best_r": 0.6759,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.7976,
+    "top5": [
+     {
+      "candidate": "rob_skel_end_pts",
+      "r_estimate": 0.6759,
+      "spearman_estimate": 0.6379,
+      "r_recorded": 0.576,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9232
+     },
+     {
+      "candidate": "skel_end_pts",
+      "r_estimate": 0.6721,
+      "spearman_estimate": 0.6427,
+      "r_recorded": 0.5739,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.6199
+     },
+     {
+      "candidate": "topo_components",
+      "r_estimate": 0.6522,
+      "spearman_estimate": 0.5994,
+      "r_recorded": 0.5741,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.921
+     },
+     {
+      "candidate": "qc_n_raw_components",
+      "r_estimate": 0.6522,
+      "spearman_estimate": 0.5994,
+      "r_recorded": 0.5741,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.921
+     },
+     {
+      "candidate": "eq_n_blobs",
+      "r_estimate": 0.6522,
+      "spearman_estimate": 0.5994,
+      "r_recorded": 0.5741,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.921
+     }
+    ]
+   },
+   "FeretDiameter": {
+    "best": "qc_log_major_px",
+    "best_r": 0.9416,
+    "qualifies": true,
+    "estimate_vs_recorded_r": 0.9645,
+    "top5": [
+     {
+      "candidate": "qc_log_major_px",
+      "r_estimate": 0.9416,
+      "spearman_estimate": 0.9441,
+      "r_recorded": 0.9156,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9975
+     },
+     {
+      "candidate": "eq_feret",
+      "r_estimate": 0.8999,
+      "spearman_estimate": 0.96,
+      "r_recorded": 0.8786,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9967
+     },
+     {
+      "candidate": "mom_hu1_log",
+      "r_estimate": 0.8291,
+      "spearman_estimate": 0.816,
+      "r_recorded": 0.8005,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9819
+     },
+     {
+      "candidate": "eq_area",
+      "r_estimate": 0.794,
+      "spearman_estimate": 0.922,
+      "r_recorded": 0.7795,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.8386
+     },
+     {
+      "candidate": "mp_cell_count",
+      "r_estimate": 0.7744,
+      "spearman_estimate": 0.8074,
+      "r_recorded": 0.7605,
+      "nan_rate": 0.0173,
+      "r_noise03_vs_clean": 0.9399
+     }
+    ]
+   },
+   "MinorAxisLength": {
+    "best": "eq_minor_axis",
+    "best_r": 0.7446,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.9513,
+    "top5": [
+     {
+      "candidate": "eq_minor_axis",
+      "r_estimate": 0.7446,
+      "spearman_estimate": 0.931,
+      "r_recorded": 0.7319,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9838
+     },
+     {
+      "candidate": "eq_mirror_mismatch",
+      "r_estimate": 0.5294,
+      "spearman_estimate": 0.3571,
+      "r_recorded": 0.5105,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9777
+     },
+     {
+      "candidate": "eq_solidity",
+      "r_estimate": -0.5187,
+      "spearman_estimate": -0.3723,
+      "r_recorded": -0.4988,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9601
+     },
+     {
+      "candidate": "eq_half_turn_mismatch",
+      "r_estimate": 0.4773,
+      "spearman_estimate": 0.3618,
+      "r_recorded": 0.4636,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9728
+     },
+     {
+      "candidate": "sym_rot_best_iou",
+      "r_estimate": -0.4714,
+      "spearman_estimate": -0.3577,
+      "r_recorded": -0.4573,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9738
+     }
+    ]
+   },
+   "Extent": {
+    "best": "eq_extent",
+    "best_r": 0.8259,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.9341,
+    "top5": [
+     {
+      "candidate": "eq_extent",
+      "r_estimate": 0.8259,
+      "spearman_estimate": 0.7977,
+      "r_recorded": 0.7899,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9494
+     },
+     {
+      "candidate": "contrast_vertical_reflection_difference",
+      "r_estimate": -0.7909,
+      "spearman_estimate": -0.8065,
+      "r_recorded": -0.7617,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 1.0
+     },
+     {
+      "candidate": "rob_sym_mirror_best_iou",
+      "r_estimate": 0.7461,
+      "spearman_estimate": 0.7289,
+      "r_recorded": 0.7168,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9911
+     },
+     {
+      "candidate": "sym_mirror_best_iou",
+      "r_estimate": 0.7445,
+      "spearman_estimate": 0.7267,
+      "r_recorded": 0.7156,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9706
+     },
+     {
+      "candidate": "eq_mirror_mismatch",
+      "r_estimate": -0.7368,
+      "spearman_estimate": -0.6827,
+      "r_recorded": -0.6881,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9777
+     }
+    ]
+   },
+   "Area_over_PerimeterSquared": {
+    "best": "eq_area_over_perim2",
+    "best_r": 0.8293,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.9499,
+    "top5": [
+     {
+      "candidate": "eq_area_over_perim2",
+      "r_estimate": 0.8293,
+      "spearman_estimate": 0.787,
+      "r_recorded": 0.7935,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9806
+     },
+     {
+      "candidate": "mom_hu2_log",
+      "r_estimate": -0.8268,
+      "spearman_estimate": -0.7848,
+      "r_recorded": -0.7878,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9871
+     },
+     {
+      "candidate": "eq_quarter_turn_mismatch",
+      "r_estimate": -0.8227,
+      "spearman_estimate": -0.7262,
+      "r_recorded": -0.7874,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9947
+     },
+     {
+      "candidate": "rob_skel_width_mean_rel",
+      "r_estimate": 0.8162,
+      "spearman_estimate": 0.8287,
+      "r_recorded": 0.7831,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9641
+     },
+     {
+      "candidate": "skel_width_mean_rel",
+      "r_estimate": 0.8161,
+      "spearman_estimate": 0.8276,
+      "r_recorded": 0.783,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.8634
+     }
+    ]
+   },
+   "texture_entropy": {
+    "best": "qc_thr",
+    "best_r": 0.6125,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.9446,
+    "top5": [
+     {
+      "candidate": "qc_thr",
+      "r_estimate": 0.6125,
+      "spearman_estimate": 0.6768,
+      "r_recorded": 0.6577,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9961
+     },
+     {
+      "candidate": "grid_repetition_strength",
+      "r_estimate": 0.6074,
+      "spearman_estimate": 0.5728,
+      "r_recorded": 0.5734,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 1.0
+     },
+     {
+      "candidate": "qc_area_frac_crop",
+      "r_estimate": 0.5954,
+      "spearman_estimate": 0.6449,
+      "r_recorded": 0.5355,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.8838
+     },
+     {
+      "candidate": "eq_grey_entropy",
+      "r_estimate": 0.5567,
+      "spearman_estimate": 0.616,
+      "r_recorded": 0.6617,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9692
+     },
+     {
+      "candidate": "eq_solidity",
+      "r_estimate": 0.5265,
+      "spearman_estimate": 0.4665,
+      "r_recorded": 0.5029,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9601
+     }
+    ]
+   },
+   "texture_average_contrast": {
+    "best": "qc_area_frac_crop",
+    "best_r": -0.7246,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.9225,
+    "top5": [
+     {
+      "candidate": "qc_area_frac_crop",
+      "r_estimate": -0.7246,
+      "spearman_estimate": -0.7797,
+      "r_recorded": -0.6915,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.8838
+     },
+     {
+      "candidate": "contrast_half_turn_difference",
+      "r_estimate": 0.626,
+      "spearman_estimate": 0.5875,
+      "r_recorded": 0.5895,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 1.0
+     },
+     {
+      "candidate": "eq_half_turn_mismatch",
+      "r_estimate": 0.6004,
+      "spearman_estimate": 0.5969,
+      "r_recorded": 0.5628,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9728
+     },
+     {
+      "candidate": "eq_solidity",
+      "r_estimate": -0.5946,
+      "spearman_estimate": -0.5635,
+      "r_recorded": -0.557,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9601
+     },
+     {
+      "candidate": "sym_rot_best_iou",
+      "r_estimate": -0.5872,
+      "spearman_estimate": -0.5876,
+      "r_recorded": -0.5519,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9738
+     }
+    ]
+   },
+   "texture_average_gray_level": {
+    "best": "eq_grey_skew",
+    "best_r": -0.6614,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.899,
+    "top5": [
+     {
+      "candidate": "eq_grey_skew",
+      "r_estimate": -0.6614,
+      "spearman_estimate": -0.6529,
+      "r_recorded": -0.6957,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9373
+     },
+     {
+      "candidate": "eq_grey_mean",
+      "r_estimate": 0.6548,
+      "spearman_estimate": 0.5215,
+      "r_recorded": 0.6097,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9963
+     },
+     {
+      "candidate": "contrast_quarter_turn_difference",
+      "r_estimate": 0.5685,
+      "spearman_estimate": 0.4707,
+      "r_recorded": 0.5317,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 1.0
+     },
+     {
+      "candidate": "eq_area_over_perim2",
+      "r_estimate": -0.5504,
+      "spearman_estimate": -0.4642,
+      "r_recorded": -0.5233,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9806
+     },
+     {
+      "candidate": "rob_skel_width_mean_rel",
+      "r_estimate": -0.5457,
+      "spearman_estimate": -0.4633,
+      "r_recorded": -0.5177,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9641
+     }
+    ]
+   },
+   "mirror_asymmetry_over_span": {
+    "best": "eq_mirror_mismatch",
+    "best_r": 0.7702,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.7379,
+    "top5": [
+     {
+      "candidate": "eq_mirror_mismatch",
+      "r_estimate": 0.7702,
+      "spearman_estimate": 0.7185,
+      "r_recorded": 0.6385,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9777
+     },
+     {
+      "candidate": "eq_solidity",
+      "r_estimate": -0.7231,
+      "spearman_estimate": -0.648,
+      "r_recorded": -0.5875,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9601
+     },
+     {
+      "candidate": "eq_half_turn_mismatch",
+      "r_estimate": 0.7222,
+      "spearman_estimate": 0.7087,
+      "r_recorded": 0.5905,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9728
+     },
+     {
+      "candidate": "sym_rot_best_iou",
+      "r_estimate": -0.6914,
+      "spearman_estimate": -0.6987,
+      "r_recorded": -0.5702,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9738
+     },
+     {
+      "candidate": "eq_extent",
+      "r_estimate": -0.6754,
+      "spearman_estimate": -0.7155,
+      "r_recorded": -0.5428,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9494
+     }
+    ]
+   },
+   "half_turn_asymmetry_over_span": {
+    "best": "eq_half_turn_mismatch",
+    "best_r": 0.6066,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.8476,
+    "top5": [
+     {
+      "candidate": "eq_half_turn_mismatch",
+      "r_estimate": 0.6066,
+      "spearman_estimate": 0.6702,
+      "r_recorded": 0.5632,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9728
+     },
+     {
+      "candidate": "contrast_half_turn_difference",
+      "r_estimate": 0.6013,
+      "spearman_estimate": 0.537,
+      "r_recorded": 0.5546,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 1.0
+     },
+     {
+      "candidate": "eq_solidity",
+      "r_estimate": -0.5784,
+      "spearman_estimate": -0.5881,
+      "r_recorded": -0.5177,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9601
+     },
+     {
+      "candidate": "sym_rot_best_iou",
+      "r_estimate": -0.5683,
+      "spearman_estimate": -0.6547,
+      "r_recorded": -0.527,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9738
+     },
+     {
+      "candidate": "rob_sym_rot_best_iou",
+      "r_estimate": -0.5404,
+      "spearman_estimate": -0.6293,
+      "r_recorded": -0.5003,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9899
+     }
+    ]
+   },
+   "quarter_turn_asymmetry_over_span": {
+    "best": "contrast_quarter_turn_difference",
+    "best_r": 0.7608,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.7979,
+    "top5": [
+     {
+      "candidate": "contrast_quarter_turn_difference",
+      "r_estimate": 0.7608,
+      "spearman_estimate": 0.8326,
+      "r_recorded": 0.6236,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 1.0
+     },
+     {
+      "candidate": "mom_hu2_log",
+      "r_estimate": 0.731,
+      "spearman_estimate": 0.7994,
+      "r_recorded": 0.6101,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9871
+     },
+     {
+      "candidate": "mom_hu1_log",
+      "r_estimate": 0.7032,
+      "spearman_estimate": 0.7695,
+      "r_recorded": 0.594,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9819
+     },
+     {
+      "candidate": "eq_quarter_turn_mismatch",
+      "r_estimate": 0.6816,
+      "spearman_estimate": 0.7462,
+      "r_recorded": 0.5574,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9947
+     },
+     {
+      "candidate": "skel_width_mean_rel",
+      "r_estimate": -0.6517,
+      "spearman_estimate": -0.7251,
+      "r_recorded": -0.5304,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.8634
+     }
+    ]
+   },
+   "gray_level_skew": {
+    "best": "eq_grey_skew",
+    "best_r": 0.7204,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.8326,
+    "top5": [
+     {
+      "candidate": "eq_grey_skew",
+      "r_estimate": 0.7204,
+      "spearman_estimate": 0.7254,
+      "r_recorded": 0.7231,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9373
+     },
+     {
+      "candidate": "prot_frac_removed",
+      "r_estimate": -0.5093,
+      "spearman_estimate": -0.5723,
+      "r_recorded": -0.5147,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.7388
+     },
+     {
+      "candidate": "eq_grey_mean",
+      "r_estimate": -0.4351,
+      "spearman_estimate": -0.3835,
+      "r_recorded": -0.3669,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9963
+     },
+     {
+      "candidate": "contrast_quarter_turn_difference",
+      "r_estimate": -0.3959,
+      "spearman_estimate": -0.3655,
+      "r_recorded": -0.3497,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 1.0
+     },
+     {
+      "candidate": "eq_area_over_perim2",
+      "r_estimate": 0.3799,
+      "spearman_estimate": 0.3424,
+      "r_recorded": 0.341,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9806
+     }
+    ]
+   },
+   "estimated_biovolume": {
+    "best": "tex_cor_d4",
+    "best_r": 0.5075,
+    "qualifies": false,
+    "estimate_vs_recorded_r": 0.7816,
+    "top5": [
+     {
+      "candidate": "tex_cor_d4",
+      "r_estimate": 0.5075,
+      "spearman_estimate": 0.483,
+      "r_recorded": 0.3861,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.9932
+     },
+     {
+      "candidate": "eq_area",
+      "r_estimate": 0.5049,
+      "spearman_estimate": 0.6536,
+      "r_recorded": 0.3895,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.8386
+     },
+     {
+      "candidate": "topo_holes",
+      "r_estimate": 0.4874,
+      "spearman_estimate": 0.5989,
+      "r_recorded": 0.395,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.5314
+     },
+     {
+      "candidate": "qc_area_frac_crop",
+      "r_estimate": 0.471,
+      "spearman_estimate": 0.4725,
+      "r_recorded": 0.3996,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.8838
+     },
+     {
+      "candidate": "tex_cor_d1",
+      "r_estimate": 0.4465,
+      "spearman_estimate": 0.3977,
+      "r_recorded": 0.3643,
+      "nan_rate": 0.0,
+      "r_noise03_vs_clean": 0.8589
+     }
+    ]
+   }
+  }
+ },
+ "g8_saliency": {
+  "n": 500,
+  "n_valid": 500,
+  "estimator_input_check_max_abs_diff_vs_frozen_encode": 0.022317886352539062,
+  "mask_area_share_mean": 0.0807,
+  "mask_area_share_dilated_mean": 0.2098,
+  "cam": {
+   "inside_mean": 0.2319,
+   "inside_median": 0.2389,
+   "ratio_to_area_median": 3.004,
+   "share_of_crops_above_chance": 0.996
+  },
+  "cam_dil": {
+   "inside_mean": 0.4132,
+   "inside_median": 0.4171,
+   "ratio_to_area_median": 2.01,
+   "share_of_crops_above_chance": 0.99
+  },
+  "gxi": {
+   "inside_mean": 0.0363,
+   "inside_median": 0.0308,
+   "ratio_to_area_median": 0.414,
+   "share_of_crops_above_chance": 0.0
+  },
+  "gxi_dil": {
+   "inside_mean": 0.1513,
+   "inside_median": 0.1458,
+   "ratio_to_area_median": 0.718,
+   "share_of_crops_above_chance": 0.038
+  }
+ },
+ "g9_residual_pcs": {
+  "names": {
+   "residual_0": {
+    "name": "separated cells strung along a thread (high) against close-up short chains with setae (low)",
+    "note": "analyst-proposed, low to moderate confidence: high end is 17/25 Thalassiosira gravida; low end is 18/25 Chaetoceros spp, mixed with Thalassionema and Rhizosolenia-type crops; no measurement above abs r 0.13"
+   },
+   "residual_1": {
+    "name": "no clear single trait; bright-centred or ringed cells appear more at the high end",
+    "note": "analyst-proposed, very low confidence: both ends mix several classes; no measurement above abs r 0.09. Treat as unnamed"
+   },
+   "residual_2": {
+    "name": "long straight chain with hair-fine setae (high) against flared colony of triangular cells with stout spines (low)",
+    "note": "analyst-proposed, moderate confidence: high end 20/25 Chaetoceros spp, low end 20/25 Asterionellopsis; no measurement above abs r 0.17"
+   },
+   "residual_3": {
+    "name": "needle-like, very elongated crop (high) against broad-celled chain with setae (low)",
+    "note": "analyst-proposed, moderate confidence: high end 21/25 Proboscia/Rhizosolenia, low end 19/25 Chaetoceros spp; no measurement above abs r 0.13"
+   }
+  },
+  "evidence": {
+   "explained_residual_variance_ratio": [
+    0.0901,
+    0.0522,
+    0.0449,
+    0.0391
+   ],
+   "residual_0": {
+    "top_correlations": [
+     {
+      "measurement": "log_crop_height",
+      "pearson": -0.128,
+      "spearman": -0.141
+     },
+     {
+      "measurement": "set_angle_mean",
+      "pearson": -0.118,
+      "spearman": -0.126
+     },
+     {
+      "measurement": "qc_touches_border",
+      "pearson": -0.099,
+      "spearman": -0.099
+     },
+     {
+      "measurement": "set_thin_count",
+      "pearson": 0.078,
+      "spearman": 0.09
+     },
+     {
+      "measurement": "mp_len_rel",
+      "pearson": 0.08,
+      "spearman": 0.089
+     },
+     {
+      "measurement": "topo_hole_area_frac",
+      "pearson": 0.034,
+      "spearman": 0.08
+     },
+     {
+      "measurement": "eq_ellipsoid_volume",
+      "pearson": -0.08,
+      "spearman": 0.001
+     },
+     {
+      "measurement": "skel_tortuosity",
+      "pearson": -0.0,
+      "spearman": -0.076
+     },
+     {
+      "measurement": "rob_skel_tortuosity",
+      "pearson": -0.023,
+      "spearman": -0.076
+     },
+     {
+      "measurement": "log_crop_width",
+      "pearson": 0.068,
+      "spearman": 0.076
+     },
+     {
+      "measurement": "tex_ring_mid",
+      "pearson": -0.07,
+      "spearman": -0.06
+     },
+     {
+      "measurement": "eq_grey_skew",
+      "pearson": -0.06,
+      "spearman": -0.066
+     },
+     {
+      "measurement": "eq_quarter_turn_mismatch",
+      "pearson": -0.042,
+      "spearman": -0.066
+     },
+     {
+      "measurement": "topo_components",
+      "pearson": -0.013,
+      "spearman": -0.063
+     },
+     {
+      "measurement": "qc_n_raw_components",
+      "pearson": -0.013,
+      "spearman": -0.063
+     }
+    ],
+    "high_class_counts": {
+     "Thalassiosira_gravida": 17,
+     "Chaetoceros_spp": 5,
+     "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 2,
+     "Centric_diatoms": 1
+    },
+    "high_median_log_crop": {
+     "log_crop_width": 6.16015625,
+     "log_crop_height": 4.828125
+    },
+    "low_class_counts": {
+     "Chaetoceros_spp": 18,
+     "Thalassionema_spp": 3,
+     "Proboscia_spp._Rhizosolenia_spp": 2,
+     "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 1,
+     "Centric_diatoms": 1
+    },
+    "low_median_log_crop": {
+     "log_crop_width": 4.57421875,
+     "log_crop_height": 4.69140625
+    }
+   },
+   "residual_1": {
+    "top_correlations": [
+     {
+      "measurement": "tex_cor_d1",
+      "pearson": 0.084,
+      "spearman": 0.069
+     },
+     {
+      "measurement": "eq_grey_mean",
+      "pearson": 0.079,
+      "spearman": 0.058
+     },
+     {
+      "measurement": "eq_grey_std",
+      "pearson": 0.066,
+      "spearman": 0.059
+     },
+     {
+      "measurement": "tex_ring_low",
+      "pearson": 0.056,
+      "spearman": 0.062
+     },
+     {
+      "measurement": "tex_con_d4",
+      "pearson": 0.056,
+      "spearman": 0.037
+     },
+     {
+      "measurement": "eq_grey_skew",
+      "pearson": 0.056,
+      "spearman": 0.054
+     },
+     {
+      "measurement": "log_crop_width",
+      "pearson": -0.032,
+      "spearman": -0.056
+     },
+     {
+      "measurement": "set_angle_mean",
+      "pearson": 0.054,
+      "spearman": 0.05
+     },
+     {
+      "measurement": "est:mirror_asymmetry_over_span",
+      "pearson": 0.001,
+      "spearman": 0.046
+     },
+     {
+      "measurement": "log_crop_height",
+      "pearson": 0.046,
+      "spearman": 0.013
+     },
+     {
+      "measurement": "prot_frac_removed",
+      "pearson": -0.045,
+      "spearman": -0.033
+     },
+     {
+      "measurement": "set_len_mean_rel",
+      "pearson": -0.033,
+      "spearman": -0.043
+     },
+     {
+      "measurement": "set_len_max_rel",
+      "pearson": -0.037,
+      "spearman": -0.043
+     },
+     {
+      "measurement": "eq_grey_entropy",
+      "pearson": 0.04,
+      "spearman": 0.034
+     },
+     {
+      "measurement": "mp_gap_frac",
+      "pearson": -0.032,
+      "spearman": -0.039
+     }
+    ],
+    "high_class_counts": {
+     "Chaetoceros_spp": 13,
+     "Pyramimonas_spp": 4,
+     "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 3,
+     "Asterionellopsis_cf._glacialis": 2,
+     "Cryptophyceae": 2,
+     "Centric_diatoms": 1
+    },
+    "high_median_log_crop": {
+     "log_crop_width": 4.57421875,
+     "log_crop_height": 4.74609375
+    },
+    "low_class_counts": {
+     "Chaetoceros_spp": 9,
+     "Prorocentrum_redfieldii": 4,
+     "Pyramimonas_spp": 3,
+     "Thalassiosira_gravida": 3,
+     "Centric_diatoms": 3,
+     "Cryptophyceae": 1,
+     "Thalassionema_spp": 1,
+     "Scrippsiella_acuminata_like": 1
+    },
+    "low_median_log_crop": {
+     "log_crop_width": 4.65234375,
+     "log_crop_height": 4.41796875
+    }
+   },
+   "residual_2": {
+    "top_correlations": [
+     {
+      "measurement": "tex_cor_d1",
+      "pearson": -0.167,
+      "spearman": -0.171
+     },
+     {
+      "measurement": "tex_cor_d4",
+      "pearson": -0.156,
+      "spearman": -0.17
+     },
+     {
+      "measurement": "tex_con_d1",
+      "pearson": 0.131,
+      "spearman": 0.143
+     },
+     {
+      "measurement": "set_thin_count",
+      "pearson": 0.11,
+      "spearman": 0.097
+     },
+     {
+      "measurement": "prot_frac_removed",
+      "pearson": -0.101,
+      "spearman": -0.055
+     },
+     {
+      "measurement": "eq_ellipsoid_volume",
+      "pearson": 0.093,
+      "spearman": -0.039
+     },
+     {
+      "measurement": "qc_area_frac_crop",
+      "pearson": -0.045,
+      "spearman": -0.089
+     },
+     {
+      "measurement": "tex_ring_low",
+      "pearson": -0.024,
+      "spearman": -0.084
+     },
+     {
+      "measurement": "tex_ring_mid",
+      "pearson": -0.078,
+      "spearman": -0.083
+     },
+     {
+      "measurement": "tex_con_d4",
+      "pearson": 0.073,
+      "spearman": 0.081
+     },
+     {
+      "measurement": "eq_mirror_mismatch",
+      "pearson": 0.004,
+      "spearman": 0.079
+     },
+     {
+      "measurement": "efd_h7",
+      "pearson": -0.078,
+      "spearman": -0.014
+     },
+     {
+      "measurement": "qc_touches_border",
+      "pearson": -0.066,
+      "spearman": -0.076
+     },
+     {
+      "measurement": "efd_h6",
+      "pearson": -0.071,
+      "spearman": 0.024
+     },
+     {
+      "measurement": "rob_efd_h6",
+      "pearson": -0.071,
+      "spearman": 0.003
+     }
+    ],
+    "high_class_counts": {
+     "Chaetoceros_spp": 20,
+     "Thalassionema_spp": 2,
+     "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 1,
+     "Asterionellopsis_cf._glacialis": 1,
+     "Hemiaulus_hauckii_Hemiaulus_sinensis": 1
+    },
+    "high_median_log_crop": {
+     "log_crop_width": 6.37109375,
+     "log_crop_height": 6.27734375
+    },
+    "low_class_counts": {
+     "Asterionellopsis_cf._glacialis": 20,
+     "Chaetoceros_spp": 5
+    },
+    "low_median_log_crop": {
+     "log_crop_width": 5.37890625,
+     "log_crop_height": 5.2421875
+    }
+   },
+   "residual_3": {
+    "top_correlations": [
+     {
+      "measurement": "eq_feret",
+      "pearson": 0.122,
+      "spearman": -0.051
+     },
+     {
+      "measurement": "eq_area",
+      "pearson": 0.103,
+      "spearman": -0.052
+     },
+     {
+      "measurement": "grid_edge_density",
+      "pearson": 0.01,
+      "spearman": -0.099
+     },
+     {
+      "measurement": "eq_ellipsoid_volume",
+      "pearson": 0.098,
+      "spearman": -0.053
+     },
+     {
+      "measurement": "est:numBlobs",
+      "pearson": -0.0,
+      "spearman": -0.097
+     },
+     {
+      "measurement": "prot_frac_removed",
+      "pearson": -0.057,
+      "spearman": -0.094
+     },
+     {
+      "measurement": "prot_n_fragments",
+      "pearson": 0.029,
+      "spearman": -0.086
+     },
+     {
+      "measurement": "log_crop_height",
+      "pearson": -0.084,
+      "spearman": -0.063
+     },
+     {
+      "measurement": "mp_cell_count",
+      "pearson": 0.082,
+      "spearman": -0.009
+     },
+     {
+      "measurement": "tex_con_d1",
+      "pearson": -0.074,
+      "spearman": -0.045
+     },
+     {
+      "measurement": "tex_ring_mid",
+      "pearson": 0.071,
+      "spearman": 0.073
+     },
+     {
+      "measurement": "set_thin_count",
+      "pearson": -0.068,
+      "spearman": -0.037
+     },
+     {
+      "measurement": "eq_grey_entropy",
+      "pearson": -0.067,
+      "spearman": -0.04
+     },
+     {
+      "measurement": "tex_ring_low",
+      "pearson": 0.065,
+      "spearman": 0.064
+     },
+     {
+      "measurement": "skel_tortuosity",
+      "pearson": 0.0,
+      "spearman": 0.062
+     }
+    ],
+    "high_class_counts": {
+     "Proboscia_spp._Rhizosolenia_spp": 21,
+     "Thalassionema_spp": 2,
+     "Chaetoceros_spp": 1,
+     "Hemiaulus_hauckii_Hemiaulus_sinensis": 1
+    },
+    "high_median_log_crop": {
+     "log_crop_width": 6.6953125,
+     "log_crop_height": 4.109375
+    },
+    "low_class_counts": {
+     "Chaetoceros_spp": 19,
+     "Asterionellopsis_cf._glacialis": 2,
+     "Hemiaulus_hauckii_Hemiaulus_sinensis": 2,
+     "Thalassionema_spp": 1,
+     "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 1
+    },
+    "low_median_log_crop": {
+     "log_crop_width": 5.44921875,
+     "log_crop_height": 5.42578125
+    }
+   }
+  }
+ },
+ "hashes": {
+  "AMENDMENT.md": "d1d046b1041d4d14389d79bcb32faad7cc863ebf2b0c131f8f73a676de5e6acb",
+  "run.py": "3ec9b43edc9b0fd19ec9e16d96bad08f22f4c6837e86cd1f15f7b16270d22e6f",
+  "equiv.py": "7d02bb96a39610c86b7aa9cb90e34a1979044dbab67916a1e19f7046871d0e78",
+  "report.py": "568ae29eeaf712db144ad30c57ee6f8db0aa2775c8638e37198da9aa75789cf2",
+  "chain.sh": "07b5bf0ea08e78633f56d6af9d16b9a59f2d19d82660a243aa59b86c53516ad5"
+ },
+ "development_scored": false,
+ "reserved_accessed": false
+}

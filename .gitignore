@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# Model files are distributed as a GitHub Release asset, not in the repository
+*.joblib
+*.pt
+*.npz
+# Data and images are not redistributed here
+data/
+*.png
+!med_acceptance/runs/130_chain_setae_g3/panel.png

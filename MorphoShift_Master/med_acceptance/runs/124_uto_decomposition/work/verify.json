@@ -1,0 +1,9 @@
+{
+ "check1_exact": true,
+ "coverage_36922_every_new_column": true,
+ "stored_columns_equal_run123": true,
+ "predictions_csv_gives_metrics_json": true,
+ "report_matches_metrics_json": true,
+ "files_changed_outside_run124_and_brief": [],
+ "new_pyc_files": []
+}

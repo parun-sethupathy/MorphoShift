@@ -1,0 +1,4118 @@
+{
+ "arms_stats": {
+  "zl": {
+   "train_members": 12558,
+   "test_members": 2692,
+   "ood_members": 0,
+   "train_dups": {
+    "same_label_groups": 0,
+    "conflict_groups": 0,
+    "dropped": 0
+   },
+   "test_dups": {
+    "same_label_groups": 0,
+    "conflict_groups": 0,
+    "dropped": 0
+   },
+   "train_dropped_hash_in_test_or_ood": 0,
+   "train_after_cleaning": 12558,
+   "train_counts_after_cleaning": {
+    "aphanizomenon": 164,
+    "asplanchna": 410,
+    "asterionella": 735,
+    "bosmina": 51,
+    "brachionus": 93,
+    "ceratium": 558,
+    "chaoborus": 7,
+    "conochilus": 189,
+    "copepod_skins": 24,
+    "cyclops": 591,
+    "daphnia": 510,
+    "daphnia_skins": 39,
+    "diaphanosoma": 769,
+    "diatom_chain": 12,
+    "dinobryon": 2365,
+    "dirt": 91,
+    "eudiaptomus": 375,
+    "filament": 276,
+    "fish": 155,
+    "fragilaria": 215,
+    "hydra": 15,
+    "kellicottia": 375,
+    "keratella_cochlearis": 84,
+    "keratella_quadrata": 285,
+    "leptodora": 144,
+    "maybe_cyano": 958,
+    "nauplius": 1044,
+    "paradileptus": 291,
+    "polyarthra": 57,
+    "rotifers": 535,
+    "synchaeta": 90,
+    "trichocerca": 174,
+    "unknown": 176,
+    "unknown_plankton": 49,
+    "uroglena": 652
+   },
+   "classes": [
+    "aphanizomenon",
+    "asplanchna",
+    "asterionella",
+    "bosmina",
+    "brachionus",
+    "ceratium",
+    "chaoborus",
+    "conochilus",
+    "copepod_skins",
+    "cyclops",
+    "daphnia",
+    "daphnia_skins",
+    "diaphanosoma",
+    "diatom_chain",
+    "dinobryon",
+    "dirt",
+    "eudiaptomus",
+    "filament",
+    "fish",
+    "fragilaria",
+    "hydra",
+    "kellicottia",
+    "keratella_cochlearis",
+    "keratella_quadrata",
+    "leptodora",
+    "maybe_cyano",
+    "nauplius",
+    "paradileptus",
+    "polyarthra",
+    "rotifers",
+    "synchaeta",
+    "trichocerca",
+    "unknown",
+    "unknown_plankton",
+    "uroglena"
+   ],
+   "test_after_cleaning": 2692,
+   "test_counts": {
+    "aphanizomenon": 28,
+    "asplanchna": 93,
+    "asterionella": 165,
+    "bosmina": 14,
+    "brachionus": 21,
+    "ceratium": 130,
+    "chaoborus": 2,
+    "conochilus": 42,
+    "copepod_skins": 6,
+    "cyclops": 148,
+    "daphnia": 112,
+    "daphnia_skins": 5,
+    "diaphanosoma": 161,
+    "diatom_chain": 3,
+    "dinobryon": 446,
+    "dirt": 22,
+    "eudiaptomus": 75,
+    "filament": 65,
+    "fish": 38,
+    "fragilaria": 35,
+    "hydra": 1,
+    "kellicottia": 65,
+    "keratella_cochlearis": 13,
+    "keratella_quadrata": 65,
+    "leptodora": 33,
+    "maybe_cyano": 204,
+    "nauplius": 241,
+    "paradileptus": 61,
+    "polyarthra": 12,
+    "rotifers": 110,
+    "synchaeta": 29,
+    "trichocerca": 37,
+    "unknown": 43,
+    "unknown_plankton": 11,
+    "uroglena": 156
+   }
+  },
+  "zl2": {
+   "train_members": 23599,
+   "test_members": 4425,
+   "ood_members": 9522,
+   "train_dups": {
+    "same_label_groups": 0,
+    "conflict_groups": 0,
+    "dropped": 0
+   },
+   "test_dups": {
+    "same_label_groups": 0,
+    "conflict_groups": 0,
+    "dropped": 0
+   },
+   "ood_dups": {
+    "same_label_groups": 0,
+    "conflict_groups": 0,
+    "dropped": 0
+   },
+   "ood_md5_in_zl2_test": 0,
+   "train_dropped_hash_in_test_or_ood": 0,
+   "train_after_cleaning": 23599,
+   "train_counts_after_cleaning": {
+    "aphanizomenon": 258,
+    "asplanchna": 543,
+    "asterionella": 845,
+    "bosmina": 70,
+    "ceratium": 825,
+    "chaoborus": 11,
+    "collotheca": 201,
+    "conochilus": 211,
+    "copepod_skins": 29,
+    "cyclops": 1598,
+    "daphnia": 1578,
+    "daphnia_skins": 99,
+    "diaphanosoma": 931,
+    "diatom_chain": 14,
+    "dinobryon": 2936,
+    "dirt": 105,
+    "eudiaptomus": 1231,
+    "filament": 324,
+    "fish": 249,
+    "fragilaria": 1047,
+    "hydra": 14,
+    "kellicottia": 415,
+    "keratella_cochlearis": 626,
+    "keratella_quadrata": 698,
+    "leptodora": 221,
+    "maybe_cyano": 1091,
+    "nauplius": 2081,
+    "paradileptus": 465,
+    "polyarthra": 102,
+    "rotifers": 885,
+    "synchaeta": 297,
+    "trichocerca": 461,
+    "unknown": 1328,
+    "unknown_plankton": 248,
+    "uroglena": 1562
+   },
+   "classes": [
+    "aphanizomenon",
+    "asplanchna",
+    "asterionella",
+    "bosmina",
+    "ceratium",
+    "chaoborus",
+    "collotheca",
+    "conochilus",
+    "copepod_skins",
+    "cyclops",
+    "daphnia",
+    "daphnia_skins",
+    "diaphanosoma",
+    "diatom_chain",
+    "dinobryon",
+    "dirt",
+    "eudiaptomus",
+    "filament",
+    "fish",
+    "fragilaria",
+    "hydra",
+    "kellicottia",
+    "keratella_cochlearis",
+    "keratella_quadrata",
+    "leptodora",
+    "maybe_cyano",
+    "nauplius",
+    "paradileptus",
+    "polyarthra",
+    "rotifers",
+    "synchaeta",
+    "trichocerca",
+    "unknown",
+    "unknown_plankton",
+    "uroglena"
+   ],
+   "test_after_cleaning": 4425,
+   "test_counts": {
+    "aphanizomenon": 48,
+    "asplanchna": 102,
+    "asterionella": 158,
+    "bosmina": 13,
+    "ceratium": 155,
+    "chaoborus": 2,
+    "collotheca": 38,
+    "conochilus": 40,
+    "copepod_skins": 5,
+    "cyclops": 300,
+    "daphnia": 296,
+    "daphnia_skins": 19,
+    "diaphanosoma": 175,
+    "diatom_chain": 2,
+    "dinobryon": 550,
+    "dirt": 19,
+    "eudiaptomus": 231,
+    "filament": 61,
+    "fish": 46,
+    "fragilaria": 197,
+    "hydra": 3,
+    "kellicottia": 78,
+    "keratella_cochlearis": 117,
+    "keratella_quadrata": 131,
+    "leptodora": 41,
+    "maybe_cyano": 205,
+    "nauplius": 391,
+    "paradileptus": 87,
+    "polyarthra": 19,
+    "rotifers": 167,
+    "synchaeta": 55,
+    "trichocerca": 86,
+    "unknown": 249,
+    "unknown_plankton": 46,
+    "uroglena": 293
+   },
+   "ood_after_cleaning": 9522,
+   "ood_counts_by_cell": {
+    "OOD1": 1000,
+    "OOD10": 1000,
+    "OOD2": 1000,
+    "OOD3": 522,
+    "OOD4": 1000,
+    "OOD5": 1000,
+    "OOD6": 1000,
+    "OOD7": 1000,
+    "OOD8": 1000,
+    "OOD9": 1000
+   }
+  }
+ },
+ "published_context": {
+  "zoolake_feature_MLP_macro_f1_mean_4_seeds": 0.75,
+  "zoolake_feature_MLP_best_seed": 0.768,
+  "zoolake_MLP_ensemble_avg": 0.762,
+  "zoolake_ensemble_accuracy": 0.927,
+  "BEsT_macro_OOD_f1": 0.61,
+  "BEsT_micro_OOD_f1": 0.761,
+  "BEsT_accuracy_micro_macro": [
+   0.829,
+   0.832
+  ]
+ },
+ "library_nan_rate": 0.0,
+ "noise_gated_share": 0.0,
+ "zl": {
+  "classes": [
+   "aphanizomenon",
+   "asplanchna",
+   "asterionella",
+   "bosmina",
+   "brachionus",
+   "ceratium",
+   "chaoborus",
+   "conochilus",
+   "copepod_skins",
+   "cyclops",
+   "daphnia",
+   "daphnia_skins",
+   "diaphanosoma",
+   "diatom_chain",
+   "dinobryon",
+   "dirt",
+   "eudiaptomus",
+   "filament",
+   "fish",
+   "fragilaria",
+   "hydra",
+   "kellicottia",
+   "keratella_cochlearis",
+   "keratella_quadrata",
+   "leptodora",
+   "maybe_cyano",
+   "nauplius",
+   "paradileptus",
+   "polyarthra",
+   "rotifers",
+   "synchaeta",
+   "trichocerca",
+   "unknown",
+   "unknown_plankton",
+   "uroglena"
+  ],
+  "n_classes": 35,
+  "test": {
+   "n": 2692,
+   "per_model": {
+    "V2": {
+     "macro_f1": 0.6981624183481537,
+     "macro_f1_all": 0.6981624183481537,
+     "accuracy": 0.8361812778603269,
+     "balanced_accuracy": 0.7420710344408245,
+     "bray_curtis": 0.05237741456166419,
+     "nmae": 0.10475482912332838,
+     "ece_15": 0.0945,
+     "brier": 0.2449,
+     "per_class_f1": {
+      "aphanizomenon": 0.7619,
+      "asplanchna": 0.9444,
+      "asterionella": 0.8266,
+      "bosmina": 0.5143,
+      "brachionus": 0.72,
+      "ceratium": 0.9027,
+      "chaoborus": 0.6667,
+      "conochilus": 0.9767,
+      "copepod_skins": 0.381,
+      "cyclops": 0.8737,
+      "daphnia": 0.8531,
+      "daphnia_skins": 0.1818,
+      "diaphanosoma": 0.9143,
+      "diatom_chain": 0.4615,
+      "dinobryon": 0.8936,
+      "dirt": 0.1739,
+      "eudiaptomus": 0.8903,
+      "filament": 0.9219,
+      "fish": 0.8421,
+      "fragilaria": 0.6102,
+      "hydra": 0.0,
+      "kellicottia": 0.9023,
+      "keratella_cochlearis": 0.7059,
+      "keratella_quadrata": 0.8392,
+      "leptodora": 0.7297,
+      "maybe_cyano": 0.7215,
+      "nauplius": 0.8659,
+      "paradileptus": 0.8372,
+      "polyarthra": 0.4242,
+      "rotifers": 0.765,
+      "synchaeta": 0.8525,
+      "trichocerca": 0.8974,
+      "unknown": 0.4225,
+      "unknown_plankton": 0.1935,
+      "uroglena": 0.9682
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.8571,
+      "asplanchna": 0.914,
+      "asterionella": 0.8667,
+      "bosmina": 0.6429,
+      "brachionus": 0.8571,
+      "ceratium": 0.8923,
+      "chaoborus": 0.5,
+      "conochilus": 1.0,
+      "copepod_skins": 0.6667,
+      "cyclops": 0.8649,
+      "daphnia": 0.8036,
+      "daphnia_skins": 0.2,
+      "diaphanosoma": 0.8944,
+      "diatom_chain": 1.0,
+      "dinobryon": 0.8475,
+      "dirt": 0.1818,
+      "eudiaptomus": 0.92,
+      "filament": 0.9077,
+      "fish": 0.8421,
+      "fragilaria": 0.5143,
+      "hydra": 0.0,
+      "kellicottia": 0.9231,
+      "keratella_cochlearis": 0.9231,
+      "keratella_quadrata": 0.9231,
+      "leptodora": 0.8182,
+      "maybe_cyano": 0.6667,
+      "nauplius": 0.8838,
+      "paradileptus": 0.8852,
+      "polyarthra": 0.5833,
+      "rotifers": 0.7545,
+      "synchaeta": 0.8966,
+      "trichocerca": 0.9459,
+      "unknown": 0.3488,
+      "unknown_plankton": 0.2727,
+      "uroglena": 0.9744
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.6596023087277971,
+       0.7262853540723923
+      ],
+      "accuracy": [
+       0.8216939078751857,
+       0.8499349925705795
+      ],
+      "balanced_accuracy": [
+       0.7124282901704454,
+       0.790570793557765
+      ]
+     }
+    },
+    "LIB_D": {
+     "macro_f1": 0.6019664304999981,
+     "macro_f1_all": 0.6019664304999981,
+     "accuracy": 0.7581723625557206,
+     "balanced_accuracy": 0.6563138393616816,
+     "bray_curtis": 0.06835066864784546,
+     "nmae": 0.13670133729569092,
+     "ece_15": 0.1019,
+     "brier": 0.3552,
+     "per_class_f1": {
+      "aphanizomenon": 0.7541,
+      "asplanchna": 0.8,
+      "asterionella": 0.7396,
+      "bosmina": 0.3,
+      "brachionus": 0.6349,
+      "ceratium": 0.8309,
+      "chaoborus": 0.0,
+      "conochilus": 0.8837,
+      "copepod_skins": 0.1739,
+      "cyclops": 0.8345,
+      "daphnia": 0.7513,
+      "daphnia_skins": 0.3077,
+      "diaphanosoma": 0.9172,
+      "diatom_chain": 0.25,
+      "dinobryon": 0.8153,
+      "dirt": 0.1364,
+      "eudiaptomus": 0.8026,
+      "filament": 0.8095,
+      "fish": 0.7949,
+      "fragilaria": 0.4262,
+      "hydra": 0.0,
+      "kellicottia": 0.916,
+      "keratella_cochlearis": 0.5581,
+      "keratella_quadrata": 0.7518,
+      "leptodora": 0.6486,
+      "maybe_cyano": 0.5914,
+      "nauplius": 0.7689,
+      "paradileptus": 0.7481,
+      "polyarthra": 0.35,
+      "rotifers": 0.7389,
+      "synchaeta": 0.6765,
+      "trichocerca": 0.8462,
+      "unknown": 0.35,
+      "unknown_plankton": 0.1935,
+      "uroglena": 0.9679
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.8214,
+      "asplanchna": 0.7527,
+      "asterionella": 0.7576,
+      "bosmina": 0.4286,
+      "brachionus": 0.9524,
+      "ceratium": 0.8692,
+      "chaoborus": 0.0,
+      "conochilus": 0.9048,
+      "copepod_skins": 0.3333,
+      "cyclops": 0.8176,
+      "daphnia": 0.6607,
+      "daphnia_skins": 0.4,
+      "diaphanosoma": 0.8944,
+      "diatom_chain": 0.6667,
+      "dinobryon": 0.7623,
+      "dirt": 0.1364,
+      "eudiaptomus": 0.8133,
+      "filament": 0.7846,
+      "fish": 0.8158,
+      "fragilaria": 0.3714,
+      "hydra": 0.0,
+      "kellicottia": 0.9231,
+      "keratella_cochlearis": 0.9231,
+      "keratella_quadrata": 0.8154,
+      "leptodora": 0.7273,
+      "maybe_cyano": 0.5392,
+      "nauplius": 0.7801,
+      "paradileptus": 0.8033,
+      "polyarthra": 0.5833,
+      "rotifers": 0.6818,
+      "synchaeta": 0.7931,
+      "trichocerca": 0.8919,
+      "unknown": 0.3256,
+      "unknown_plankton": 0.2727,
+      "uroglena": 0.9679
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.5758247010444579,
+       0.6312256692398424
+      ],
+      "accuracy": [
+       0.7418276374442794,
+       0.7734026745913819
+      ],
+      "balanced_accuracy": [
+       0.6286003323895469,
+       0.7061728360012115
+      ]
+     }
+    },
+    "R4": {
+     "macro_f1": 0.6815671100865003,
+     "macro_f1_all": 0.6815671100865003,
+     "accuracy": 0.8194650817236255,
+     "balanced_accuracy": 0.7361163897828908,
+     "bray_curtis": 0.05423476968796434,
+     "nmae": 0.10846953937592868,
+     "ece_15": 0.1032,
+     "brier": 0.2697,
+     "per_class_f1": {
+      "aphanizomenon": 0.7869,
+      "asplanchna": 0.9205,
+      "asterionella": 0.793,
+      "bosmina": 0.4571,
+      "brachionus": 0.7143,
+      "ceratium": 0.9134,
+      "chaoborus": 0.5,
+      "conochilus": 0.9091,
+      "copepod_skins": 0.4211,
+      "cyclops": 0.8874,
+      "daphnia": 0.8293,
+      "daphnia_skins": 0.1538,
+      "diaphanosoma": 0.9091,
+      "diatom_chain": 0.4286,
+      "dinobryon": 0.8649,
+      "dirt": 0.0851,
+      "eudiaptomus": 0.8497,
+      "filament": 0.8855,
+      "fish": 0.8533,
+      "fragilaria": 0.6557,
+      "hydra": 0.0,
+      "kellicottia": 0.9147,
+      "keratella_cochlearis": 0.6486,
+      "keratella_quadrata": 0.7887,
+      "leptodora": 0.7671,
+      "maybe_cyano": 0.7087,
+      "nauplius": 0.8228,
+      "paradileptus": 0.8217,
+      "polyarthra": 0.5,
+      "rotifers": 0.7814,
+      "synchaeta": 0.7812,
+      "trichocerca": 0.8861,
+      "unknown": 0.4384,
+      "unknown_plankton": 0.2,
+      "uroglena": 0.9776
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.8571,
+      "asplanchna": 0.871,
+      "asterionella": 0.8242,
+      "bosmina": 0.5714,
+      "brachionus": 0.9524,
+      "ceratium": 0.8923,
+      "chaoborus": 0.5,
+      "conochilus": 0.9524,
+      "copepod_skins": 0.6667,
+      "cyclops": 0.8784,
+      "daphnia": 0.7589,
+      "daphnia_skins": 0.2,
+      "diaphanosoma": 0.9006,
+      "diatom_chain": 1.0,
+      "dinobryon": 0.8184,
+      "dirt": 0.0909,
+      "eudiaptomus": 0.8667,
+      "filament": 0.8923,
+      "fish": 0.8421,
+      "fragilaria": 0.5714,
+      "hydra": 0.0,
+      "kellicottia": 0.9077,
+      "keratella_cochlearis": 0.9231,
+      "keratella_quadrata": 0.8615,
+      "leptodora": 0.8485,
+      "maybe_cyano": 0.6618,
+      "nauplius": 0.8382,
+      "paradileptus": 0.8689,
+      "polyarthra": 0.75,
+      "rotifers": 0.7636,
+      "synchaeta": 0.8621,
+      "trichocerca": 0.9459,
+      "unknown": 0.3721,
+      "unknown_plankton": 0.2727,
+      "uroglena": 0.9808
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.6479360767170877,
+       0.7204927434613566
+      ],
+      "accuracy": [
+       0.8046062407132244,
+       0.8343239227340268
+      ],
+      "balanced_accuracy": [
+       0.706831123995201,
+       0.7835971139272409
+      ]
+     }
+    },
+    "IMG": {
+     "macro_f1": 0.7912483850800879,
+     "macro_f1_all": 0.7912483850800879,
+     "accuracy": 0.9197622585438335,
+     "balanced_accuracy": 0.8047814501573575,
+     "bray_curtis": 0.019687964338781574,
+     "nmae": 0.03937592867756315,
+     "ece_15": 0.033,
+     "brier": 0.1263,
+     "per_class_f1": {
+      "aphanizomenon": 0.9474,
+      "asplanchna": 0.9684,
+      "asterionella": 0.9581,
+      "bosmina": 0.8148,
+      "brachionus": 0.6792,
+      "ceratium": 0.973,
+      "chaoborus": 0.5,
+      "conochilus": 1.0,
+      "copepod_skins": 0.7692,
+      "cyclops": 0.9667,
+      "daphnia": 0.9643,
+      "daphnia_skins": 0.5,
+      "diaphanosoma": 0.9906,
+      "diatom_chain": 0.8571,
+      "dinobryon": 0.9611,
+      "dirt": 0.2273,
+      "eudiaptomus": 0.96,
+      "filament": 0.9692,
+      "fish": 0.9459,
+      "fragilaria": 0.871,
+      "hydra": 0.0,
+      "kellicottia": 0.9692,
+      "keratella_cochlearis": 0.7143,
+      "keratella_quadrata": 0.9104,
+      "leptodora": 0.9143,
+      "maybe_cyano": 0.8917,
+      "nauplius": 0.9668,
+      "paradileptus": 0.9134,
+      "polyarthra": 0.5625,
+      "rotifers": 0.7727,
+      "synchaeta": 0.8421,
+      "trichocerca": 0.9211,
+      "unknown": 0.2824,
+      "unknown_plankton": 0.2222,
+      "uroglena": 0.9873
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.9643,
+      "asplanchna": 0.9892,
+      "asterionella": 0.9697,
+      "bosmina": 0.7857,
+      "brachionus": 0.8571,
+      "ceratium": 0.9692,
+      "chaoborus": 0.5,
+      "conochilus": 1.0,
+      "copepod_skins": 0.8333,
+      "cyclops": 0.9797,
+      "daphnia": 0.9643,
+      "daphnia_skins": 0.4,
+      "diaphanosoma": 0.9814,
+      "diatom_chain": 1.0,
+      "dinobryon": 0.9417,
+      "dirt": 0.2273,
+      "eudiaptomus": 0.96,
+      "filament": 0.9692,
+      "fish": 0.9211,
+      "fragilaria": 0.7714,
+      "hydra": 0.0,
+      "kellicottia": 0.9692,
+      "keratella_cochlearis": 0.7692,
+      "keratella_quadrata": 0.9385,
+      "leptodora": 0.9697,
+      "maybe_cyano": 0.8676,
+      "nauplius": 0.9668,
+      "paradileptus": 0.9508,
+      "polyarthra": 0.75,
+      "rotifers": 0.7727,
+      "synchaeta": 0.8276,
+      "trichocerca": 0.9459,
+      "unknown": 0.2791,
+      "unknown_plankton": 0.1818,
+      "uroglena": 0.9936
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.752770111686691,
+       0.8340540907413636
+      ],
+      "accuracy": [
+       0.9093610698365527,
+       0.9297919762258544
+      ],
+      "balanced_accuracy": [
+       0.7755328627874255,
+       0.8545776111117456
+      ]
+     }
+    },
+    "V2_sqrt": {
+     "macro_f1": 0.726280532544052,
+     "macro_f1_all": 0.726280532544052,
+     "accuracy": 0.8644130757800892,
+     "balanced_accuracy": 0.7219169026275949,
+     "bray_curtis": 0.0274888558692422,
+     "nmae": 0.0549777117384844,
+     "ece_15": 0.066,
+     "brier": 0.2061,
+     "per_class_f1": {
+      "aphanizomenon": 0.7742,
+      "asplanchna": 0.9677,
+      "asterionella": 0.858,
+      "bosmina": 0.5,
+      "brachionus": 0.7727,
+      "ceratium": 0.9105,
+      "chaoborus": 0.6667,
+      "conochilus": 0.9639,
+      "copepod_skins": 0.3333,
+      "cyclops": 0.8822,
+      "daphnia": 0.8636,
+      "daphnia_skins": 0.25,
+      "diaphanosoma": 0.9136,
+      "diatom_chain": 0.6667,
+      "dinobryon": 0.9124,
+      "dirt": 0.1379,
+      "eudiaptomus": 0.8874,
+      "filament": 0.9466,
+      "fish": 0.8974,
+      "fragilaria": 0.6333,
+      "hydra": 0.0,
+      "kellicottia": 0.9173,
+      "keratella_cochlearis": 0.8148,
+      "keratella_quadrata": 0.8841,
+      "leptodora": 0.7826,
+      "maybe_cyano": 0.8056,
+      "nauplius": 0.8753,
+      "paradileptus": 0.8525,
+      "polyarthra": 0.4545,
+      "rotifers": 0.7931,
+      "synchaeta": 0.8667,
+      "trichocerca": 0.9189,
+      "unknown": 0.4179,
+      "unknown_plankton": 0.3333,
+      "uroglena": 0.9651
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.8571,
+      "asplanchna": 0.9677,
+      "asterionella": 0.8606,
+      "bosmina": 0.5,
+      "brachionus": 0.8095,
+      "ceratium": 0.9,
+      "chaoborus": 0.5,
+      "conochilus": 0.9524,
+      "copepod_skins": 0.3333,
+      "cyclops": 0.8851,
+      "daphnia": 0.8482,
+      "daphnia_skins": 0.2,
+      "diaphanosoma": 0.9193,
+      "diatom_chain": 0.6667,
+      "dinobryon": 0.8991,
+      "dirt": 0.0909,
+      "eudiaptomus": 0.8933,
+      "filament": 0.9538,
+      "fish": 0.9211,
+      "fragilaria": 0.5429,
+      "hydra": 0.0,
+      "kellicottia": 0.9385,
+      "keratella_cochlearis": 0.8462,
+      "keratella_quadrata": 0.9385,
+      "leptodora": 0.8182,
+      "maybe_cyano": 0.8431,
+      "nauplius": 0.888,
+      "paradileptus": 0.8525,
+      "polyarthra": 0.4167,
+      "rotifers": 0.8364,
+      "synchaeta": 0.8966,
+      "trichocerca": 0.9189,
+      "unknown": 0.3256,
+      "unknown_plankton": 0.2727,
+      "uroglena": 0.9744
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.6825546496933588,
+       0.7614502900196684
+      ],
+      "accuracy": [
+       0.8510401188707281,
+       0.8774145616641902
+      ],
+      "balanced_accuracy": [
+       0.6889204951001723,
+       0.7729696419852844
+      ]
+     }
+    },
+    "LIB_D_sqrt": {
+     "macro_f1": 0.6442106068595055,
+     "macro_f1_all": 0.6442106068595055,
+     "accuracy": 0.7949479940564635,
+     "balanced_accuracy": 0.6498551982508632,
+     "bray_curtis": 0.029717682020802376,
+     "nmae": 0.05943536404160475,
+     "ece_15": 0.0623,
+     "brier": 0.2966,
+     "per_class_f1": {
+      "aphanizomenon": 0.7458,
+      "asplanchna": 0.8211,
+      "asterionella": 0.7568,
+      "bosmina": 0.3571,
+      "brachionus": 0.6939,
+      "ceratium": 0.8476,
+      "chaoborus": 0.0,
+      "conochilus": 0.8736,
+      "copepod_skins": 0.1818,
+      "cyclops": 0.861,
+      "daphnia": 0.7729,
+      "daphnia_skins": 0.4444,
+      "diaphanosoma": 0.925,
+      "diatom_chain": 0.6667,
+      "dinobryon": 0.8503,
+      "dirt": 0.129,
+      "eudiaptomus": 0.8026,
+      "filament": 0.8682,
+      "fish": 0.7848,
+      "fragilaria": 0.4839,
+      "hydra": 0.0,
+      "kellicottia": 0.8923,
+      "keratella_cochlearis": 0.6897,
+      "keratella_quadrata": 0.8372,
+      "leptodora": 0.6571,
+      "maybe_cyano": 0.6698,
+      "nauplius": 0.7833,
+      "paradileptus": 0.7969,
+      "polyarthra": 0.4167,
+      "rotifers": 0.7679,
+      "synchaeta": 0.7619,
+      "trichocerca": 0.8649,
+      "unknown": 0.3429,
+      "unknown_plankton": 0.2353,
+      "uroglena": 0.9651
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.7857,
+      "asplanchna": 0.8387,
+      "asterionella": 0.7636,
+      "bosmina": 0.3571,
+      "brachionus": 0.8095,
+      "ceratium": 0.8769,
+      "chaoborus": 0.0,
+      "conochilus": 0.9048,
+      "copepod_skins": 0.1667,
+      "cyclops": 0.8581,
+      "daphnia": 0.7143,
+      "daphnia_skins": 0.4,
+      "diaphanosoma": 0.9193,
+      "diatom_chain": 0.6667,
+      "dinobryon": 0.8408,
+      "dirt": 0.0909,
+      "eudiaptomus": 0.8133,
+      "filament": 0.8615,
+      "fish": 0.8158,
+      "fragilaria": 0.4286,
+      "hydra": 0.0,
+      "kellicottia": 0.8923,
+      "keratella_cochlearis": 0.7692,
+      "keratella_quadrata": 0.8308,
+      "leptodora": 0.697,
+      "maybe_cyano": 0.701,
+      "nauplius": 0.7801,
+      "paradileptus": 0.8361,
+      "polyarthra": 0.4167,
+      "rotifers": 0.7818,
+      "synchaeta": 0.8276,
+      "trichocerca": 0.8649,
+      "unknown": 0.2791,
+      "unknown_plankton": 0.1818,
+      "uroglena": 0.9744
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.6086052249905904,
+       0.6767726270547005
+      ],
+      "accuracy": [
+       0.7789747399702823,
+       0.8094446508172363
+      ],
+      "balanced_accuracy": [
+       0.6212443648894527,
+       0.6972124032275884
+      ]
+     }
+    },
+    "IMG_sqrt": {
+     "macro_f1": 0.793079724016334,
+     "macro_f1_all": 0.793079724016334,
+     "accuracy": 0.9208766716196136,
+     "balanced_accuracy": 0.7988616006119726,
+     "bray_curtis": 0.017830609212481426,
+     "nmae": 0.03566121842496285,
+     "ece_15": 0.0364,
+     "brier": 0.1233,
+     "per_class_f1": {
+      "aphanizomenon": 0.9286,
+      "asplanchna": 0.9684,
+      "asterionella": 0.9547,
+      "bosmina": 0.8148,
+      "brachionus": 0.6667,
+      "ceratium": 0.9807,
+      "chaoborus": 0.6667,
+      "conochilus": 1.0,
+      "copepod_skins": 0.7692,
+      "cyclops": 0.9635,
+      "daphnia": 0.9643,
+      "daphnia_skins": 0.5,
+      "diaphanosoma": 0.9875,
+      "diatom_chain": 0.8571,
+      "dinobryon": 0.9638,
+      "dirt": 0.15,
+      "eudiaptomus": 0.96,
+      "filament": 0.9692,
+      "fish": 0.9459,
+      "fragilaria": 0.8571,
+      "hydra": 0.0,
+      "kellicottia": 0.9771,
+      "keratella_cochlearis": 0.7407,
+      "keratella_quadrata": 0.9313,
+      "leptodora": 0.9143,
+      "maybe_cyano": 0.895,
+      "nauplius": 0.9627,
+      "paradileptus": 0.9134,
+      "polyarthra": 0.5161,
+      "rotifers": 0.7679,
+      "synchaeta": 0.8621,
+      "trichocerca": 0.9211,
+      "unknown": 0.2785,
+      "unknown_plankton": 0.2222,
+      "uroglena": 0.9873
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.9286,
+      "asplanchna": 0.9892,
+      "asterionella": 0.9576,
+      "bosmina": 0.7857,
+      "brachionus": 0.8095,
+      "ceratium": 0.9769,
+      "chaoborus": 0.5,
+      "conochilus": 1.0,
+      "copepod_skins": 0.8333,
+      "cyclops": 0.9797,
+      "daphnia": 0.9643,
+      "daphnia_skins": 0.4,
+      "diaphanosoma": 0.9814,
+      "diatom_chain": 1.0,
+      "dinobryon": 0.9552,
+      "dirt": 0.1364,
+      "eudiaptomus": 0.96,
+      "filament": 0.9692,
+      "fish": 0.9211,
+      "fragilaria": 0.7714,
+      "hydra": 0.0,
+      "kellicottia": 0.9846,
+      "keratella_cochlearis": 0.7692,
+      "keratella_quadrata": 0.9385,
+      "leptodora": 0.9697,
+      "maybe_cyano": 0.8775,
+      "nauplius": 0.9627,
+      "paradileptus": 0.9508,
+      "polyarthra": 0.6667,
+      "rotifers": 0.7818,
+      "synchaeta": 0.8621,
+      "trichocerca": 0.9459,
+      "unknown": 0.2558,
+      "unknown_plankton": 0.1818,
+      "uroglena": 0.9936
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.7531827054552287,
+       0.8366977031789818
+      ],
+      "accuracy": [
+       0.9104754829123328,
+       0.9305349182763745
+      ],
+      "balanced_accuracy": [
+       0.7705906570475256,
+       0.8472674717388686
+      ]
+     }
+    }
+   },
+   "paired": {
+    "V2_minus_IMG": {
+     "point": {
+      "macro_f1": -0.09308596673193414,
+      "accuracy": -0.08358098068350661,
+      "balanced_accuracy": -0.06271041571653302
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       -0.1366204363109881,
+       -0.06450633580633525
+      ],
+      "accuracy": [
+       -0.09659175334323933,
+       -0.07057949479940562
+      ],
+      "balanced_accuracy": [
+       -0.09327058494916178,
+       -0.037504367301889885
+      ]
+     }
+    },
+    "LIB_D_minus_IMG": {
+     "point": {
+      "macro_f1": -0.18928195458008978,
+      "accuracy": -0.1615898959881129,
+      "balanced_accuracy": -0.14846761079567583
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       -0.23694494421892606,
+       -0.14214686817981645
+      ],
+      "accuracy": [
+       -0.17793462109955427,
+       -0.14524517087667155
+      ],
+      "balanced_accuracy": [
+       -0.19189133621723634,
+       -0.1061474916505665
+      ]
+     }
+    },
+    "V2_minus_LIB_D": {
+     "point": {
+      "macro_f1": 0.09619598784815564,
+      "accuracy": 0.0780089153046063,
+      "balanced_accuracy": 0.08575719507914281
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.05995978886422776,
+       0.12293636644388375
+      ],
+      "accuracy": [
+       0.06463595839524516,
+       0.09175334323922735
+      ],
+      "balanced_accuracy": [
+       0.048983695363688115,
+       0.12122688265210152
+      ]
+     }
+    },
+    "R4_minus_IMG": {
+     "point": {
+      "macro_f1": -0.1096812749935876,
+      "accuracy": -0.100297176820208,
+      "balanced_accuracy": -0.06866506037446662
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       -0.14131440189149402,
+       -0.0791715260874097
+      ],
+      "accuracy": [
+       -0.11478454680534922,
+       -0.08617199108469537
+      ],
+      "balanced_accuracy": [
+       -0.09876999759747904,
+       -0.04321457142634563
+      ]
+     }
+    },
+    "V2_sqrt_minus_IMG_sqrt": {
+     "point": {
+      "macro_f1": -0.06679919147228197,
+      "accuracy": -0.05646359583952443,
+      "balanced_accuracy": -0.07694469798437775
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       -0.11047609315120335,
+       -0.0405468472288769
+      ],
+      "accuracy": [
+       -0.06872213967310548,
+       -0.04383358098068346
+      ],
+      "balanced_accuracy": [
+       -0.11013605801031769,
+       -0.045778970505802714
+      ]
+     }
+    },
+    "LIB_D_sqrt_minus_IMG_sqrt": {
+     "point": {
+      "macro_f1": -0.1488691171568285,
+      "accuracy": -0.12592867756315007,
+      "balanced_accuracy": -0.1490064023611094
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       -0.19864084445439137,
+       -0.10907277450169822
+      ],
+      "accuracy": [
+       -0.14153046062407126,
+       -0.1106983655274888
+      ],
+      "balanced_accuracy": [
+       -0.19073144998111669,
+       -0.11012006873891987
+      ]
+     }
+    }
+   },
+   "test_counts": {
+    "aphanizomenon": 28,
+    "asplanchna": 93,
+    "asterionella": 165,
+    "bosmina": 14,
+    "brachionus": 21,
+    "ceratium": 130,
+    "chaoborus": 2,
+    "conochilus": 42,
+    "copepod_skins": 6,
+    "cyclops": 148,
+    "daphnia": 112,
+    "daphnia_skins": 5,
+    "diaphanosoma": 161,
+    "diatom_chain": 3,
+    "dinobryon": 446,
+    "dirt": 22,
+    "eudiaptomus": 75,
+    "filament": 65,
+    "fish": 38,
+    "fragilaria": 35,
+    "hydra": 1,
+    "kellicottia": 65,
+    "keratella_cochlearis": 13,
+    "keratella_quadrata": 65,
+    "leptodora": 33,
+    "maybe_cyano": 204,
+    "nauplius": 241,
+    "paradileptus": 61,
+    "polyarthra": 12,
+    "rotifers": 110,
+    "synchaeta": 29,
+    "trichocerca": 37,
+    "unknown": 43,
+    "unknown_plankton": 11,
+    "uroglena": 156
+   }
+  },
+  "models": [
+   "V2",
+   "LIB_D",
+   "R4",
+   "IMG",
+   "V2_sqrt",
+   "LIB_D_sqrt",
+   "IMG_sqrt"
+  ]
+ },
+ "zl2": {
+  "classes": [
+   "aphanizomenon",
+   "asplanchna",
+   "asterionella",
+   "bosmina",
+   "ceratium",
+   "chaoborus",
+   "collotheca",
+   "conochilus",
+   "copepod_skins",
+   "cyclops",
+   "daphnia",
+   "daphnia_skins",
+   "diaphanosoma",
+   "diatom_chain",
+   "dinobryon",
+   "dirt",
+   "eudiaptomus",
+   "filament",
+   "fish",
+   "fragilaria",
+   "hydra",
+   "kellicottia",
+   "keratella_cochlearis",
+   "keratella_quadrata",
+   "leptodora",
+   "maybe_cyano",
+   "nauplius",
+   "paradileptus",
+   "polyarthra",
+   "rotifers",
+   "synchaeta",
+   "trichocerca",
+   "unknown",
+   "unknown_plankton",
+   "uroglena"
+  ],
+  "n_classes": 35,
+  "test": {
+   "n": 4425,
+   "per_model": {
+    "V2": {
+     "macro_f1": 0.6112116401230133,
+     "macro_f1_all": 0.6112116401230133,
+     "accuracy": 0.7102824858757062,
+     "balanced_accuracy": 0.7058658994769346,
+     "bray_curtis": 0.12135593220338983,
+     "nmae": 0.24271186440677966,
+     "ece_15": 0.0708,
+     "brier": 0.394,
+     "per_class_f1": {
+      "aphanizomenon": 0.5738,
+      "asplanchna": 0.8732,
+      "asterionella": 0.7263,
+      "bosmina": 0.3396,
+      "ceratium": 0.8471,
+      "chaoborus": 0.8,
+      "collotheca": 0.3862,
+      "conochilus": 0.8706,
+      "copepod_skins": 0.0645,
+      "cyclops": 0.7359,
+      "daphnia": 0.7259,
+      "daphnia_skins": 0.3636,
+      "diaphanosoma": 0.8251,
+      "diatom_chain": 0.25,
+      "dinobryon": 0.8256,
+      "dirt": 0.2,
+      "eudiaptomus": 0.7799,
+      "filament": 0.8819,
+      "fish": 0.6,
+      "fragilaria": 0.7705,
+      "hydra": 0.4615,
+      "kellicottia": 0.8743,
+      "keratella_cochlearis": 0.6741,
+      "keratella_quadrata": 0.7298,
+      "leptodora": 0.5773,
+      "maybe_cyano": 0.5445,
+      "nauplius": 0.7637,
+      "paradileptus": 0.7351,
+      "polyarthra": 0.3614,
+      "rotifers": 0.6055,
+      "synchaeta": 0.6522,
+      "trichocerca": 0.7035,
+      "unknown": 0.1477,
+      "unknown_plankton": 0.1497,
+      "uroglena": 0.9723
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.7292,
+      "asplanchna": 0.9118,
+      "asterionella": 0.8228,
+      "bosmina": 0.6923,
+      "ceratium": 0.8581,
+      "chaoborus": 1.0,
+      "collotheca": 0.7368,
+      "conochilus": 0.925,
+      "copepod_skins": 0.2,
+      "cyclops": 0.6967,
+      "daphnia": 0.6351,
+      "daphnia_skins": 0.6316,
+      "diaphanosoma": 0.8629,
+      "diatom_chain": 0.5,
+      "dinobryon": 0.7745,
+      "dirt": 0.3158,
+      "eudiaptomus": 0.7056,
+      "filament": 0.918,
+      "fish": 0.587,
+      "fragilaria": 0.6904,
+      "hydra": 1.0,
+      "kellicottia": 0.9359,
+      "keratella_cochlearis": 0.7778,
+      "keratella_quadrata": 0.7939,
+      "leptodora": 0.6829,
+      "maybe_cyano": 0.5073,
+      "nauplius": 0.7315,
+      "paradileptus": 0.7816,
+      "polyarthra": 0.7895,
+      "rotifers": 0.5928,
+      "synchaeta": 0.8182,
+      "trichocerca": 0.814,
+      "unknown": 0.0884,
+      "unknown_plankton": 0.2391,
+      "uroglena": 0.959
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.5764967488016062,
+       0.6330106967500176
+      ],
+      "accuracy": [
+       0.6969491525423729,
+       0.7236158192090395
+      ],
+      "balanced_accuracy": [
+       0.6730795548502158,
+       0.7346092905476683
+      ]
+     }
+    },
+    "LIB_D": {
+     "macro_f1": 0.5365228114207282,
+     "macro_f1_all": 0.5365228114207282,
+     "accuracy": 0.6375141242937853,
+     "balanced_accuracy": 0.6448916681047976,
+     "bray_curtis": 0.14056497175141244,
+     "nmae": 0.2811299435028249,
+     "ece_15": 0.0834,
+     "brier": 0.4854,
+     "per_class_f1": {
+      "aphanizomenon": 0.5243,
+      "asplanchna": 0.6931,
+      "asterionella": 0.6141,
+      "bosmina": 0.2667,
+      "ceratium": 0.775,
+      "chaoborus": 0.5,
+      "collotheca": 0.3676,
+      "conochilus": 0.7333,
+      "copepod_skins": 0.0833,
+      "cyclops": 0.6477,
+      "daphnia": 0.6707,
+      "daphnia_skins": 0.2609,
+      "diaphanosoma": 0.8,
+      "diatom_chain": 0.25,
+      "dinobryon": 0.7701,
+      "dirt": 0.1071,
+      "eudiaptomus": 0.6961,
+      "filament": 0.7907,
+      "fish": 0.5773,
+      "fragilaria": 0.6316,
+      "hydra": 0.4,
+      "kellicottia": 0.8333,
+      "keratella_cochlearis": 0.6762,
+      "keratella_quadrata": 0.6463,
+      "leptodora": 0.3889,
+      "maybe_cyano": 0.3954,
+      "nauplius": 0.6503,
+      "paradileptus": 0.6486,
+      "polyarthra": 0.3596,
+      "rotifers": 0.582,
+      "synchaeta": 0.6131,
+      "trichocerca": 0.6471,
+      "unknown": 0.1022,
+      "unknown_plankton": 0.1185,
+      "uroglena": 0.9571
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.5625,
+      "asplanchna": 0.6863,
+      "asterionella": 0.7152,
+      "bosmina": 0.6154,
+      "ceratium": 0.8,
+      "chaoborus": 1.0,
+      "collotheca": 0.6579,
+      "conochilus": 0.825,
+      "copepod_skins": 0.4,
+      "cyclops": 0.6067,
+      "daphnia": 0.5608,
+      "daphnia_skins": 0.4737,
+      "diaphanosoma": 0.8343,
+      "diatom_chain": 0.5,
+      "dinobryon": 0.7218,
+      "dirt": 0.1579,
+      "eudiaptomus": 0.6147,
+      "filament": 0.8361,
+      "fish": 0.6087,
+      "fragilaria": 0.5482,
+      "hydra": 1.0,
+      "kellicottia": 0.8974,
+      "keratella_cochlearis": 0.812,
+      "keratella_quadrata": 0.7252,
+      "leptodora": 0.5122,
+      "maybe_cyano": 0.3366,
+      "nauplius": 0.6087,
+      "paradileptus": 0.8276,
+      "polyarthra": 0.8421,
+      "rotifers": 0.5629,
+      "synchaeta": 0.7636,
+      "trichocerca": 0.7674,
+      "unknown": 0.0643,
+      "unknown_plankton": 0.1739,
+      "uroglena": 0.9522
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.5060849881909342,
+       0.5577257874911383
+      ],
+      "accuracy": [
+       0.6230508474576271,
+       0.6517514124293785
+      ],
+      "balanced_accuracy": [
+       0.6104956331604263,
+       0.6730555273639799
+      ]
+     }
+    },
+    "R4": {
+     "macro_f1": 0.611744210758197,
+     "macro_f1_all": 0.611744210758197,
+     "accuracy": 0.7082485875706215,
+     "balanced_accuracy": 0.7055285602017808,
+     "bray_curtis": 0.11932203389830509,
+     "nmae": 0.23864406779661018,
+     "ece_15": 0.0739,
+     "brier": 0.402,
+     "per_class_f1": {
+      "aphanizomenon": 0.6195,
+      "asplanchna": 0.8846,
+      "asterionella": 0.7246,
+      "bosmina": 0.3158,
+      "ceratium": 0.8553,
+      "chaoborus": 0.8,
+      "collotheca": 0.4085,
+      "conochilus": 0.881,
+      "copepod_skins": 0.0833,
+      "cyclops": 0.7302,
+      "daphnia": 0.7358,
+      "daphnia_skins": 0.375,
+      "diaphanosoma": 0.8248,
+      "diatom_chain": 0.25,
+      "dinobryon": 0.816,
+      "dirt": 0.1818,
+      "eudiaptomus": 0.7714,
+      "filament": 0.88,
+      "fish": 0.6042,
+      "fragilaria": 0.7877,
+      "hydra": 0.5,
+      "kellicottia": 0.8757,
+      "keratella_cochlearis": 0.6912,
+      "keratella_quadrata": 0.7018,
+      "leptodora": 0.5417,
+      "maybe_cyano": 0.5482,
+      "nauplius": 0.7437,
+      "paradileptus": 0.7035,
+      "polyarthra": 0.3529,
+      "rotifers": 0.6164,
+      "synchaeta": 0.6286,
+      "trichocerca": 0.6832,
+      "unknown": 0.1716,
+      "unknown_plankton": 0.156,
+      "uroglena": 0.9672
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.7292,
+      "asplanchna": 0.902,
+      "asterionella": 0.7911,
+      "bosmina": 0.6923,
+      "ceratium": 0.8581,
+      "chaoborus": 1.0,
+      "collotheca": 0.7632,
+      "conochilus": 0.925,
+      "copepod_skins": 0.2,
+      "cyclops": 0.69,
+      "daphnia": 0.6351,
+      "daphnia_skins": 0.6316,
+      "diaphanosoma": 0.8743,
+      "diatom_chain": 0.5,
+      "dinobryon": 0.7618,
+      "dirt": 0.3158,
+      "eudiaptomus": 0.7013,
+      "filament": 0.9016,
+      "fish": 0.6304,
+      "fragilaria": 0.7157,
+      "hydra": 1.0,
+      "kellicottia": 0.9487,
+      "keratella_cochlearis": 0.8034,
+      "keratella_quadrata": 0.7634,
+      "leptodora": 0.6341,
+      "maybe_cyano": 0.5268,
+      "nauplius": 0.7161,
+      "paradileptus": 0.8046,
+      "polyarthra": 0.7895,
+      "rotifers": 0.5868,
+      "synchaeta": 0.8,
+      "trichocerca": 0.8023,
+      "unknown": 0.1044,
+      "unknown_plankton": 0.2391,
+      "uroglena": 0.9556
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.5773481327589398,
+       0.633661421535283
+      ],
+      "accuracy": [
+       0.6949152542372882,
+       0.7220338983050848
+      ],
+      "balanced_accuracy": [
+       0.6738024271787195,
+       0.7345678493055073
+      ]
+     }
+    },
+    "IMG": {
+     "macro_f1": 0.7809734436723526,
+     "macro_f1_all": 0.7809734436723526,
+     "accuracy": 0.8492655367231638,
+     "balanced_accuracy": 0.7971349091479579,
+     "bray_curtis": 0.030282485875706214,
+     "nmae": 0.06056497175141243,
+     "ece_15": 0.0558,
+     "brier": 0.2196,
+     "per_class_f1": {
+      "aphanizomenon": 0.8485,
+      "asplanchna": 0.9505,
+      "asterionella": 0.9416,
+      "bosmina": 0.8,
+      "ceratium": 0.9515,
+      "chaoborus": 1.0,
+      "collotheca": 0.7317,
+      "conochilus": 0.963,
+      "copepod_skins": 0.4444,
+      "cyclops": 0.8795,
+      "daphnia": 0.9228,
+      "daphnia_skins": 0.5714,
+      "diaphanosoma": 0.9518,
+      "diatom_chain": 0.5,
+      "dinobryon": 0.9301,
+      "dirt": 0.1765,
+      "eudiaptomus": 0.88,
+      "filament": 0.9412,
+      "fish": 0.8696,
+      "fragilaria": 0.91,
+      "hydra": 0.6667,
+      "kellicottia": 0.962,
+      "keratella_cochlearis": 0.7737,
+      "keratella_quadrata": 0.8278,
+      "leptodora": 0.85,
+      "maybe_cyano": 0.8029,
+      "nauplius": 0.9026,
+      "paradileptus": 0.8939,
+      "polyarthra": 0.5306,
+      "rotifers": 0.7055,
+      "synchaeta": 0.8421,
+      "trichocerca": 0.8,
+      "unknown": 0.4,
+      "unknown_plankton": 0.2276,
+      "uroglena": 0.9847
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.875,
+      "asplanchna": 0.9412,
+      "asterionella": 0.9177,
+      "bosmina": 0.9231,
+      "ceratium": 0.9484,
+      "chaoborus": 1.0,
+      "collotheca": 0.7895,
+      "conochilus": 0.975,
+      "copepod_skins": 0.4,
+      "cyclops": 0.8633,
+      "daphnia": 0.9088,
+      "daphnia_skins": 0.6316,
+      "diaphanosoma": 0.96,
+      "diatom_chain": 0.5,
+      "dinobryon": 0.9073,
+      "dirt": 0.3158,
+      "eudiaptomus": 0.8571,
+      "filament": 0.918,
+      "fish": 0.8696,
+      "fragilaria": 0.8985,
+      "hydra": 0.6667,
+      "kellicottia": 0.9744,
+      "keratella_cochlearis": 0.8034,
+      "keratella_quadrata": 0.8626,
+      "leptodora": 0.8293,
+      "maybe_cyano": 0.8049,
+      "nauplius": 0.9003,
+      "paradileptus": 0.9195,
+      "polyarthra": 0.6842,
+      "rotifers": 0.6886,
+      "synchaeta": 0.8727,
+      "trichocerca": 0.8372,
+      "unknown": 0.3655,
+      "unknown_plankton": 0.3043,
+      "uroglena": 0.9863
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.7415091344701157,
+       0.8058677083883208
+      ],
+      "accuracy": [
+       0.8388700564971752,
+       0.8603389830508474
+      ],
+      "balanced_accuracy": [
+       0.7632525871494384,
+       0.8309401805194842
+      ]
+     }
+    },
+    "V2_sqrt": {
+     "macro_f1": 0.6702069591970323,
+     "macro_f1_all": 0.6702069591970323,
+     "accuracy": 0.7561581920903955,
+     "balanced_accuracy": 0.7011178753664397,
+     "bray_curtis": 0.05265536723163842,
+     "nmae": 0.10531073446327684,
+     "ece_15": 0.0404,
+     "brier": 0.33,
+     "per_class_f1": {
+      "aphanizomenon": 0.6126,
+      "asplanchna": 0.8889,
+      "asterionella": 0.7805,
+      "bosmina": 0.4118,
+      "ceratium": 0.8616,
+      "chaoborus": 0.8,
+      "collotheca": 0.495,
+      "conochilus": 0.8941,
+      "copepod_skins": 0.2857,
+      "cyclops": 0.7583,
+      "daphnia": 0.774,
+      "daphnia_skins": 0.35,
+      "diaphanosoma": 0.8389,
+      "diatom_chain": 0.6667,
+      "dinobryon": 0.8439,
+      "dirt": 0.16,
+      "eudiaptomus": 0.8118,
+      "filament": 0.8871,
+      "fish": 0.5778,
+      "fragilaria": 0.8182,
+      "hydra": 0.75,
+      "kellicottia": 0.9146,
+      "keratella_cochlearis": 0.7031,
+      "keratella_quadrata": 0.7619,
+      "leptodora": 0.6173,
+      "maybe_cyano": 0.6427,
+      "nauplius": 0.7866,
+      "paradileptus": 0.7892,
+      "polyarthra": 0.4082,
+      "rotifers": 0.6873,
+      "synchaeta": 0.6992,
+      "trichocerca": 0.7594,
+      "unknown": 0.2534,
+      "unknown_plankton": 0.2,
+      "uroglena": 0.9675
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.7083,
+      "asplanchna": 0.9412,
+      "asterionella": 0.8101,
+      "bosmina": 0.5385,
+      "ceratium": 0.8839,
+      "chaoborus": 1.0,
+      "collotheca": 0.6579,
+      "conochilus": 0.95,
+      "copepod_skins": 0.2,
+      "cyclops": 0.7633,
+      "daphnia": 0.7635,
+      "daphnia_skins": 0.3684,
+      "diaphanosoma": 0.8629,
+      "diatom_chain": 0.5,
+      "dinobryon": 0.8255,
+      "dirt": 0.1053,
+      "eudiaptomus": 0.7749,
+      "filament": 0.9016,
+      "fish": 0.5652,
+      "fragilaria": 0.7766,
+      "hydra": 1.0,
+      "kellicottia": 0.9615,
+      "keratella_cochlearis": 0.7692,
+      "keratella_quadrata": 0.7939,
+      "leptodora": 0.6098,
+      "maybe_cyano": 0.6537,
+      "nauplius": 0.7826,
+      "paradileptus": 0.8391,
+      "polyarthra": 0.5263,
+      "rotifers": 0.7305,
+      "synchaeta": 0.7818,
+      "trichocerca": 0.8256,
+      "unknown": 0.1847,
+      "unknown_plankton": 0.2174,
+      "uroglena": 0.9659
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.6238817133739023,
+       0.6968523663472312
+      ],
+      "accuracy": [
+       0.7435028248587571,
+       0.7685932203389829
+      ],
+      "balanced_accuracy": [
+       0.6689017294420373,
+       0.7293083105933948
+      ]
+     }
+    },
+    "LIB_D_sqrt": {
+     "macro_f1": 0.5767000678338722,
+     "macro_f1_all": 0.5767000678338722,
+     "accuracy": 0.6928813559322033,
+     "balanced_accuracy": 0.5985262945723341,
+     "bray_curtis": 0.05468926553672317,
+     "nmae": 0.10937853107344633,
+     "ece_15": 0.0517,
+     "brier": 0.4143,
+     "per_class_f1": {
+      "aphanizomenon": 0.5347,
+      "asplanchna": 0.781,
+      "asterionella": 0.6991,
+      "bosmina": 0.4211,
+      "ceratium": 0.785,
+      "chaoborus": 1.0,
+      "collotheca": 0.4842,
+      "conochilus": 0.8354,
+      "copepod_skins": 0.0,
+      "cyclops": 0.6821,
+      "daphnia": 0.7621,
+      "daphnia_skins": 0.3871,
+      "diaphanosoma": 0.8225,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.7904,
+      "dirt": 0.0,
+      "eudiaptomus": 0.7569,
+      "filament": 0.8154,
+      "fish": 0.6139,
+      "fragilaria": 0.6933,
+      "hydra": 0.0,
+      "kellicottia": 0.8931,
+      "keratella_cochlearis": 0.6963,
+      "keratella_quadrata": 0.7,
+      "leptodora": 0.5063,
+      "maybe_cyano": 0.4764,
+      "nauplius": 0.6718,
+      "paradileptus": 0.7164,
+      "polyarthra": 0.4103,
+      "rotifers": 0.6554,
+      "synchaeta": 0.6833,
+      "trichocerca": 0.6429,
+      "unknown": 0.1974,
+      "unknown_plankton": 0.1099,
+      "uroglena": 0.961
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.5625,
+      "asplanchna": 0.8039,
+      "asterionella": 0.7278,
+      "bosmina": 0.6154,
+      "ceratium": 0.8129,
+      "chaoborus": 1.0,
+      "collotheca": 0.6053,
+      "conochilus": 0.825,
+      "copepod_skins": 0.0,
+      "cyclops": 0.6867,
+      "daphnia": 0.7466,
+      "daphnia_skins": 0.3158,
+      "diaphanosoma": 0.8343,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.7782,
+      "dirt": 0.0,
+      "eudiaptomus": 0.7143,
+      "filament": 0.8689,
+      "fish": 0.6739,
+      "fragilaria": 0.6599,
+      "hydra": 0.0,
+      "kellicottia": 0.9103,
+      "keratella_cochlearis": 0.8034,
+      "keratella_quadrata": 0.7481,
+      "leptodora": 0.4878,
+      "maybe_cyano": 0.4439,
+      "nauplius": 0.6752,
+      "paradileptus": 0.8276,
+      "polyarthra": 0.4211,
+      "rotifers": 0.6946,
+      "synchaeta": 0.7455,
+      "trichocerca": 0.7326,
+      "unknown": 0.1526,
+      "unknown_plankton": 0.1087,
+      "uroglena": 0.9659
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.5541553513271185,
+       0.5994670389620166
+      ],
+      "accuracy": [
+       0.67954802259887,
+       0.7057627118644068
+      ],
+      "balanced_accuracy": [
+       0.577632248906369,
+       0.6266249853531801
+      ]
+     }
+    },
+    "IMG_sqrt": {
+     "macro_f1": 0.7885775545453685,
+     "macro_f1_all": 0.7885775545453685,
+     "accuracy": 0.8589830508474576,
+     "balanced_accuracy": 0.7918922231657296,
+     "bray_curtis": 0.018531073446327685,
+     "nmae": 0.03706214689265537,
+     "ece_15": 0.0481,
+     "brier": 0.2116,
+     "per_class_f1": {
+      "aphanizomenon": 0.8542,
+      "asplanchna": 0.9608,
+      "asterionella": 0.9481,
+      "bosmina": 0.7857,
+      "ceratium": 0.9548,
+      "chaoborus": 1.0,
+      "collotheca": 0.725,
+      "conochilus": 0.975,
+      "copepod_skins": 0.5,
+      "cyclops": 0.8769,
+      "daphnia": 0.9295,
+      "daphnia_skins": 0.6316,
+      "diaphanosoma": 0.9543,
+      "diatom_chain": 0.5,
+      "dinobryon": 0.9384,
+      "dirt": 0.2308,
+      "eudiaptomus": 0.8869,
+      "filament": 0.9412,
+      "fish": 0.8667,
+      "fragilaria": 0.9175,
+      "hydra": 0.6667,
+      "kellicottia": 0.962,
+      "keratella_cochlearis": 0.7782,
+      "keratella_quadrata": 0.8464,
+      "leptodora": 0.85,
+      "maybe_cyano": 0.821,
+      "nauplius": 0.907,
+      "paradileptus": 0.9143,
+      "polyarthra": 0.4615,
+      "rotifers": 0.7041,
+      "synchaeta": 0.8673,
+      "trichocerca": 0.8,
+      "unknown": 0.434,
+      "unknown_plankton": 0.2222,
+      "uroglena": 0.9881
+     },
+     "per_class_recall": {
+      "aphanizomenon": 0.8542,
+      "asplanchna": 0.9608,
+      "asterionella": 0.9241,
+      "bosmina": 0.8462,
+      "ceratium": 0.9548,
+      "chaoborus": 1.0,
+      "collotheca": 0.7632,
+      "conochilus": 0.975,
+      "copepod_skins": 0.4,
+      "cyclops": 0.8667,
+      "daphnia": 0.9358,
+      "daphnia_skins": 0.6316,
+      "diaphanosoma": 0.9543,
+      "diatom_chain": 0.5,
+      "dinobryon": 0.9273,
+      "dirt": 0.3158,
+      "eudiaptomus": 0.8658,
+      "filament": 0.918,
+      "fish": 0.8478,
+      "fragilaria": 0.9036,
+      "hydra": 0.6667,
+      "kellicottia": 0.9744,
+      "keratella_cochlearis": 0.7949,
+      "keratella_quadrata": 0.8626,
+      "leptodora": 0.8293,
+      "maybe_cyano": 0.839,
+      "nauplius": 0.9105,
+      "paradileptus": 0.9195,
+      "polyarthra": 0.4737,
+      "rotifers": 0.7126,
+      "synchaeta": 0.8909,
+      "trichocerca": 0.8372,
+      "unknown": 0.4096,
+      "unknown_plankton": 0.2609,
+      "uroglena": 0.9898
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.747052825176773,
+       0.8145525777936371
+      ],
+      "accuracy": [
+       0.848587570621469,
+       0.8693785310734463
+      ],
+      "balanced_accuracy": [
+       0.7576878124955543,
+       0.8263224848079616
+      ]
+     }
+    }
+   },
+   "paired": {
+    "V2_minus_IMG": {
+     "point": {
+      "macro_f1": -0.16976180354933923,
+      "accuracy": -0.13898305084745766,
+      "balanced_accuracy": -0.09126900967102336
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       -0.208598207021077,
+       -0.1281329364559141
+      ],
+      "accuracy": [
+       -0.1525480225988701,
+       -0.12632768361581925
+      ],
+      "balanced_accuracy": [
+       -0.1429219257836414,
+       -0.045194688408250715
+      ]
+     }
+    },
+    "LIB_D_minus_IMG": {
+     "point": {
+      "macro_f1": -0.24445063225162433,
+      "accuracy": -0.21175141242937856,
+      "balanced_accuracy": -0.15224324104316034
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       -0.2833472073067944,
+       -0.2032193552031062
+      ],
+      "accuracy": [
+       -0.22689265536723158,
+       -0.19774011299435024
+      ],
+      "balanced_accuracy": [
+       -0.20708302450205196,
+       -0.10396390892905416
+      ]
+     }
+    },
+    "V2_minus_LIB_D": {
+     "point": {
+      "macro_f1": 0.0746888287022851,
+      "accuracy": 0.0727683615819209,
+      "balanced_accuracy": 0.06097423137213698
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       0.05430435734188506,
+       0.09282718099851867
+      ],
+      "accuracy": [
+       0.060338983050847506,
+       0.0842937853107345
+      ],
+      "balanced_accuracy": [
+       0.03875895538610622,
+       0.08303523483953998
+      ]
+     }
+    },
+    "R4_minus_IMG": {
+     "point": {
+      "macro_f1": -0.1692292329141556,
+      "accuracy": -0.14101694915254237,
+      "balanced_accuracy": -0.09160634894617714
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       -0.20789216062765697,
+       -0.12808860541903413
+      ],
+      "accuracy": [
+       -0.1545819209039548,
+       -0.12812994350282486
+      ],
+      "balanced_accuracy": [
+       -0.14189224276390497,
+       -0.045801426209174156
+      ]
+     }
+    },
+    "V2_sqrt_minus_IMG_sqrt": {
+     "point": {
+      "macro_f1": -0.11837059534833616,
+      "accuracy": -0.10282485875706215,
+      "balanced_accuracy": -0.09077434779928995
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       -0.17091227439834325,
+       -0.07339291242522436
+      ],
+      "accuracy": [
+       -0.11525423728813555,
+       -0.09039548022598876
+      ],
+      "balanced_accuracy": [
+       -0.14095938934054095,
+       -0.04446625314469227
+      ]
+     }
+    },
+    "LIB_D_sqrt_minus_IMG_sqrt": {
+     "point": {
+      "macro_f1": -0.2118774867114963,
+      "accuracy": -0.16610169491525428,
+      "balanced_accuracy": -0.19336592859339552
+     },
+     "image_bootstrap_ci": {
+      "macro_f1": [
+       -0.24376354500603994,
+       -0.1653025440364627
+      ],
+      "accuracy": [
+       -0.1798870056497175,
+       -0.15231638418079096
+      ],
+      "balanced_accuracy": [
+       -0.2311454044615783,
+       -0.1559322671495583
+      ]
+     }
+    }
+   },
+   "test_counts": {
+    "aphanizomenon": 48,
+    "asplanchna": 102,
+    "asterionella": 158,
+    "bosmina": 13,
+    "ceratium": 155,
+    "chaoborus": 2,
+    "collotheca": 38,
+    "conochilus": 40,
+    "copepod_skins": 5,
+    "cyclops": 300,
+    "daphnia": 296,
+    "daphnia_skins": 19,
+    "diaphanosoma": 175,
+    "diatom_chain": 2,
+    "dinobryon": 550,
+    "dirt": 19,
+    "eudiaptomus": 231,
+    "filament": 61,
+    "fish": 46,
+    "fragilaria": 197,
+    "hydra": 3,
+    "kellicottia": 78,
+    "keratella_cochlearis": 117,
+    "keratella_quadrata": 131,
+    "leptodora": 41,
+    "maybe_cyano": 205,
+    "nauplius": 391,
+    "paradileptus": 87,
+    "polyarthra": 19,
+    "rotifers": 167,
+    "synchaeta": 55,
+    "trichocerca": 86,
+    "unknown": 249,
+    "unknown_plankton": 46,
+    "uroglena": 293
+   }
+  },
+  "models": [
+   "V2",
+   "LIB_D",
+   "R4",
+   "IMG",
+   "V2_sqrt",
+   "LIB_D_sqrt",
+   "IMG_sqrt"
+  ],
+  "ood": {
+   "n": 9522,
+   "cells": [
+    "OOD1",
+    "OOD2",
+    "OOD3",
+    "OOD4",
+    "OOD5",
+    "OOD6",
+    "OOD7",
+    "OOD8",
+    "OOD9",
+    "OOD10"
+   ],
+   "n_per_cell": {
+    "OOD1": 1000,
+    "OOD2": 1000,
+    "OOD3": 522,
+    "OOD4": 1000,
+    "OOD5": 1000,
+    "OOD6": 1000,
+    "OOD7": 1000,
+    "OOD8": 1000,
+    "OOD9": 1000,
+    "OOD10": 1000
+   },
+   "per_model": {
+    "V2": {
+     "macro_ood": {
+      "macro_f1": 0.2715150210419572,
+      "macro_f1_all": 0.24220320964401282,
+      "accuracy": 0.5646628352490423,
+      "balanced_accuracy": 0.5452380966568074,
+      "bray_curtis": 0.2901429118773946,
+      "nmae": 0.5802858237547892
+     },
+     "micro_ood": {
+      "macro_f1": 0.4022582687013264,
+      "macro_f1_all": 0.4022582687013264,
+      "accuracy": 0.5640621718126444,
+      "balanced_accuracy": 0.5767213214145293,
+      "bray_curtis": 0.25593362738920394,
+      "nmae": 0.5118672547784079
+     },
+     "micro_calibration": {
+      "ece_15": 0.0236,
+      "brier": 0.5643
+     },
+     "per_cell": {
+      "OOD1": {
+       "macro_f1": 0.3281357912105236,
+       "macro_f1_all": 0.2531333246481182,
+       "accuracy": 0.677,
+       "balanced_accuracy": 0.7072133507400984,
+       "bray_curtis": 0.216,
+       "nmae": 0.432
+      },
+      "OOD2": {
+       "macro_f1": 0.2479118796553156,
+       "macro_f1_all": 0.22666228997057428,
+       "accuracy": 0.6,
+       "balanced_accuracy": 0.5194377482397686,
+       "bray_curtis": 0.24,
+       "nmae": 0.48
+      },
+      "OOD3": {
+       "macro_f1": 0.2075843888193346,
+       "macro_f1_all": 0.18979144120624877,
+       "accuracy": 0.5766283524904214,
+       "balanced_accuracy": 0.5232925499566367,
+       "bray_curtis": 0.30842911877394635,
+       "nmae": 0.6168582375478927
+      },
+      "OOD4": {
+       "macro_f1": 0.29928082402864536,
+       "macro_f1_all": 0.24797553990944904,
+       "accuracy": 0.565,
+       "balanced_accuracy": 0.5030644340669338,
+       "bray_curtis": 0.263,
+       "nmae": 0.526
+      },
+      "OOD5": {
+       "macro_f1": 0.2892820466347017,
+       "macro_f1_all": 0.2479560399726014,
+       "accuracy": 0.613,
+       "balanced_accuracy": 0.6086648867045138,
+       "bray_curtis": 0.22,
+       "nmae": 0.44
+      },
+      "OOD6": {
+       "macro_f1": 0.2920953246013335,
+       "macro_f1_all": 0.2920953246013335,
+       "accuracy": 0.47,
+       "balanced_accuracy": 0.5589395165387687,
+       "bray_curtis": 0.388,
+       "nmae": 0.776
+      },
+      "OOD7": {
+       "macro_f1": 0.3078016687388454,
+       "macro_f1_all": 0.2902130019537685,
+       "accuracy": 0.433,
+       "balanced_accuracy": 0.5259758394744852,
+       "bray_curtis": 0.342,
+       "nmae": 0.684
+      },
+      "OOD8": {
+       "macro_f1": 0.24630801037968447,
+       "macro_f1_all": 0.22519589520428296,
+       "accuracy": 0.447,
+       "balanced_accuracy": 0.5447937377948898,
+       "bray_curtis": 0.382,
+       "nmae": 0.764
+      },
+      "OOD9": {
+       "macro_f1": 0.3160647971944763,
+       "macro_f1_all": 0.2889735288635212,
+       "accuracy": 0.405,
+       "balanced_accuracy": 0.5071783632692942,
+       "bray_curtis": 0.416,
+       "nmae": 0.832
+      },
+      "OOD10": {
+       "macro_f1": 0.18068547915671182,
+       "macro_f1_all": 0.1600357101102305,
+       "accuracy": 0.86,
+       "balanced_accuracy": 0.4538205397826849,
+       "bray_curtis": 0.126,
+       "nmae": 0.252
+      }
+     },
+     "per_class_f1_merged": {
+      "aphanizomenon": 0.7158,
+      "asplanchna": 0.8517,
+      "asterionella": 0.0,
+      "bosmina": 0.2564,
+      "ceratium": 0.5076,
+      "chaoborus": 0.0,
+      "collotheca": 0.2967,
+      "conochilus": 0.7077,
+      "copepod_skins": 0.1277,
+      "cyclops": 0.6702,
+      "daphnia": 0.6285,
+      "daphnia_skins": 0.3404,
+      "diaphanosoma": 0.2913,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.6697,
+      "dirt": 0.0,
+      "eudiaptomus": 0.5654,
+      "filament": 0.9163,
+      "fish": 0.6014,
+      "fragilaria": 0.1091,
+      "hydra": 0.0,
+      "kellicottia": 0.5341,
+      "keratella_cochlearis": 0.4439,
+      "keratella_quadrata": 0.5204,
+      "leptodora": 0.0267,
+      "maybe_cyano": 0.473,
+      "nauplius": 0.6691,
+      "paradileptus": 0.2376,
+      "polyarthra": 0.355,
+      "rotifers": 0.6674,
+      "synchaeta": 0.7011,
+      "trichocerca": 0.3279,
+      "unknown": 0.1657,
+      "unknown_plankton": 0.1351,
+      "uroglena": 0.5664
+     },
+     "per_class_recall_merged": {
+      "aphanizomenon": 0.8069,
+      "asplanchna": 0.8889,
+      "asterionella": 0.0,
+      "bosmina": 0.4762,
+      "ceratium": 0.8171,
+      "chaoborus": 0.0,
+      "collotheca": 0.6078,
+      "conochilus": 0.7667,
+      "copepod_skins": 0.3,
+      "cyclops": 0.6187,
+      "daphnia": 0.5355,
+      "daphnia_skins": 0.4706,
+      "diaphanosoma": 0.6818,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.5872,
+      "dirt": 0.0,
+      "eudiaptomus": 0.4615,
+      "filament": 0.8691,
+      "fish": 0.6138,
+      "fragilaria": 0.3,
+      "hydra": 0.0,
+      "kellicottia": 0.7705,
+      "keratella_cochlearis": 0.7339,
+      "keratella_quadrata": 0.67,
+      "leptodora": 0.3333,
+      "maybe_cyano": 0.5644,
+      "nauplius": 0.6336,
+      "paradileptus": 0.6316,
+      "polyarthra": 0.6414,
+      "rotifers": 0.7354,
+      "synchaeta": 0.9348,
+      "trichocerca": 0.7143,
+      "unknown": 0.0941,
+      "unknown_plankton": 0.2817,
+      "uroglena": 0.9143
+     },
+     "cell_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.241731788372315,
+       0.2978149283910005
+      ],
+      "macro_accuracy": [
+       0.4914553352490421,
+       0.651963764367816
+      ],
+      "macro_balanced_accuracy": [
+       0.5085171025034984,
+       0.5925974178089687
+      ],
+      "micro_macro_f1": [
+       0.32753411695134155,
+       0.3981148067024581
+      ],
+      "micro_accuracy": [
+       0.48665866406258057,
+       0.6557534766855702
+      ],
+      "micro_balanced_accuracy": [
+       0.5143768267934258,
+       0.6108603749833786
+      ]
+     },
+     "image_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.25667392225026336,
+       0.2846383681685395
+      ],
+      "macro_accuracy": [
+       0.5552537739463602,
+       0.5739893582375479
+      ],
+      "macro_balanced_accuracy": [
+       0.5242910708877235,
+       0.5796682539939471
+      ],
+      "micro_macro_f1": [
+       0.3892260895406198,
+       0.41384077818599624
+      ],
+      "micro_accuracy": [
+       0.5549254358328082,
+       0.5731989077924806
+      ],
+      "micro_balanced_accuracy": [
+       0.5535458346574532,
+       0.6247531471778124
+      ]
+     }
+    },
+    "LIB_D": {
+     "macro_ood": {
+      "macro_f1": 0.2255526782422601,
+      "macro_f1_all": 0.21148552949469668,
+      "accuracy": 0.49480842911877393,
+      "balanced_accuracy": 0.48406394313971146,
+      "bray_curtis": 0.3395406130268199,
+      "nmae": 0.6790812260536399
+     },
+     "micro_ood": {
+      "macro_f1": 0.33600627038848807,
+      "macro_f1_all": 0.33600627038848807,
+      "accuracy": 0.49464398235664775,
+      "balanced_accuracy": 0.508771463620049,
+      "bray_curtis": 0.2829237555135476,
+      "nmae": 0.5658475110270952
+     },
+     "micro_calibration": {
+      "ece_15": 0.0282,
+      "brier": 0.6404
+     },
+     "per_cell": {
+      "OOD1": {
+       "macro_f1": 0.24006316730403374,
+       "macro_f1_all": 0.21262737675500132,
+       "accuracy": 0.616,
+       "balanced_accuracy": 0.553620178654462,
+       "bray_curtis": 0.262,
+       "nmae": 0.524
+      },
+      "OOD2": {
+       "macro_f1": 0.19788313671340968,
+       "macro_f1_all": 0.1865755289012149,
+       "accuracy": 0.518,
+       "balanced_accuracy": 0.4514426060439387,
+       "bray_curtis": 0.319,
+       "nmae": 0.638
+      },
+      "OOD3": {
+       "macro_f1": 0.18611289137333625,
+       "macro_f1_all": 0.1701603578270503,
+       "accuracy": 0.49808429118773945,
+       "balanced_accuracy": 0.43876406173232796,
+       "bray_curtis": 0.3544061302681992,
+       "nmae": 0.7088122605363985
+      },
+      "OOD4": {
+       "macro_f1": 0.2539439689500585,
+       "macro_f1_all": 0.21766625910005014,
+       "accuracy": 0.501,
+       "balanced_accuracy": 0.457444984923509,
+       "bray_curtis": 0.283,
+       "nmae": 0.566
+      },
+      "OOD5": {
+       "macro_f1": 0.23553546368101377,
+       "macro_f1_all": 0.22207629432781298,
+       "accuracy": 0.562,
+       "balanced_accuracy": 0.5690347731414734,
+       "bray_curtis": 0.261,
+       "nmae": 0.522
+      },
+      "OOD6": {
+       "macro_f1": 0.23116341233540416,
+       "macro_f1_all": 0.23116341233540416,
+       "accuracy": 0.395,
+       "balanced_accuracy": 0.4498673400860049,
+       "bray_curtis": 0.432,
+       "nmae": 0.864
+      },
+      "OOD7": {
+       "macro_f1": 0.2669692853927781,
+       "macro_f1_all": 0.25934159152441294,
+       "accuracy": 0.382,
+       "balanced_accuracy": 0.48495693681022656,
+       "bray_curtis": 0.374,
+       "nmae": 0.748
+      },
+      "OOD8": {
+       "macro_f1": 0.1795610462899976,
+       "macro_f1_all": 0.1795610462899976,
+       "accuracy": 0.345,
+       "balanced_accuracy": 0.4648776967613373,
+       "bray_curtis": 0.474,
+       "nmae": 0.948
+      },
+      "OOD9": {
+       "macro_f1": 0.2640175329067393,
+       "macro_f1_all": 0.2640175329067393,
+       "accuracy": 0.351,
+       "balanced_accuracy": 0.4781142041025808,
+       "bray_curtis": 0.427,
+       "nmae": 0.854
+      },
+      "OOD10": {
+       "macro_f1": 0.20027687747583037,
+       "macro_f1_all": 0.17166589497928314,
+       "accuracy": 0.78,
+       "balanced_accuracy": 0.4925166491412548,
+       "bray_curtis": 0.209,
+       "nmae": 0.418
+      }
+     },
+     "per_class_f1_merged": {
+      "aphanizomenon": 0.6441,
+      "asplanchna": 0.6446,
+      "asterionella": 0.0,
+      "bosmina": 0.2198,
+      "ceratium": 0.4164,
+      "chaoborus": 0.0,
+      "collotheca": 0.2591,
+      "conochilus": 0.4865,
+      "copepod_skins": 0.0345,
+      "cyclops": 0.6345,
+      "daphnia": 0.5784,
+      "daphnia_skins": 0.2556,
+      "diaphanosoma": 0.233,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.6132,
+      "dirt": 0.0,
+      "eudiaptomus": 0.4249,
+      "filament": 0.8599,
+      "fish": 0.4714,
+      "fragilaria": 0.0548,
+      "hydra": 0.0,
+      "kellicottia": 0.5318,
+      "keratella_cochlearis": 0.3756,
+      "keratella_quadrata": 0.4932,
+      "leptodora": 0.0385,
+      "maybe_cyano": 0.3278,
+      "nauplius": 0.5519,
+      "paradileptus": 0.1636,
+      "polyarthra": 0.3315,
+      "rotifers": 0.6468,
+      "synchaeta": 0.4815,
+      "trichocerca": 0.2826,
+      "unknown": 0.1189,
+      "unknown_plankton": 0.1445,
+      "uroglena": 0.4414
+     },
+     "per_class_recall_merged": {
+      "aphanizomenon": 0.6988,
+      "asplanchna": 0.619,
+      "asterionella": 0.0,
+      "bosmina": 0.4762,
+      "ceratium": 0.6829,
+      "chaoborus": 0.0,
+      "collotheca": 0.6275,
+      "conochilus": 0.6,
+      "copepod_skins": 0.1,
+      "cyclops": 0.5638,
+      "daphnia": 0.4586,
+      "daphnia_skins": 0.5,
+      "diaphanosoma": 0.5455,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.5372,
+      "dirt": 0.0,
+      "eudiaptomus": 0.3504,
+      "filament": 0.7781,
+      "fish": 0.4828,
+      "fragilaria": 0.2,
+      "hydra": 0.0,
+      "kellicottia": 0.7541,
+      "keratella_cochlearis": 0.6452,
+      "keratella_quadrata": 0.63,
+      "leptodora": 0.6667,
+      "maybe_cyano": 0.3371,
+      "nauplius": 0.5173,
+      "paradileptus": 0.4737,
+      "polyarthra": 0.6276,
+      "rotifers": 0.6938,
+      "synchaeta": 0.8478,
+      "trichocerca": 0.619,
+      "unknown": 0.0657,
+      "unknown_plankton": 0.2676,
+      "uroglena": 0.9143
+     },
+     "cell_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.20614269790675657,
+       0.24407986432442413
+      ],
+      "macro_accuracy": [
+       0.41989771072796933,
+       0.5823107183908045
+      ],
+      "macro_balanced_accuracy": [
+       0.45910686454803873,
+       0.5130684461266667
+      ],
+      "micro_macro_f1": [
+       0.2747814778818125,
+       0.3340674133287806
+      ],
+      "micro_accuracy": [
+       0.4159969754253308,
+       0.5862266330602814
+      ],
+      "micro_balanced_accuracy": [
+       0.4640297766209653,
+       0.5243367816750897
+      ]
+     },
+     "image_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.21411628284702963,
+       0.2381124738856398
+      ],
+      "macro_accuracy": [
+       0.4852344444444445,
+       0.5049726819923371
+      ],
+      "macro_balanced_accuracy": [
+       0.4654622968376167,
+       0.5217786839638601
+      ],
+      "micro_macro_f1": [
+       0.32383694693373916,
+       0.34702851960006403
+      ],
+      "micro_accuracy": [
+       0.48529720646922914,
+       0.5043058181054401
+      ],
+      "micro_balanced_accuracy": [
+       0.48461423857152874,
+       0.5512290767412151
+      ]
+     }
+    },
+    "R4": {
+     "macro_ood": {
+      "macro_f1": 0.2636327106491561,
+      "macro_f1_all": 0.2373983062232528,
+      "accuracy": 0.5559724137931035,
+      "balanced_accuracy": 0.5361816780561163,
+      "bray_curtis": 0.292383908045977,
+      "nmae": 0.584767816091954
+     },
+     "micro_ood": {
+      "macro_f1": 0.3921434020121808,
+      "macro_f1_all": 0.3921434020121808,
+      "accuracy": 0.5561856752783029,
+      "balanced_accuracy": 0.565757762100753,
+      "bray_curtis": 0.253098088636841,
+      "nmae": 0.506196177273682
+     },
+     "micro_calibration": {
+      "ece_15": 0.0229,
+      "brier": 0.5724
+     },
+     "per_cell": {
+      "OOD1": {
+       "macro_f1": 0.2938222999963485,
+       "macro_f1_all": 0.25184768571115596,
+       "accuracy": 0.658,
+       "balanced_accuracy": 0.704013020311284,
+       "bray_curtis": 0.231,
+       "nmae": 0.462
+      },
+      "OOD2": {
+       "macro_f1": 0.23703463891981774,
+       "macro_f1_all": 0.21671738415526193,
+       "accuracy": 0.587,
+       "balanced_accuracy": 0.49220505400651526,
+       "bray_curtis": 0.243,
+       "nmae": 0.486
+      },
+      "OOD3": {
+       "macro_f1": 0.20162721757070307,
+       "macro_f1_all": 0.1843448846360714,
+       "accuracy": 0.5517241379310345,
+       "balanced_accuracy": 0.5101979084822222,
+       "bray_curtis": 0.3218390804597701,
+       "nmae": 0.6436781609195402
+      },
+      "OOD4": {
+       "macro_f1": 0.3003202839624898,
+       "macro_f1_all": 0.24025622716999184,
+       "accuracy": 0.553,
+       "balanced_accuracy": 0.4986302185031237,
+       "bray_curtis": 0.26,
+       "nmae": 0.52
+      },
+      "OOD5": {
+       "macro_f1": 0.2720912017590277,
+       "macro_f1_all": 0.24099506441513882,
+       "accuracy": 0.606,
+       "balanced_accuracy": 0.5888060037884992,
+       "bray_curtis": 0.221,
+       "nmae": 0.442
+      },
+      "OOD6": {
+       "macro_f1": 0.2859529209235397,
+       "macro_f1_all": 0.2859529209235397,
+       "accuracy": 0.464,
+       "balanced_accuracy": 0.5380505948038338,
+       "bray_curtis": 0.397,
+       "nmae": 0.794
+      },
+      "OOD7": {
+       "macro_f1": 0.31418948321452494,
+       "macro_f1_all": 0.28725895608185137,
+       "accuracy": 0.441,
+       "balanced_accuracy": 0.5151757680671237,
+       "bray_curtis": 0.326,
+       "nmae": 0.652
+      },
+      "OOD8": {
+       "macro_f1": 0.2314794740239542,
+       "macro_f1_all": 0.21163837625047238,
+       "accuracy": 0.448,
+       "balanced_accuracy": 0.5428543582633445,
+       "bray_curtis": 0.38,
+       "nmae": 0.76
+      },
+      "OOD9": {
+       "macro_f1": 0.3099057058273025,
+       "macro_f1_all": 0.2921968083514566,
+       "accuracy": 0.398,
+       "balanced_accuracy": 0.5518873594175852,
+       "bray_curtis": 0.412,
+       "nmae": 0.824
+      },
+      "OOD10": {
+       "macro_f1": 0.18990388029385244,
+       "macro_f1_all": 0.1627747545375878,
+       "accuracy": 0.853,
+       "balanced_accuracy": 0.4199964949176305,
+       "bray_curtis": 0.132,
+       "nmae": 0.264
+      }
+     },
+     "per_class_f1_merged": {
+      "aphanizomenon": 0.7208,
+      "asplanchna": 0.834,
+      "asterionella": 0.0,
+      "bosmina": 0.274,
+      "ceratium": 0.5238,
+      "chaoborus": 0.0,
+      "collotheca": 0.3333,
+      "conochilus": 0.6486,
+      "copepod_skins": 0.1176,
+      "cyclops": 0.6873,
+      "daphnia": 0.6265,
+      "daphnia_skins": 0.3226,
+      "diaphanosoma": 0.25,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.6491,
+      "dirt": 0.0,
+      "eudiaptomus": 0.5459,
+      "filament": 0.9114,
+      "fish": 0.5529,
+      "fragilaria": 0.1043,
+      "hydra": 0.0,
+      "kellicottia": 0.4718,
+      "keratella_cochlearis": 0.431,
+      "keratella_quadrata": 0.5269,
+      "leptodora": 0.0286,
+      "maybe_cyano": 0.4726,
+      "nauplius": 0.632,
+      "paradileptus": 0.176,
+      "polyarthra": 0.3265,
+      "rotifers": 0.6669,
+      "synchaeta": 0.6828,
+      "trichocerca": 0.3279,
+      "unknown": 0.1846,
+      "unknown_plankton": 0.1338,
+      "uroglena": 0.5614
+     },
+     "per_class_recall_merged": {
+      "aphanizomenon": 0.7876,
+      "asplanchna": 0.8571,
+      "asterionella": 0.0,
+      "bosmina": 0.4762,
+      "ceratium": 0.8049,
+      "chaoborus": 0.0,
+      "collotheca": 0.6667,
+      "conochilus": 0.8,
+      "copepod_skins": 0.3,
+      "cyclops": 0.6268,
+      "daphnia": 0.5237,
+      "daphnia_skins": 0.4412,
+      "diaphanosoma": 0.5909,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.5695,
+      "dirt": 0.0,
+      "eudiaptomus": 0.4573,
+      "filament": 0.8598,
+      "fish": 0.5586,
+      "fragilaria": 0.3,
+      "hydra": 0.0,
+      "kellicottia": 0.7541,
+      "keratella_cochlearis": 0.7177,
+      "keratella_quadrata": 0.66,
+      "leptodora": 0.3333,
+      "maybe_cyano": 0.572,
+      "nauplius": 0.6014,
+      "paradileptus": 0.5789,
+      "polyarthra": 0.6,
+      "rotifers": 0.729,
+      "synchaeta": 0.9203,
+      "trichocerca": 0.7143,
+      "unknown": 0.1069,
+      "unknown_plankton": 0.2817,
+      "uroglena": 0.9143
+     },
+     "cell_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.23613430576399697,
+       0.2891051672959283
+      ],
+      "macro_accuracy": [
+       0.485369224137931,
+       0.6424587068965517
+      ],
+      "macro_balanced_accuracy": [
+       0.49549615247506035,
+       0.5843703742568613
+      ],
+      "micro_macro_f1": [
+       0.32082084330638905,
+       0.38873091258221704
+      ],
+      "micro_accuracy": [
+       0.48172173281808994,
+       0.6455440070765146
+      ],
+      "micro_balanced_accuracy": [
+       0.511012185464574,
+       0.5984512721385558
+      ]
+     },
+     "image_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.24879963291914814,
+       0.2763907957633686
+      ],
+      "macro_accuracy": [
+       0.5463141666666667,
+       0.5654502298850573
+      ],
+      "macro_balanced_accuracy": [
+       0.5138315731857689,
+       0.5713959442674685
+      ],
+      "micro_macro_f1": [
+       0.3792002900105385,
+       0.4036703434588715
+      ],
+      "micro_accuracy": [
+       0.5469439193446755,
+       0.5652173913043478
+      ],
+      "micro_balanced_accuracy": [
+       0.5424788047318306,
+       0.6134538934393373
+      ]
+     }
+    },
+    "IMG": {
+     "macro_ood": {
+      "macro_f1": 0.39257897255114266,
+      "macro_f1_all": 0.31902166453919467,
+      "accuracy": 0.7029704980842911,
+      "balanced_accuracy": 0.6392904614578149,
+      "bray_curtis": 0.16938352490421454,
+      "nmae": 0.3387670498084291
+     },
+     "micro_ood": {
+      "macro_f1": 0.5504758615881826,
+      "macro_f1_all": 0.5504758615881826,
+      "accuracy": 0.7002730518798572,
+      "balanced_accuracy": 0.7038104362127029,
+      "bray_curtis": 0.14398235664776307,
+      "nmae": 0.28796471329552614
+     },
+     "micro_calibration": {
+      "ece_15": 0.1399,
+      "brier": 0.4466
+     },
+     "per_cell": {
+      "OOD1": {
+       "macro_f1": 0.4868900009547954,
+       "macro_f1_all": 0.3756008578794136,
+       "accuracy": 0.817,
+       "balanced_accuracy": 0.7339956374976123,
+       "bray_curtis": 0.092,
+       "nmae": 0.184
+      },
+      "OOD2": {
+       "macro_f1": 0.3587071660907456,
+       "macro_f1_all": 0.28696573287259647,
+       "accuracy": 0.732,
+       "balanced_accuracy": 0.6221258090787384,
+       "bray_curtis": 0.153,
+       "nmae": 0.306
+      },
+      "OOD3": {
+       "macro_f1": 0.32587100026512034,
+       "macro_f1_all": 0.25138620020452135,
+       "accuracy": 0.7567049808429118,
+       "balanced_accuracy": 0.5858814913252478,
+       "bray_curtis": 0.16283524904214558,
+       "nmae": 0.32567049808429116
+      },
+      "OOD4": {
+       "macro_f1": 0.38323190116874467,
+       "macro_f1_all": 0.3065855209349957,
+       "accuracy": 0.672,
+       "balanced_accuracy": 0.6092799455802906,
+       "bray_curtis": 0.189,
+       "nmae": 0.378
+      },
+      "OOD5": {
+       "macro_f1": 0.354682150564691,
+       "macro_f1_all": 0.26347816899091336,
+       "accuracy": 0.7,
+       "balanced_accuracy": 0.5211701728925168,
+       "bray_curtis": 0.185,
+       "nmae": 0.37
+      },
+      "OOD6": {
+       "macro_f1": 0.42553541060174005,
+       "macro_f1_all": 0.37690279224725554,
+       "accuracy": 0.698,
+       "balanced_accuracy": 0.6624513779074108,
+       "bray_curtis": 0.147,
+       "nmae": 0.294
+      },
+      "OOD7": {
+       "macro_f1": 0.4538130642656192,
+       "macro_f1_all": 0.4019487140638342,
+       "accuracy": 0.594,
+       "balanced_accuracy": 0.637134945855129,
+       "bray_curtis": 0.221,
+       "nmae": 0.442
+      },
+      "OOD8": {
+       "macro_f1": 0.36230149343416534,
+       "macro_f1_all": 0.3105441372292846,
+       "accuracy": 0.621,
+       "balanced_accuracy": 0.6572963699979829,
+       "bray_curtis": 0.206,
+       "nmae": 0.412
+      },
+      "OOD9": {
+       "macro_f1": 0.4989962196567138,
+       "macro_f1_all": 0.42771104542004035,
+       "accuracy": 0.577,
+       "balanced_accuracy": 0.7146133789893132,
+       "bray_curtis": 0.216,
+       "nmae": 0.432
+      },
+      "OOD10": {
+       "macro_f1": 0.2757613185090913,
+       "macro_f1_all": 0.18909347554909126,
+       "accuracy": 0.862,
+       "balanced_accuracy": 0.648955485453908,
+       "bray_curtis": 0.122,
+       "nmae": 0.244
+      }
+     },
+     "per_class_f1_merged": {
+      "aphanizomenon": 0.795,
+      "asplanchna": 0.8487,
+      "asterionella": 0.1053,
+      "bosmina": 0.5714,
+      "ceratium": 0.7368,
+      "chaoborus": 0.0,
+      "collotheca": 0.5,
+      "conochilus": 0.9123,
+      "copepod_skins": 0.4,
+      "cyclops": 0.8604,
+      "daphnia": 0.8664,
+      "daphnia_skins": 0.6667,
+      "diaphanosoma": 0.6441,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.7874,
+      "dirt": 0.0,
+      "eudiaptomus": 0.7211,
+      "filament": 0.915,
+      "fish": 0.8138,
+      "fragilaria": 0.1983,
+      "hydra": 0.0,
+      "kellicottia": 0.7536,
+      "keratella_cochlearis": 0.5437,
+      "keratella_quadrata": 0.6866,
+      "leptodora": 0.4286,
+      "maybe_cyano": 0.624,
+      "nauplius": 0.8627,
+      "paradileptus": 0.5965,
+      "polyarthra": 0.2643,
+      "rotifers": 0.7322,
+      "synchaeta": 0.8025,
+      "trichocerca": 0.434,
+      "unknown": 0.3946,
+      "unknown_plankton": 0.1679,
+      "uroglena": 0.6327
+     },
+     "per_class_recall_merged": {
+      "aphanizomenon": 0.861,
+      "asplanchna": 0.8016,
+      "asterionella": 0.5,
+      "bosmina": 0.5714,
+      "ceratium": 0.939,
+      "chaoborus": 0.0,
+      "collotheca": 0.6667,
+      "conochilus": 0.8667,
+      "copepod_skins": 0.4,
+      "cyclops": 0.8465,
+      "daphnia": 0.8728,
+      "daphnia_skins": 0.6765,
+      "diaphanosoma": 0.8636,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.7182,
+      "dirt": 0.0,
+      "eudiaptomus": 0.6795,
+      "filament": 0.87,
+      "fish": 0.8138,
+      "fragilaria": 0.6,
+      "hydra": 0.0,
+      "kellicottia": 0.8525,
+      "keratella_cochlearis": 0.7016,
+      "keratella_quadrata": 0.805,
+      "leptodora": 1.0,
+      "maybe_cyano": 0.7765,
+      "nauplius": 0.8618,
+      "paradileptus": 0.8947,
+      "polyarthra": 0.2552,
+      "rotifers": 0.8481,
+      "synchaeta": 0.9275,
+      "trichocerca": 0.5476,
+      "unknown": 0.2945,
+      "unknown_plankton": 0.3239,
+      "uroglena": 0.8857
+     },
+     "cell_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.35132356295013106,
+       0.4332334162220809
+      ],
+      "macro_accuracy": [
+       0.6510217337164751,
+       0.7614424712643677
+      ],
+      "macro_balanced_accuracy": [
+       0.6016014868093389,
+       0.6746107927116983
+      ],
+      "micro_macro_f1": [
+       0.4423445739912061,
+       0.5721217872215717
+      ],
+      "micro_accuracy": [
+       0.647,
+       0.7617224657231314
+      ],
+      "micro_balanced_accuracy": [
+       0.6144450449052214,
+       0.7242955228919505
+      ]
+     },
+     "image_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.37933450606900027,
+       0.41614543863537473
+      ],
+      "macro_accuracy": [
+       0.6941787739463602,
+       0.7121865996168583
+      ],
+      "macro_balanced_accuracy": [
+       0.6285977128540116,
+       0.6821419254103386
+      ],
+      "micro_macro_f1": [
+       0.5308233761160931,
+       0.5799261497867219
+      ],
+      "micro_accuracy": [
+       0.6915537702163411,
+       0.7094097878596933
+      ],
+      "micro_balanced_accuracy": [
+       0.6780104177343277,
+       0.749138525336651
+      ]
+     }
+    },
+    "V2_sqrt": {
+     "macro_ood": {
+      "macro_f1": 0.3110114414651358,
+      "macro_f1_all": 0.2593693935023558,
+      "accuracy": 0.6323425287356322,
+      "balanced_accuracy": 0.5507588187619696,
+      "bray_curtis": 0.21598007662835247,
+      "nmae": 0.43196015325670495
+     },
+     "micro_ood": {
+      "macro_f1": 0.4481830715073387,
+      "macro_f1_all": 0.4353778408928433,
+      "accuracy": 0.6314849821466079,
+      "balanced_accuracy": 0.5690722508361361,
+      "bray_curtis": 0.17118252467968914,
+      "nmae": 0.3423650493593783
+     },
+     "micro_calibration": {
+      "ece_15": 0.0242,
+      "brier": 0.4915
+     },
+     "per_cell": {
+      "OOD1": {
+       "macro_f1": 0.39657880515982596,
+       "macro_f1_all": 0.2832705751141614,
+       "accuracy": 0.726,
+       "balanced_accuracy": 0.7179428502342946,
+       "bray_curtis": 0.16,
+       "nmae": 0.32
+      },
+      "OOD2": {
+       "macro_f1": 0.2666184782559129,
+       "macro_f1_all": 0.23614779502666572,
+       "accuracy": 0.647,
+       "balanced_accuracy": 0.5046753833822633,
+       "bray_curtis": 0.196,
+       "nmae": 0.392
+      },
+      "OOD3": {
+       "macro_f1": 0.23124045449705097,
+       "macro_f1_all": 0.21141984411158943,
+       "accuracy": 0.6494252873563219,
+       "balanced_accuracy": 0.5444085075857522,
+       "bray_curtis": 0.23180076628352492,
+       "nmae": 0.46360153256704983
+      },
+      "OOD4": {
+       "macro_f1": 0.3369741778670867,
+       "macro_f1_all": 0.259951508640324,
+       "accuracy": 0.625,
+       "balanced_accuracy": 0.5294144866481508,
+       "bray_curtis": 0.23,
+       "nmae": 0.46
+      },
+      "OOD5": {
+       "macro_f1": 0.33476666026735186,
+       "macro_f1_all": 0.2678133282138815,
+       "accuracy": 0.689,
+       "balanced_accuracy": 0.5995265052350741,
+       "bray_curtis": 0.199,
+       "nmae": 0.398
+      },
+      "OOD6": {
+       "macro_f1": 0.32052749083588417,
+       "macro_f1_all": 0.3113695625262875,
+       "accuracy": 0.563,
+       "balanced_accuracy": 0.5501515018352579,
+       "bray_curtis": 0.248,
+       "nmae": 0.496
+      },
+      "OOD7": {
+       "macro_f1": 0.35485155113929095,
+       "macro_f1_all": 0.3142970881519434,
+       "accuracy": 0.531,
+       "balanced_accuracy": 0.5199782953438405,
+       "bray_curtis": 0.251,
+       "nmae": 0.502
+      },
+      "OOD8": {
+       "macro_f1": 0.29515563103528103,
+       "macro_f1_all": 0.2361245048282248,
+       "accuracy": 0.537,
+       "balanced_accuracy": 0.5475066664006756,
+       "bray_curtis": 0.243,
+       "nmae": 0.486
+      },
+      "OOD9": {
+       "macro_f1": 0.33141203778625844,
+       "macro_f1_all": 0.29353637632497176,
+       "accuracy": 0.478,
+       "balanced_accuracy": 0.5023751581468167,
+       "bray_curtis": 0.295,
+       "nmae": 0.59
+      },
+      "OOD10": {
+       "macro_f1": 0.24198912780741552,
+       "macro_f1_all": 0.17976335208550864,
+       "accuracy": 0.878,
+       "balanced_accuracy": 0.49160883280757095,
+       "bray_curtis": 0.106,
+       "nmae": 0.212
+      }
+     },
+     "per_class_f1_merged": {
+      "aphanizomenon": 0.7184,
+      "asplanchna": 0.8745,
+      "asterionella": 0.0,
+      "bosmina": 0.2927,
+      "ceratium": 0.5204,
+      "chaoborus": 0.0,
+      "collotheca": 0.3768,
+      "conochilus": 0.7667,
+      "copepod_skins": 0.125,
+      "cyclops": 0.7089,
+      "daphnia": 0.6972,
+      "daphnia_skins": 0.4127,
+      "diaphanosoma": 0.3373,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.709,
+      "dirt": 0.0,
+      "eudiaptomus": 0.6112,
+      "filament": 0.9246,
+      "fish": 0.6429,
+      "fragilaria": 0.0779,
+      "hydra": 0.0,
+      "kellicottia": 0.5749,
+      "keratella_cochlearis": 0.522,
+      "keratella_quadrata": 0.6123,
+      "leptodora": 0.0488,
+      "maybe_cyano": 0.5234,
+      "nauplius": 0.7112,
+      "paradileptus": 0.2667,
+      "polyarthra": 0.3209,
+      "rotifers": 0.7328,
+      "synchaeta": 0.7569,
+      "trichocerca": 0.3659,
+      "unknown": 0.3192,
+      "unknown_plankton": 0.1429,
+      "uroglena": 0.544
+     },
+     "per_class_recall_merged": {
+      "aphanizomenon": 0.7683,
+      "asplanchna": 0.9127,
+      "asterionella": 0.0,
+      "bosmina": 0.2857,
+      "ceratium": 0.8537,
+      "chaoborus": 0.0,
+      "collotheca": 0.5098,
+      "conochilus": 0.7667,
+      "copepod_skins": 0.1,
+      "cyclops": 0.7044,
+      "daphnia": 0.6982,
+      "daphnia_skins": 0.3824,
+      "diaphanosoma": 0.6364,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.6608,
+      "dirt": 0.0,
+      "eudiaptomus": 0.5342,
+      "filament": 0.8821,
+      "fish": 0.6207,
+      "fragilaria": 0.3,
+      "hydra": 0.0,
+      "kellicottia": 0.7869,
+      "keratella_cochlearis": 0.7177,
+      "keratella_quadrata": 0.695,
+      "leptodora": 0.3333,
+      "maybe_cyano": 0.678,
+      "nauplius": 0.7108,
+      "paradileptus": 0.5263,
+      "polyarthra": 0.2966,
+      "rotifers": 0.8617,
+      "synchaeta": 0.8913,
+      "trichocerca": 0.7143,
+      "unknown": 0.2138,
+      "unknown_plankton": 0.1972,
+      "uroglena": 0.9714
+     },
+     "cell_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.27968068451984435,
+       0.34134801580814444
+      ],
+      "macro_accuracy": [
+       0.5692960632183909,
+       0.7055614655172413
+      ],
+      "macro_balanced_accuracy": [
+       0.5180483207037809,
+       0.5976876333653695
+      ],
+      "micro_macro_f1": [
+       0.3685949269001329,
+       0.44487059585675787
+      ],
+      "micro_accuracy": [
+       0.5664756899810964,
+       0.7081485204054285
+      ],
+      "micro_balanced_accuracy": [
+       0.5022689686733405,
+       0.6052468661003232
+      ]
+     },
+     "image_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.2969488252279545,
+       0.329192141421787
+      ],
+      "macro_accuracy": [
+       0.622999214559387,
+       0.6417413793103448
+      ],
+      "macro_balanced_accuracy": [
+       0.5329990787195904,
+       0.5880191360447069
+      ],
+      "micro_macro_f1": [
+       0.43231914614348693,
+       0.4639359277116204
+      ],
+      "micro_accuracy": [
+       0.6221382062591893,
+       0.6405166981726528
+      ],
+      "micro_balanced_accuracy": [
+       0.5477835253021393,
+       0.6153520101066137
+      ]
+     }
+    },
+    "LIB_D_sqrt": {
+     "macro_ood": {
+      "macro_f1": 0.2622561259727458,
+      "macro_f1_all": 0.22912130234119474,
+      "accuracy": 0.5694291187739463,
+      "balanced_accuracy": 0.47846191250022096,
+      "bray_curtis": 0.2560620689655172,
+      "nmae": 0.5121241379310344
+     },
+     "micro_ood": {
+      "macro_f1": 0.3745208232067441,
+      "macro_f1_all": 0.3745208232067441,
+      "accuracy": 0.568683049779458,
+      "balanced_accuracy": 0.5150241622389471,
+      "bray_curtis": 0.19281663516068054,
+      "nmae": 0.3856332703213611
+     },
+     "micro_calibration": {
+      "ece_15": 0.0181,
+      "brier": 0.5673
+     },
+     "per_cell": {
+      "OOD1": {
+       "macro_f1": 0.32247462115917747,
+       "macro_f1_all": 0.24876613632279404,
+       "accuracy": 0.677,
+       "balanced_accuracy": 0.5932666935010709,
+       "bray_curtis": 0.197,
+       "nmae": 0.394
+      },
+      "OOD2": {
+       "macro_f1": 0.24499911409808214,
+       "macro_f1_all": 0.21699921534401556,
+       "accuracy": 0.593,
+       "balanced_accuracy": 0.4813056636745628,
+       "bray_curtis": 0.246,
+       "nmae": 0.492
+      },
+      "OOD3": {
+       "macro_f1": 0.21579879892885973,
+       "macro_f1_all": 0.19113607905127578,
+       "accuracy": 0.5842911877394636,
+       "balanced_accuracy": 0.49376768145472993,
+       "bray_curtis": 0.25862068965517243,
+       "nmae": 0.5172413793103449
+      },
+      "OOD4": {
+       "macro_f1": 0.2898792321243849,
+       "macro_f1_all": 0.23190338569950789,
+       "accuracy": 0.572,
+       "balanced_accuracy": 0.48444894923454274,
+       "bray_curtis": 0.233,
+       "nmae": 0.466
+      },
+      "OOD5": {
+       "macro_f1": 0.3064502387963765,
+       "macro_f1_all": 0.2539159121455691,
+       "accuracy": 0.66,
+       "balanced_accuracy": 0.5655013621667774,
+       "bray_curtis": 0.222,
+       "nmae": 0.444
+      },
+      "OOD6": {
+       "macro_f1": 0.2615399084908539,
+       "macro_f1_all": 0.2540673396768296,
+       "accuracy": 0.477,
+       "balanced_accuracy": 0.4469030229687979,
+       "bray_curtis": 0.282,
+       "nmae": 0.564
+      },
+      "OOD7": {
+       "macro_f1": 0.2954370961739509,
+       "macro_f1_all": 0.27855497639258225,
+       "accuracy": 0.46,
+       "balanced_accuracy": 0.47394781539082104,
+       "bray_curtis": 0.289,
+       "nmae": 0.578
+      },
+      "OOD8": {
+       "macro_f1": 0.1961331898500387,
+       "macro_f1_all": 0.19052938442575185,
+       "accuracy": 0.431,
+       "balanced_accuracy": 0.4685476805580492,
+       "bray_curtis": 0.322,
+       "nmae": 0.644
+      },
+      "OOD9": {
+       "macro_f1": 0.29278677985405493,
+       "macro_f1_all": 0.26769077015227877,
+       "accuracy": 0.427,
+       "balanced_accuracy": 0.39536348423372014,
+       "bray_curtis": 0.336,
+       "nmae": 0.672
+      },
+      "OOD10": {
+       "macro_f1": 0.19706228025167868,
+       "macro_f1_all": 0.15764982420134296,
+       "accuracy": 0.813,
+       "balanced_accuracy": 0.38156677181913773,
+       "bray_curtis": 0.175,
+       "nmae": 0.35
+      }
+     },
+     "per_class_f1_merged": {
+      "aphanizomenon": 0.6407,
+      "asplanchna": 0.7422,
+      "asterionella": 0.0,
+      "bosmina": 0.3137,
+      "ceratium": 0.4453,
+      "chaoborus": 0.0,
+      "collotheca": 0.3243,
+      "conochilus": 0.5938,
+      "copepod_skins": 0.0,
+      "cyclops": 0.6953,
+      "daphnia": 0.6492,
+      "daphnia_skins": 0.2727,
+      "diaphanosoma": 0.2198,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.6518,
+      "dirt": 0.0,
+      "eudiaptomus": 0.4916,
+      "filament": 0.8834,
+      "fish": 0.4984,
+      "fragilaria": 0.0488,
+      "hydra": 0.0,
+      "kellicottia": 0.5497,
+      "keratella_cochlearis": 0.4563,
+      "keratella_quadrata": 0.5654,
+      "leptodora": 0.0606,
+      "maybe_cyano": 0.384,
+      "nauplius": 0.5931,
+      "paradileptus": 0.2062,
+      "polyarthra": 0.3588,
+      "rotifers": 0.7145,
+      "synchaeta": 0.5989,
+      "trichocerca": 0.3214,
+      "unknown": 0.2556,
+      "unknown_plankton": 0.1326,
+      "uroglena": 0.44
+     },
+     "per_class_recall_merged": {
+      "aphanizomenon": 0.668,
+      "asplanchna": 0.754,
+      "asterionella": 0.0,
+      "bosmina": 0.381,
+      "ceratium": 0.7195,
+      "chaoborus": 0.0,
+      "collotheca": 0.4706,
+      "conochilus": 0.6333,
+      "copepod_skins": 0.0,
+      "cyclops": 0.6801,
+      "daphnia": 0.6243,
+      "daphnia_skins": 0.2647,
+      "diaphanosoma": 0.4545,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.613,
+      "dirt": 0.0,
+      "eudiaptomus": 0.4402,
+      "filament": 0.8162,
+      "fish": 0.5241,
+      "fragilaria": 0.25,
+      "hydra": 0.0,
+      "kellicottia": 0.7705,
+      "keratella_cochlearis": 0.6532,
+      "keratella_quadrata": 0.605,
+      "leptodora": 0.6667,
+      "maybe_cyano": 0.4735,
+      "nauplius": 0.6037,
+      "paradileptus": 0.5263,
+      "polyarthra": 0.3241,
+      "rotifers": 0.8361,
+      "synchaeta": 0.8116,
+      "trichocerca": 0.6429,
+      "unknown": 0.1619,
+      "unknown_plankton": 0.169,
+      "uroglena": 0.9429
+     },
+     "cell_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.23381113845137474,
+       0.28828177453147436
+      ],
+      "macro_accuracy": [
+       0.4999098467432951,
+       0.6474498467432949
+      ],
+      "macro_balanced_accuracy": [
+       0.44105575769794364,
+       0.5195203143561903
+      ],
+      "micro_macro_f1": [
+       0.3040659984159762,
+       0.372152901688713
+      ],
+      "micro_accuracy": [
+       0.49569182734719597,
+       0.6508025000000001
+      ],
+      "micro_balanced_accuracy": [
+       0.4639191418682156,
+       0.526249113495702
+      ]
+     },
+     "image_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.2521188337023638,
+       0.2801025502371129
+      ],
+      "macro_accuracy": [
+       0.5597704501915709,
+       0.5789229214559388
+      ],
+      "macro_balanced_accuracy": [
+       0.46942750327192423,
+       0.522492919122286
+      ],
+      "micro_macro_f1": [
+       0.3606936802483156,
+       0.3870266181957285
+      ],
+      "micro_accuracy": [
+       0.5596487082545684,
+       0.5779248057130855
+      ],
+      "micro_balanced_accuracy": [
+       0.49209575223803237,
+       0.5567518429939564
+      ]
+     }
+    },
+    "IMG_sqrt": {
+     "macro_ood": {
+      "macro_f1": 0.40449785194946675,
+      "macro_f1_all": 0.32644824871478456,
+      "accuracy": 0.7151524904214559,
+      "balanced_accuracy": 0.6466650360021877,
+      "bray_curtis": 0.15451839080459773,
+      "nmae": 0.30903678160919545
+     },
+     "micro_ood": {
+      "macro_f1": 0.5588247357059831,
+      "macro_f1_all": 0.5588247357059831,
+      "accuracy": 0.7117202268431002,
+      "balanced_accuracy": 0.7112858198481329,
+      "bray_curtis": 0.12864944339424492,
+      "nmae": 0.25729888678848983
+     },
+     "micro_calibration": {
+      "ece_15": 0.1316,
+      "brier": 0.4264
+     },
+     "per_cell": {
+      "OOD1": {
+       "macro_f1": 0.5111541469454175,
+       "macro_f1_all": 0.37971450915945304,
+       "accuracy": 0.826,
+       "balanced_accuracy": 0.7307633608996845,
+       "bray_curtis": 0.091,
+       "nmae": 0.182
+      },
+      "OOD2": {
+       "macro_f1": 0.3663323520864749,
+       "macro_f1_all": 0.29306588166917996,
+       "accuracy": 0.735,
+       "balanced_accuracy": 0.6336665254531425,
+       "bray_curtis": 0.143,
+       "nmae": 0.286
+      },
+      "OOD3": {
+       "macro_f1": 0.3558526308662757,
+       "macro_f1_all": 0.27451488666826984,
+       "accuracy": 0.7835249042145593,
+       "balanced_accuracy": 0.6502903920602578,
+       "bray_curtis": 0.13218390804597702,
+       "nmae": 0.26436781609195403
+      },
+      "OOD4": {
+       "macro_f1": 0.4009919106044244,
+       "macro_f1_all": 0.3093366167519845,
+       "accuracy": 0.68,
+       "balanced_accuracy": 0.6110015249444555,
+       "bray_curtis": 0.173,
+       "nmae": 0.346
+      },
+      "OOD5": {
+       "macro_f1": 0.3693269513146609,
+       "macro_f1_all": 0.26380496522475766,
+       "accuracy": 0.706,
+       "balanced_accuracy": 0.5201567437192601,
+       "bray_curtis": 0.191,
+       "nmae": 0.382
+      },
+      "OOD6": {
+       "macro_f1": 0.4402715408528865,
+       "macro_f1_all": 0.3899547933268423,
+       "accuracy": 0.712,
+       "balanced_accuracy": 0.6825322049092061,
+       "bray_curtis": 0.123,
+       "nmae": 0.246
+      },
+      "OOD7": {
+       "macro_f1": 0.44404215683835063,
+       "macro_f1_all": 0.3932944817711106,
+       "accuracy": 0.612,
+       "balanced_accuracy": 0.6143072033581318,
+       "bray_curtis": 0.188,
+       "nmae": 0.376
+      },
+      "OOD8": {
+       "macro_f1": 0.3573159679251483,
+       "macro_f1_all": 0.31647985730513134,
+       "accuracy": 0.637,
+       "balanced_accuracy": 0.6530936698563428,
+       "bray_curtis": 0.185,
+       "nmae": 0.37
+      },
+      "OOD9": {
+       "macro_f1": 0.5117611565926727,
+       "macro_f1_all": 0.43865241993657667,
+       "accuracy": 0.601,
+       "balanced_accuracy": 0.7253567859955978,
+       "bray_curtis": 0.195,
+       "nmae": 0.39
+      },
+      "OOD10": {
+       "macro_f1": 0.2879297054683558,
+       "macro_f1_all": 0.20566407533453984,
+       "accuracy": 0.859,
+       "balanced_accuracy": 0.6454819488257975,
+       "bray_curtis": 0.124,
+       "nmae": 0.248
+      }
+     },
+     "per_class_f1_merged": {
+      "aphanizomenon": 0.7869,
+      "asplanchna": 0.8632,
+      "asterionella": 0.1667,
+      "bosmina": 0.6,
+      "ceratium": 0.7488,
+      "chaoborus": 0.0,
+      "collotheca": 0.4921,
+      "conochilus": 0.8966,
+      "copepod_skins": 0.4,
+      "cyclops": 0.8638,
+      "daphnia": 0.851,
+      "daphnia_skins": 0.6875,
+      "diaphanosoma": 0.6909,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.8,
+      "dirt": 0.0,
+      "eudiaptomus": 0.7051,
+      "filament": 0.9125,
+      "fish": 0.8085,
+      "fragilaria": 0.1846,
+      "hydra": 0.0,
+      "kellicottia": 0.7407,
+      "keratella_cochlearis": 0.5619,
+      "keratella_quadrata": 0.7115,
+      "leptodora": 0.5455,
+      "maybe_cyano": 0.6214,
+      "nauplius": 0.8615,
+      "paradileptus": 0.6182,
+      "polyarthra": 0.2318,
+      "rotifers": 0.7359,
+      "synchaeta": 0.8194,
+      "trichocerca": 0.4423,
+      "unknown": 0.4308,
+      "unknown_plankton": 0.1739,
+      "uroglena": 0.6061
+     },
+     "per_class_recall_merged": {
+      "aphanizomenon": 0.834,
+      "asplanchna": 0.8016,
+      "asterionella": 1.0,
+      "bosmina": 0.5714,
+      "ceratium": 0.9268,
+      "chaoborus": 0.0,
+      "collotheca": 0.6078,
+      "conochilus": 0.8667,
+      "copepod_skins": 0.4,
+      "cyclops": 0.8659,
+      "daphnia": 0.8787,
+      "daphnia_skins": 0.6471,
+      "diaphanosoma": 0.8636,
+      "diatom_chain": 0.0,
+      "dinobryon": 0.7447,
+      "dirt": 0.0,
+      "eudiaptomus": 0.6795,
+      "filament": 0.8617,
+      "fish": 0.7862,
+      "fragilaria": 0.6,
+      "hydra": 0.0,
+      "kellicottia": 0.8197,
+      "keratella_cochlearis": 0.6774,
+      "keratella_quadrata": 0.82,
+      "leptodora": 1.0,
+      "maybe_cyano": 0.7803,
+      "nauplius": 0.8779,
+      "paradileptus": 0.8947,
+      "polyarthra": 0.1862,
+      "rotifers": 0.8529,
+      "synchaeta": 0.9203,
+      "trichocerca": 0.5476,
+      "unknown": 0.3378,
+      "unknown_plankton": 0.2535,
+      "uroglena": 0.8571
+     },
+     "cell_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.3628794237052832,
+       0.44647320791273426
+      ],
+      "macro_accuracy": [
+       0.6661974999999999,
+       0.7703038122605363
+      ],
+      "macro_balanced_accuracy": [
+       0.6096566544227654,
+       0.6826504111083385
+      ],
+      "micro_macro_f1": [
+       0.4530534867968748,
+       0.5806011415936169
+      ],
+      "micro_accuracy": [
+       0.6627739051669816,
+       0.7692758928763028
+      ],
+      "micro_balanced_accuracy": [
+       0.6183953099003272,
+       0.7299589136995039
+      ]
+     },
+     "image_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.3925631984069809,
+       0.43115416088360653
+      ],
+      "macro_accuracy": [
+       0.7064859961685823,
+       0.7242102490421455
+      ],
+      "macro_balanced_accuracy": [
+       0.6331403453105796,
+       0.6876447776493672
+      ],
+      "micro_macro_f1": [
+       0.5369284994324284,
+       0.5898536377297867
+      ],
+      "micro_accuracy": [
+       0.7030035706784289,
+       0.7205419029615627
+      ],
+      "micro_balanced_accuracy": [
+       0.6902625149290902,
+       0.7487203732206322
+      ]
+     }
+    }
+   },
+   "paired": {
+    "V2_minus_IMG": {
+     "point": {
+      "macro_macro_f1": -0.12106395150918547,
+      "macro_accuracy": -0.13830766283524887,
+      "macro_balanced_accuracy": -0.09405236480100743,
+      "micro_macro_f1": -0.1482175928868562,
+      "micro_accuracy": -0.13621088006721283,
+      "micro_balanced_accuracy": -0.12708911479817364
+     },
+     "cell_bootstrap_ci": {
+      "macro_macro_f1": [
+       -0.14248700790794186,
+       -0.10039157905840866
+      ],
+      "macro_accuracy": [
+       -0.17151016283524897,
+       -0.09929499999999997
+      ],
+      "macro_balanced_accuracy": [
+       -0.14003797651805927,
+       -0.03808875265923013
+      ],
+      "micro_macro_f1": [
+       -0.18665254817708848,
+       -0.09653804715128723
+      ],
+      "micro_accuracy": [
+       -0.17108013022474272,
+       -0.09610000000000007
+      ],
+      "micro_balanced_accuracy": [
+       -0.15602970643733186,
+       -0.0574005866945792
+      ]
+     },
+     "image_bootstrap_ci": {
+      "macro_macro_f1": [
+       -0.14585799819742887,
+       -0.10786260339861233
+      ],
+      "macro_accuracy": [
+       -0.14851609195402282,
+       -0.12826570881226046
+      ],
+      "macro_balanced_accuracy": [
+       -0.1330315975254992,
+       -0.07225369073006548
+      ],
+      "micro_macro_f1": [
+       -0.17778508829429548,
+       -0.12950726500993617
+      ],
+      "micro_accuracy": [
+       -0.14618777567737873,
+       -0.12654641881957573
+      ],
+      "micro_balanced_accuracy": [
+       -0.1627885504965746,
+       -0.08636875025710479
+      ]
+     }
+    },
+    "LIB_D_minus_IMG": {
+     "point": {
+      "macro_macro_f1": -0.16702629430888255,
+      "macro_accuracy": -0.2081620689655172,
+      "macro_balanced_accuracy": -0.1552265183181034,
+      "micro_macro_f1": -0.21446959119969455,
+      "micro_accuracy": -0.20562906952320947,
+      "micro_balanced_accuracy": -0.1950389725926539
+     },
+     "cell_bootstrap_ci": {
+      "macro_macro_f1": [
+       -0.19751631194174657,
+       -0.13577785973817638
+      ],
+      "macro_accuracy": [
+       -0.2451306896551726,
+       -0.16890000000000005
+      ],
+      "macro_balanced_accuracy": [
+       -0.19175927643830246,
+       -0.10269756961031463
+      ],
+      "micro_macro_f1": [
+       -0.2523746572219946,
+       -0.1517612953719358
+      ],
+      "micro_accuracy": [
+       -0.2443818966603655,
+       -0.16629750000000001
+      ],
+      "micro_balanced_accuracy": [
+       -0.220598311841408,
+       -0.1285429578768092
+      ]
+     },
+     "image_bootstrap_ci": {
+      "macro_macro_f1": [
+       -0.19007244493288944,
+       -0.15328978930537718
+      ],
+      "macro_accuracy": [
+       -0.21833626436781606,
+       -0.1979109482758621
+      ],
+      "macro_balanced_accuracy": [
+       -0.19220135063416066,
+       -0.1298472180992889
+      ],
+      "micro_macro_f1": [
+       -0.24473898880779094,
+       -0.1959298764633148
+      ],
+      "micro_accuracy": [
+       -0.21529090527200162,
+       -0.19565217391304346
+      ],
+      "micro_balanced_accuracy": [
+       -0.23428036358801932,
+       -0.15953803266730873
+      ]
+     }
+    },
+    "V2_minus_LIB_D": {
+     "point": {
+      "macro_macro_f1": 0.045962342799697076,
+      "macro_accuracy": 0.06985440613026833,
+      "macro_balanced_accuracy": 0.061174153517095986,
+      "micro_macro_f1": 0.06625199831283834,
+      "micro_accuracy": 0.06941818945599665,
+      "micro_balanced_accuracy": 0.06794985779448026
+     },
+     "cell_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.02742687447417096,
+       0.06177396305736019
+      ],
+      "macro_accuracy": [
+       0.06129886015325672,
+       0.08025462643678165
+      ],
+      "macro_balanced_accuracy": [
+       0.029583250717226933,
+       0.09103096522217316
+      ],
+      "micro_macro_f1": [
+       0.04709663162879853,
+       0.0705397298964163
+      ],
+      "micro_accuracy": [
+       0.06045844213649859,
+       0.08034137767135506
+      ],
+      "micro_balanced_accuracy": [
+       0.029405673498641448,
+       0.1006785373242799
+      ]
+     },
+     "image_bootstrap_ci": {
+      "macro_macro_f1": [
+       0.032611185917344035,
+       0.055931158480799145
+      ],
+      "macro_accuracy": [
+       0.06181873563218382,
+       0.0779448275862068
+      ],
+      "macro_balanced_accuracy": [
+       0.03384951137769426,
+       0.08256405103010694
+      ],
+      "micro_macro_f1": [
+       0.05677137135026071,
+       0.07525637490109491
+      ],
+      "micro_accuracy": [
+       0.06175173282923763,
+       0.07719491703423645
+      ],
+      "micro_balanced_accuracy": [
+       0.04210741730664985,
+       0.09449273697388279
+      ]
+     }
+    },
+    "R4_minus_IMG": {
+     "point": {
+      "macro_macro_f1": -0.12894626190198655,
+      "macro_accuracy": -0.14699808429118766,
+      "macro_balanced_accuracy": -0.1031087834016986,
+      "micro_macro_f1": -0.15833245957600184,
+      "micro_accuracy": -0.14408737660155435,
+      "micro_balanced_accuracy": -0.13805267411194988
+     },
+     "cell_bootstrap_ci": {
+      "macro_macro_f1": [
+       -0.15359008770694715,
+       -0.10610771784868164
+      ],
+      "macro_accuracy": [
+       -0.18070371647509573,
+       -0.1072950000000002
+      ],
+      "macro_balanced_accuracy": [
+       -0.14797355467739307,
+       -0.05004274344565285
+      ],
+      "micro_macro_f1": [
+       -0.19639365416292864,
+       -0.10520316038154293
+      ],
+      "micro_accuracy": [
+       -0.1786874491375498,
+       -0.10469500000000004
+      ],
+      "micro_balanced_accuracy": [
+       -0.1603875838631483,
+       -0.06914166786770064
+      ]
+     },
+     "image_bootstrap_ci": {
+      "macro_macro_f1": [
+       -0.1538362988711321,
+       -0.1154813918792405
+      ],
+      "macro_accuracy": [
+       -0.15707055555555555,
+       -0.1369144061302682
+      ],
+      "macro_balanced_accuracy": [
+       -0.14440112803051727,
+       -0.08066081338192062
+      ],
+      "micro_macro_f1": [
+       -0.18882178294773833,
+       -0.13971915578064734
+      ],
+      "micro_accuracy": [
+       -0.15374921235034655,
+       -0.13400546103759714
+      ],
+      "micro_balanced_accuracy": [
+       -0.17395734486444958,
+       -0.09825510798584496
+      ]
+     }
+    },
+    "V2_sqrt_minus_IMG_sqrt": {
+     "point": {
+      "macro_macro_f1": -0.09348641048433093,
+      "macro_accuracy": -0.08280996168582366,
+      "macro_balanced_accuracy": -0.09590621724021808,
+      "micro_macro_f1": -0.11064166419864441,
+      "micro_accuracy": -0.08023524469649235,
+      "micro_balanced_accuracy": -0.14221356901199678
+     },
+     "cell_bootstrap_ci": {
+      "macro_macro_f1": [
+       -0.11965135412303289,
+       -0.06955189350543585
+      ],
+      "macro_accuracy": [
+       -0.11172217432950189,
+       -0.050787749042145613
+      ],
+      "macro_balanced_accuracy": [
+       -0.13951131415425655,
+       -0.040904309568399036
+      ],
+      "micro_macro_f1": [
+       -0.15499854810955857,
+       -0.06429613930296389
+      ],
+      "micro_accuracy": [
+       -0.10954852931333392,
+       -0.04809166036546952
+      ],
+      "micro_balanced_accuracy": [
+       -0.16805972444654715,
+       -0.062372970564960606
+      ]
+     },
+     "image_bootstrap_ci": {
+      "macro_macro_f1": [
+       -0.11966659294730835,
+       -0.07909303433771679
+      ],
+      "macro_accuracy": [
+       -0.09210926245210724,
+       -0.0737528352490421
+      ],
+      "macro_balanced_accuracy": [
+       -0.1289178737653861,
+       -0.07039367606605726
+      ],
+      "micro_macro_f1": [
+       -0.14302171441790149,
+       -0.08886407984020638
+      ],
+      "micro_accuracy": [
+       -0.08937198067632846,
+       -0.07141356857802983
+      ],
+      "micro_balanced_accuracy": [
+       -0.16966656625677723,
+       -0.09946806524940201
+      ]
+     }
+    },
+    "LIB_D_sqrt_minus_IMG_sqrt": {
+     "point": {
+      "macro_macro_f1": -0.14224172597672097,
+      "macro_accuracy": -0.1457233716475096,
+      "macro_balanced_accuracy": -0.16820312350196676,
+      "micro_macro_f1": -0.184303912499239,
+      "micro_accuracy": -0.14303717706364216,
+      "micro_balanced_accuracy": -0.1962616576091858
+     },
+     "cell_bootstrap_ci": {
+      "macro_macro_f1": [
+       -0.17023148233880797,
+       -0.11417382958622704
+      ],
+      "macro_accuracy": [
+       -0.18159423371647515,
+       -0.10792087164750966
+      ],
+      "macro_balanced_accuracy": [
+       -0.22267128419536475,
+       -0.10374783269403308
+      ],
+      "micro_macro_f1": [
+       -0.2255437565785335,
+       -0.12402513336705968
+      ],
+      "micro_accuracy": [
+       -0.17967969238851267,
+       -0.10448998267170774
+      ],
+      "micro_balanced_accuracy": [
+       -0.23122080729392872,
+       -0.12529547060636853
+      ]
+     },
+     "image_bootstrap_ci": {
+      "macro_macro_f1": [
+       -0.16722436976385707,
+       -0.12443992538111552
+      ],
+      "macro_accuracy": [
+       -0.1560577777777777,
+       -0.13587162835249056
+      ],
+      "macro_balanced_accuracy": [
+       -0.19777362741447807,
+       -0.1319191894020672
+      ],
+      "micro_macro_f1": [
+       -0.21631744527171926,
+       -0.16267754039620616
+      ],
+      "micro_accuracy": [
+       -0.15322411258139046,
+       -0.13316530140726734
+      ],
+      "micro_balanced_accuracy": [
+       -0.22947444353248744,
+       -0.15532821705996974
+      ]
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "base": {
+      "macro_f1": 0.8814473346149396,
+      "measured_macro_f1": 0.8792401743134561,
+      "replacement_net": -39
+    },
+    "expanded": {
+      "macro_f1": 0.8832832326441579,
+      "measured_macro_f1": 0.8871072728210891,
+      "replacement_net": -10
+    }
+  },
+  "reserved_test_evaluated": false,
+  "da_flowcam_evaluated": false,
+  "promote": false
+}

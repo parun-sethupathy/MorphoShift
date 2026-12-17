@@ -1,0 +1,15 @@
+{
+  "purpose": "privileged paired diagnostic only",
+  "macro_f1": {
+    "noise03": {
+      "shifted": 0.8379105553740867,
+      "restore_clean_estimated_16": 0.8870149684867423,
+      "restore_clean_calculated_7": 0.8540331403289981
+    },
+    "contrast_blur": {
+      "shifted": 0.8910555602464636,
+      "restore_clean_estimated_16": 0.8907761806421868,
+      "restore_clean_calculated_7": 0.8924417178353129
+    }
+  }
+}

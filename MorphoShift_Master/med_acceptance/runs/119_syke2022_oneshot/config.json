@@ -1,0 +1,95 @@
+{
+ "score_syke_py_sha256": "eee52f7afa8f81acebf848da07a170428b4506465af10f475e55497306f119a3",
+ "front117_py_sha256": "1e9af15be6e4f71e8260b49be81d8091199132f3f85c96795e825fa10da0ad0d",
+ "libworker117_py_sha256": "2d6f0f6ef1bb1ca7262f057d11a2e7ee5029b0149dba4a21c58beebb820ef92a",
+ "amendment_sha256": "611721c0691a2bd6aa6c5d50133168848fe541bf3918117b45eabf293e68a99f",
+ "mapping": {
+  "Chaetoceros_sp": "Chaetoceros_spp",
+  "Chaetoceros_sp_single": "Chaetoceros_spp",
+  "Pyramimonas_sp": "Pyramimonas_spp",
+  "Cryptophyceae-Teleaulax": "Cryptophyceae",
+  "Cryptomonadales": "Cryptophyceae",
+  "Centrales_sp": "Centric_diatoms",
+  "Skeletonema_marinoi": "Centric_diatoms",
+  "Thalassiosira_levanderi": "Centric_diatoms",
+  "Cyclotella_choctawhatcheeana": "Centric_diatoms",
+  "Melosira_arctica": "Centric_diatoms"
+ },
+ "min_crops": 30,
+ "ni_margin_pp": -1.0,
+ "tier_b": 82.0,
+ "phase_f": {
+  "F2": {
+   "kind": "glass",
+   "path": "MorphoShift_Master/med_acceptance/runs/118_phase_f_freeze/f2_bundle.joblib",
+   "sha256": "c965505ad6bdfb4642c97d46abb280edc384c98afa9b1120d4c14b5c163d7d2b",
+   "twin": "F2_TWIN",
+   "estimators": [
+    {
+     "path": "MorphoShift_Master/med_acceptance/runs/118_phase_f_freeze/f2_estimator_seed42.pt",
+     "sha256": "25695ba039970c85aab0a05d30969f6486f36ba3b5e8ce548e578ac9414bf4fe"
+    },
+    {
+     "path": "MorphoShift_Master/med_acceptance/runs/118_phase_f_freeze/f2_estimator_seed43.pt",
+     "sha256": "51e5c527d506512b336e3161f78d3832357c6d75fe74cccbd77f6e35fdce510d"
+    },
+    {
+     "path": "MorphoShift_Master/med_acceptance/runs/118_phase_f_freeze/f2_estimator_seed44.pt",
+     "sha256": "86c22feb10a99918be1b9581e6aa3073ebd7d264045e564e299bbdaff2a2715b"
+    }
+   ]
+  },
+  "F2_TWIN": {
+   "kind": "twin",
+   "path": "MorphoShift_Master/med_acceptance/runs/118_phase_f_freeze/f2_twin.joblib",
+   "sha256": "606ce111e71ab5f7962afbaf5a7718a10733c3f2506ea54b3d14d551de471749"
+  },
+  "F1": null,
+  "F1_TWIN": null
+ },
+ "workers": 2,
+ "prerun": {
+  "written": "2026-12-08 01:23 IST, before the full pass; the script rewrote config.json at its end, so this block was merged back after the pass",
+  "scripts_sha256": {
+   "score_syke.py": "eee52f7afa8f81acebf848da07a170428b4506465af10f475e55497306f119a3",
+   "front117.py": "1e9af15be6e4f71e8260b49be81d8091199132f3f85c96795e825fa10da0ad0d",
+   "libworker117.py": "2d6f0f6ef1bb1ca7262f057d11a2e7ee5029b0149dba4a21c58beebb820ef92a",
+   "cpu_shim117.py": "aae4e34714d32d96bc66f88cf00159efe8b355bc84ba166d39a46707108308e7"
+  },
+  "run117_sha256": {
+   "score_syke.py": "5b641689b6f43a4ce9123c2a739ff993c120d906f2144112e621770f696e59d3",
+   "front117.py": "1e9af15be6e4f71e8260b49be81d8091199132f3f85c96795e825fa10da0ad0d",
+   "libworker117.py": "2d6f0f6ef1bb1ca7262f057d11a2e7ee5029b0149dba4a21c58beebb820ef92a",
+   "cpu_shim117.py": "aae4e34714d32d96bc66f88cf00159efe8b355bc84ba166d39a46707108308e7"
+  },
+  "identical_to_run117": {
+   "score_syke.py": false,
+   "front117.py": true,
+   "libworker117.py": true,
+   "cpu_shim117.py": true
+  },
+  "score_syke_py_edits": "declared edits only: PHASE_F filled with the run 118 F2 and F2_TWIN entries from SCORING_ENTRIES.md (F2 with its three estimator files), F1 and F1_TWIN set to None, the F2 estimator comment corrected (F2 uses its own run 118 estimators, not the run 044 ones), and predictions.csv written to disk before any metric is computed",
+  "amendment_sha256": "611721c0691a2bd6aa6c5d50133168848fe541bf3918117b45eabf293e68a99f",
+  "protocol_sha256": "9edd0a7cb70a11a3a89a7c077effc4f468965e00600486fe22d6eb36eb95ebe0",
+  "scoring_entries_sha256": "edb85ee095b830932d286a71f79c7879b078c7791c8ece5d6a17e080e91e565c",
+  "frozen_json_sha256": {
+   "097": "6350e30bcf8e96a230df4194e5d63320a3ffebd5da26a2a54f0ea727967302d1",
+   "108": "3a4b8e6e71ead64351d4bfc9a8cbf4cafd0bbc7be1d116b089163995761b190d",
+   "118": "6ca846804a0e2087aae265a07a1ac9112b50709a519011e4811bb0a068aad358"
+  },
+  "models": [
+   "V2",
+   "LIB_R4",
+   "IMG092",
+   "F2",
+   "F2_TWIN",
+   "REF044 (descriptive)",
+   "LIB_R0 (descriptive)"
+  ],
+  "seed": 42,
+  "bootstrap_draws": 2000,
+  "block": 100,
+  "library_workers": 2,
+  "device": "CUDA (RTX 4050) for the full pass; CPU shim only for the smoke test"
+ }
+}

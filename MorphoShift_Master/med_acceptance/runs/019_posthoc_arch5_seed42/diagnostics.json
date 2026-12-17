@@ -1,0 +1,215 @@
+{
+  "paired_station_day_bootstrap": {
+    "groups": 12,
+    "resamples": 2000,
+    "comparisons": {
+      "ridge_minus_cav": {
+        "macro_f1_difference": 0.36600992021080436,
+        "percentile_95_interval": [
+          0.2898095229834217,
+          0.4281904897110839
+        ],
+        "fraction_first_better": 1.0
+      },
+      "ridge_minus_clip_mlp": {
+        "macro_f1_difference": -0.007843560675126593,
+        "percentile_95_interval": [
+          -0.046424323885540665,
+          0.027924782421793082
+        ],
+        "fraction_first_better": 0.356
+      },
+      "ridge_minus_distilled": {
+        "macro_f1_difference": 0.06903927256312836,
+        "percentile_95_interval": [
+          -0.0022324572210779955,
+          0.10805148529185996
+        ],
+        "fraction_first_better": 0.973
+      }
+    }
+  },
+  "models": {
+    "cav": {
+      "per_concept_normalized_mae": {
+        "Area": 0.2855246663093567,
+        "Eccentricity": 0.7102513909339905,
+        "Solidity": 0.42412251234054565,
+        "numBlobs": 0.5247405767440796,
+        "FeretDiameter": 0.25552865862846375,
+        "MinorAxisLength": 0.3246619403362274,
+        "Extent": 0.2701512575149536,
+        "Area_over_PerimeterSquared": 0.2595621347427368,
+        "texture_entropy": 0.36006075143814087,
+        "texture_average_contrast": 0.39769336581230164,
+        "texture_average_gray_level": 0.35669592022895813
+      },
+      "train_prediction_to_measurement_std_ratio": {
+        "Area": 0.8735033869743347,
+        "Eccentricity": 0.6283586621284485,
+        "Solidity": 0.7067742943763733,
+        "numBlobs": 0.7074479460716248,
+        "FeretDiameter": 0.865733802318573,
+        "MinorAxisLength": 0.8414267897605896,
+        "Extent": 0.8638092875480652,
+        "Area_over_PerimeterSquared": 0.8698118925094604,
+        "texture_entropy": 0.8515394330024719,
+        "texture_average_contrast": 0.8123442530632019,
+        "texture_average_gray_level": 0.8387699127197266
+      },
+      "median_train_std_ratio": 0.8414267897605896,
+      "single_concept_replacements": {
+        "Area": {
+          "macro_f1": 0.46192998100089244,
+          "corrected": 54,
+          "broken": 49
+        },
+        "Eccentricity": {
+          "macro_f1": 0.485672095591342,
+          "corrected": 63,
+          "broken": 28
+        },
+        "Solidity": {
+          "macro_f1": 0.5215982620642496,
+          "corrected": 86,
+          "broken": 48
+        },
+        "numBlobs": {
+          "macro_f1": 0.42932713324141614,
+          "corrected": 15,
+          "broken": 26
+        },
+        "FeretDiameter": {
+          "macro_f1": 0.47589916865978216,
+          "corrected": 55,
+          "broken": 36
+        },
+        "MinorAxisLength": {
+          "macro_f1": 0.4562227499795127,
+          "corrected": 59,
+          "broken": 46
+        },
+        "Extent": {
+          "macro_f1": 0.44232098808817416,
+          "corrected": 42,
+          "broken": 38
+        },
+        "Area_over_PerimeterSquared": {
+          "macro_f1": 0.4769046548949349,
+          "corrected": 50,
+          "broken": 27
+        },
+        "texture_entropy": {
+          "macro_f1": 0.44204673593935745,
+          "corrected": 16,
+          "broken": 21
+        },
+        "texture_average_contrast": {
+          "macro_f1": 0.4540336757108092,
+          "corrected": 47,
+          "broken": 30
+        },
+        "texture_average_gray_level": {
+          "macro_f1": 0.4321332393937873,
+          "corrected": 15,
+          "broken": 20
+        }
+      },
+      "residual_only_class_probe_macro_f1": 0.47377044680251607,
+      "ece_10_bins": 0.22181842456409065,
+      "images_with_any_ratio_outside_0_1": 223,
+      "clipped_macro_f1": 0.43925700209878876
+    },
+    "ridge": {
+      "per_concept_normalized_mae": {
+        "Area": 0.19723352789878845,
+        "Eccentricity": 0.4387926459312439,
+        "Solidity": 0.292084664106369,
+        "numBlobs": 0.4462297856807709,
+        "FeretDiameter": 0.1363479048013687,
+        "MinorAxisLength": 0.21236935257911682,
+        "Extent": 0.21037060022354126,
+        "Area_over_PerimeterSquared": 0.16260361671447754,
+        "texture_entropy": 0.2602524757385254,
+        "texture_average_contrast": 0.28961920738220215,
+        "texture_average_gray_level": 0.3039844036102295
+      },
+      "train_prediction_to_measurement_std_ratio": {
+        "Area": 0.9330954551696777,
+        "Eccentricity": 0.8925565481185913,
+        "Solidity": 0.8993337154388428,
+        "numBlobs": 0.753099262714386,
+        "FeretDiameter": 0.9576553702354431,
+        "MinorAxisLength": 0.9295951724052429,
+        "Extent": 0.9161480069160461,
+        "Area_over_PerimeterSquared": 0.9483041167259216,
+        "texture_entropy": 0.9066253304481506,
+        "texture_average_contrast": 0.8845385313034058,
+        "texture_average_gray_level": 0.8726850748062134
+      },
+      "median_train_std_ratio": 0.9066253304481506,
+      "single_concept_replacements": {
+        "Area": {
+          "macro_f1": 0.7854099347498721,
+          "corrected": 21,
+          "broken": 43
+        },
+        "Eccentricity": {
+          "macro_f1": 0.8015020327171342,
+          "corrected": 21,
+          "broken": 28
+        },
+        "Solidity": {
+          "macro_f1": 0.7685558705288068,
+          "corrected": 23,
+          "broken": 49
+        },
+        "numBlobs": {
+          "macro_f1": 0.7912770821036825,
+          "corrected": 13,
+          "broken": 23
+        },
+        "FeretDiameter": {
+          "macro_f1": 0.7967416668429467,
+          "corrected": 13,
+          "broken": 26
+        },
+        "MinorAxisLength": {
+          "macro_f1": 0.776134756173736,
+          "corrected": 22,
+          "broken": 43
+        },
+        "Extent": {
+          "macro_f1": 0.7887689279919959,
+          "corrected": 16,
+          "broken": 31
+        },
+        "Area_over_PerimeterSquared": {
+          "macro_f1": 0.7646333689359169,
+          "corrected": 11,
+          "broken": 37
+        },
+        "texture_entropy": {
+          "macro_f1": 0.7999907064012004,
+          "corrected": 13,
+          "broken": 14
+        },
+        "texture_average_contrast": {
+          "macro_f1": 0.7854546917028565,
+          "corrected": 20,
+          "broken": 35
+        },
+        "texture_average_gray_level": {
+          "macro_f1": 0.7944798161047972,
+          "corrected": 11,
+          "broken": 16
+        }
+      },
+      "residual_only_class_probe_macro_f1": 0.1048569210295441,
+      "ece_10_bins": 0.4544963524191857,
+      "images_with_any_ratio_outside_0_1": 172,
+      "clipped_macro_f1": 0.7981974080761698
+    }
+  },
+  "reserved_test_evaluated": false
+}

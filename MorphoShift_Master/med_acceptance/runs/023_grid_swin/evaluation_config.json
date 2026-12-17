@@ -1,0 +1,34 @@
+{
+  "source_sample_sha256": "b14f9b21c6b3930b659923d89beb7993be47901f25beadb9f92cf0bd1bba1e5e",
+  "measured_head_sha256": "f3b1134a96804b1261651869db360388630cb1e2b0561d48a39fccbe3f0ed04f",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "full_measured_head": "secondary sensitivity",
+  "matched_head": "400 rounds, 4000 source train",
+  "train_iqr": {
+    "Area": 1.4581258919486668,
+    "Eccentricity": 0.14089938374999988,
+    "Solidity": 0.23068206349999998,
+    "numBlobs": 0.4054651081081645,
+    "FeretDiameter": 1.0994743584878393,
+    "MinorAxisLength": 0.7643505471014542,
+    "Extent": 0.3243819135,
+    "Area_over_PerimeterSquared": 0.0374650335,
+    "texture_entropy": 0.519075,
+    "texture_average_contrast": 10.116250000000008,
+    "texture_average_gray_level": 22.33250000000001,
+    "mirror_asymmetry_over_span": 0.024934781389558278,
+    "half_turn_asymmetry_over_span": 0.030004384032021922,
+    "quarter_turn_asymmetry_over_span": 0.12470139691220433,
+    "gray_level_skew": 2.6064999999999996,
+    "estimated_biovolume": 2.183367054489583,
+    "grid_edge_density": 0.029952973912197433,
+    "grid_edge_alignment": 0.42334392680067695,
+    "grid_repetition_strength": 0.24940794406408073
+  },
+  "reserved_test_evaluated": false,
+  "da_flowcam_evaluated": false
+}

@@ -1,0 +1,426 @@
+{
+  "modes": {
+    "clean": {
+      "triggered": false,
+      "calibration_flag_rate": 0.0,
+      "scoring_flag_rate": 0.0,
+      "eligible_pseudo_classes": 6,
+      "scores": {
+        "raw": {
+          "macro_f1": 0.8561795674468595,
+          "accuracy": 0.9160462130937099,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9416666666666667,
+            "Centric_diatoms": 0.9421487603305785,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.5087719298245614,
+            "Chaetoceros_spp": 0.9160502958579881,
+            "Cryptophyceae": 0.9722607489597781,
+            "Haslea_silbo": 0.9767441860465116,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.875,
+            "Leptocylindrus_spp": 0.793418647166362,
+            "Proboscia_spp._Rhizosolenia_spp": 0.7555555555555555,
+            "Prorocentrum_redfieldii": 0.9772727272727273,
+            "Pyramimonas_spp": 0.9180327868852459,
+            "Scrippsiella_acuminata_like": 0.9330357142857143,
+            "Tenuicylindrus_belgicus": 0.9696969696969697,
+            "Thalassionema_spp": 0.9629955947136564,
+            "Thalassiosira_gravida": 1.0
+          },
+          "global_nmae": 0.26098335575132214,
+          "paired_f1_gain_vs_filter95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fixed_filter": {
+          "macro_f1": 0.8561795674468595,
+          "accuracy": 0.9160462130937099,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9416666666666667,
+            "Centric_diatoms": 0.9421487603305785,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.5087719298245614,
+            "Chaetoceros_spp": 0.9160502958579881,
+            "Cryptophyceae": 0.9722607489597781,
+            "Haslea_silbo": 0.9767441860465116,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.875,
+            "Leptocylindrus_spp": 0.793418647166362,
+            "Proboscia_spp._Rhizosolenia_spp": 0.7555555555555555,
+            "Prorocentrum_redfieldii": 0.9772727272727273,
+            "Pyramimonas_spp": 0.9180327868852459,
+            "Scrippsiella_acuminata_like": 0.9330357142857143,
+            "Tenuicylindrus_belgicus": 0.9696969696969697,
+            "Thalassionema_spp": 0.9629955947136564,
+            "Thalassiosira_gravida": 1.0
+          },
+          "global_nmae": 0.26098335575132214,
+          "paired_f1_gain_vs_filter95": [
+            0.0,
+            0.0
+          ]
+        },
+        "gated_alignment": {
+          "macro_f1": 0.8561795674468595,
+          "accuracy": 0.9160462130937099,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9416666666666667,
+            "Centric_diatoms": 0.9421487603305785,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.5087719298245614,
+            "Chaetoceros_spp": 0.9160502958579881,
+            "Cryptophyceae": 0.9722607489597781,
+            "Haslea_silbo": 0.9767441860465116,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.875,
+            "Leptocylindrus_spp": 0.793418647166362,
+            "Proboscia_spp._Rhizosolenia_spp": 0.7555555555555555,
+            "Prorocentrum_redfieldii": 0.9772727272727273,
+            "Pyramimonas_spp": 0.9180327868852459,
+            "Scrippsiella_acuminata_like": 0.9330357142857143,
+            "Tenuicylindrus_belgicus": 0.9696969696969697,
+            "Thalassionema_spp": 0.9629955947136564,
+            "Thalassiosira_gravida": 1.0
+          },
+          "global_nmae": 0.26098335575132214,
+          "paired_f1_gain_vs_filter95": [
+            0.0,
+            0.0
+          ]
+        },
+        "noise_trained": {
+          "macro_f1": 0.8650199003475496,
+          "accuracy": 0.9196405648267009,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9452380952380952,
+            "Centric_diatoms": 0.9421487603305785,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.5175438596491229,
+            "Chaetoceros_spp": 0.9086538461538461,
+            "Cryptophyceae": 0.9805825242718447,
+            "Haslea_silbo": 0.9767441860465116,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.921875,
+            "Leptocylindrus_spp": 0.8720292504570384,
+            "Proboscia_spp._Rhizosolenia_spp": 0.5722222222222222,
+            "Prorocentrum_redfieldii": 0.9772727272727273,
+            "Pyramimonas_spp": 0.9407313997477932,
+            "Scrippsiella_acuminata_like": 0.9375,
+            "Tenuicylindrus_belgicus": 0.9575757575757575,
+            "Thalassionema_spp": 0.9700440528634361,
+            "Thalassiosira_gravida": 1.0
+          },
+          "global_nmae": 0.26244365042733037,
+          "paired_f1_gain_vs_filter95": [
+            -0.01248818889298102,
+            0.03504054396552282
+          ]
+        },
+        "gated_noise_trained": {
+          "macro_f1": 0.8561795674468595,
+          "accuracy": 0.9160462130937099,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9416666666666667,
+            "Centric_diatoms": 0.9421487603305785,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.5087719298245614,
+            "Chaetoceros_spp": 0.9160502958579881,
+            "Cryptophyceae": 0.9722607489597781,
+            "Haslea_silbo": 0.9767441860465116,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.875,
+            "Leptocylindrus_spp": 0.793418647166362,
+            "Proboscia_spp._Rhizosolenia_spp": 0.7555555555555555,
+            "Prorocentrum_redfieldii": 0.9772727272727273,
+            "Pyramimonas_spp": 0.9180327868852459,
+            "Scrippsiella_acuminata_like": 0.9330357142857143,
+            "Tenuicylindrus_belgicus": 0.9696969696969697,
+            "Thalassionema_spp": 0.9629955947136564,
+            "Thalassiosira_gravida": 1.0
+          },
+          "global_nmae": 0.26098335575132214,
+          "paired_f1_gain_vs_filter95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "noise03": {
+      "triggered": true,
+      "calibration_flag_rate": 1.0,
+      "scoring_flag_rate": 1.0,
+      "eligible_pseudo_classes": 6,
+      "scores": {
+        "raw": {
+          "macro_f1": 0.7714888632216941,
+          "accuracy": 0.8359435173299101,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9595238095238096,
+            "Centric_diatoms": 0.6363636363636364,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.23684210526315788,
+            "Chaetoceros_spp": 0.9574704142011834,
+            "Cryptophyceae": 0.7697642163661581,
+            "Haslea_silbo": 0.7093023255813954,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.59375,
+            "Leptocylindrus_spp": 0.753199268738574,
+            "Proboscia_spp._Rhizosolenia_spp": 0.6055555555555555,
+            "Prorocentrum_redfieldii": 0.8409090909090909,
+            "Pyramimonas_spp": 0.9394703656998739,
+            "Scrippsiella_acuminata_like": 0.9419642857142857,
+            "Tenuicylindrus_belgicus": 0.8787878787878788,
+            "Thalassionema_spp": 0.573568281938326,
+            "Thalassiosira_gravida": 0.9423076923076923
+          },
+          "global_nmae": 0.3132932111613236,
+          "paired_f1_gain_vs_filter95": [
+            -0.042853276478724986,
+            -0.013028327247812395
+          ]
+        },
+        "fixed_filter": {
+          "macro_f1": 0.799366109736009,
+          "accuracy": 0.8670089858793325,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9678571428571429,
+            "Centric_diatoms": 0.48760330578512395,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.2894736842105263,
+            "Chaetoceros_spp": 0.9500739644970414,
+            "Cryptophyceae": 0.7503467406380028,
+            "Haslea_silbo": 0.872093023255814,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.734375,
+            "Leptocylindrus_spp": 0.8171846435100548,
+            "Proboscia_spp._Rhizosolenia_spp": 0.6166666666666667,
+            "Prorocentrum_redfieldii": 0.8409090909090909,
+            "Pyramimonas_spp": 0.9646910466582598,
+            "Scrippsiella_acuminata_like": 0.8973214285714286,
+            "Tenuicylindrus_belgicus": 0.9454545454545454,
+            "Thalassionema_spp": 0.7497797356828194,
+            "Thalassiosira_gravida": 0.9423076923076923
+          },
+          "global_nmae": 0.3132932111613236,
+          "paired_f1_gain_vs_filter95": [
+            0.0,
+            0.0
+          ]
+        },
+        "gated_alignment": {
+          "macro_f1": 0.7933301749829297,
+          "accuracy": 0.862002567394095,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9154761904761904,
+            "Centric_diatoms": 0.6776859504132231,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.41228070175438597,
+            "Chaetoceros_spp": 0.9452662721893491,
+            "Cryptophyceae": 0.7350901525658807,
+            "Haslea_silbo": 0.9418604651162791,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.78125,
+            "Leptocylindrus_spp": 0.7568555758683729,
+            "Proboscia_spp._Rhizosolenia_spp": 0.7166666666666667,
+            "Prorocentrum_redfieldii": 0.9772727272727273,
+            "Pyramimonas_spp": 0.8474148802017655,
+            "Scrippsiella_acuminata_like": 0.8125,
+            "Tenuicylindrus_belgicus": 0.9212121212121213,
+            "Thalassionema_spp": 0.8440528634361234,
+            "Thalassiosira_gravida": 0.9615384615384616
+          },
+          "global_nmae": 0.3070167128601707,
+          "paired_f1_gain_vs_filter95": [
+            -0.04326840937475107,
+            0.030305286110739814
+          ]
+        },
+        "noise_trained": {
+          "macro_f1": 0.8301013876947142,
+          "accuracy": 0.8822849807445443,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9428571428571428,
+            "Centric_diatoms": 0.7768595041322314,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.5614035087719298,
+            "Chaetoceros_spp": 0.9167899408284024,
+            "Cryptophyceae": 0.8099861303744799,
+            "Haslea_silbo": 0.9651162790697675,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.8125,
+            "Leptocylindrus_spp": 0.8354661791590493,
+            "Proboscia_spp._Rhizosolenia_spp": 0.5222222222222223,
+            "Prorocentrum_redfieldii": 0.9772727272727273,
+            "Pyramimonas_spp": 0.9180327868852459,
+            "Scrippsiella_acuminata_like": 0.9196428571428571,
+            "Tenuicylindrus_belgicus": 0.8727272727272727,
+            "Thalassionema_spp": 0.8828193832599119,
+            "Thalassiosira_gravida": 0.9807692307692307
+          },
+          "global_nmae": 0.2658485285573416,
+          "paired_f1_gain_vs_filter95": [
+            -0.013930707174323681,
+            0.062297761893091996
+          ]
+        },
+        "gated_noise_trained": {
+          "macro_f1": 0.8301013876947142,
+          "accuracy": 0.8822849807445443,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9428571428571428,
+            "Centric_diatoms": 0.7768595041322314,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.5614035087719298,
+            "Chaetoceros_spp": 0.9167899408284024,
+            "Cryptophyceae": 0.8099861303744799,
+            "Haslea_silbo": 0.9651162790697675,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.8125,
+            "Leptocylindrus_spp": 0.8354661791590493,
+            "Proboscia_spp._Rhizosolenia_spp": 0.5222222222222223,
+            "Prorocentrum_redfieldii": 0.9772727272727273,
+            "Pyramimonas_spp": 0.9180327868852459,
+            "Scrippsiella_acuminata_like": 0.9196428571428571,
+            "Tenuicylindrus_belgicus": 0.8727272727272727,
+            "Thalassionema_spp": 0.8828193832599119,
+            "Thalassiosira_gravida": 0.9807692307692307
+          },
+          "global_nmae": 0.2658485285573416,
+          "paired_f1_gain_vs_filter95": [
+            -0.013930707174323681,
+            0.062297761893091996
+          ]
+        }
+      }
+    },
+    "contrast_blur": {
+      "triggered": false,
+      "calibration_flag_rate": 0.0,
+      "scoring_flag_rate": 0.0,
+      "eligible_pseudo_classes": 6,
+      "scores": {
+        "raw": {
+          "macro_f1": 0.8394394012440726,
+          "accuracy": 0.9060333761232349,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9428571428571428,
+            "Centric_diatoms": 0.9669421487603306,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.5263157894736842,
+            "Chaetoceros_spp": 0.9286242603550295,
+            "Cryptophyceae": 0.9361997226074896,
+            "Haslea_silbo": 0.9534883720930233,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.90625,
+            "Leptocylindrus_spp": 0.7184643510054844,
+            "Proboscia_spp._Rhizosolenia_spp": 0.7944444444444444,
+            "Prorocentrum_redfieldii": 0.9772727272727273,
+            "Pyramimonas_spp": 0.8398486759142497,
+            "Scrippsiella_acuminata_like": 0.9241071428571429,
+            "Tenuicylindrus_belgicus": 0.9454545454545454,
+            "Thalassionema_spp": 0.973568281938326,
+            "Thalassiosira_gravida": 0.9615384615384616
+          },
+          "global_nmae": 0.2732156019222777,
+          "paired_f1_gain_vs_filter95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fixed_filter": {
+          "macro_f1": 0.8394394012440726,
+          "accuracy": 0.9060333761232349,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9428571428571428,
+            "Centric_diatoms": 0.9669421487603306,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.5263157894736842,
+            "Chaetoceros_spp": 0.9286242603550295,
+            "Cryptophyceae": 0.9361997226074896,
+            "Haslea_silbo": 0.9534883720930233,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.90625,
+            "Leptocylindrus_spp": 0.7184643510054844,
+            "Proboscia_spp._Rhizosolenia_spp": 0.7944444444444444,
+            "Prorocentrum_redfieldii": 0.9772727272727273,
+            "Pyramimonas_spp": 0.8398486759142497,
+            "Scrippsiella_acuminata_like": 0.9241071428571429,
+            "Tenuicylindrus_belgicus": 0.9454545454545454,
+            "Thalassionema_spp": 0.973568281938326,
+            "Thalassiosira_gravida": 0.9615384615384616
+          },
+          "global_nmae": 0.2732156019222777,
+          "paired_f1_gain_vs_filter95": [
+            0.0,
+            0.0
+          ]
+        },
+        "gated_alignment": {
+          "macro_f1": 0.8394394012440726,
+          "accuracy": 0.9060333761232349,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9428571428571428,
+            "Centric_diatoms": 0.9669421487603306,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.5263157894736842,
+            "Chaetoceros_spp": 0.9286242603550295,
+            "Cryptophyceae": 0.9361997226074896,
+            "Haslea_silbo": 0.9534883720930233,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.90625,
+            "Leptocylindrus_spp": 0.7184643510054844,
+            "Proboscia_spp._Rhizosolenia_spp": 0.7944444444444444,
+            "Prorocentrum_redfieldii": 0.9772727272727273,
+            "Pyramimonas_spp": 0.8398486759142497,
+            "Scrippsiella_acuminata_like": 0.9241071428571429,
+            "Tenuicylindrus_belgicus": 0.9454545454545454,
+            "Thalassionema_spp": 0.973568281938326,
+            "Thalassiosira_gravida": 0.9615384615384616
+          },
+          "global_nmae": 0.2732156019222777,
+          "paired_f1_gain_vs_filter95": [
+            0.0,
+            0.0
+          ]
+        },
+        "noise_trained": {
+          "macro_f1": 0.846774678010119,
+          "accuracy": 0.9145057766367137,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9547619047619048,
+            "Centric_diatoms": 0.9173553719008265,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.4473684210526316,
+            "Chaetoceros_spp": 0.9271449704142012,
+            "Cryptophyceae": 0.9223300970873787,
+            "Haslea_silbo": 0.9534883720930233,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.90625,
+            "Leptocylindrus_spp": 0.8171846435100548,
+            "Proboscia_spp._Rhizosolenia_spp": 0.5833333333333334,
+            "Prorocentrum_redfieldii": 0.9772727272727273,
+            "Pyramimonas_spp": 0.9319041614123581,
+            "Scrippsiella_acuminata_like": 0.9196428571428571,
+            "Tenuicylindrus_belgicus": 0.9454545454545454,
+            "Thalassionema_spp": 0.973568281938326,
+            "Thalassiosira_gravida": 0.9038461538461539
+          },
+          "global_nmae": 0.2746793091873605,
+          "paired_f1_gain_vs_filter95": [
+            -0.01726188259373559,
+            0.02586809262509586
+          ]
+        },
+        "gated_noise_trained": {
+          "macro_f1": 0.8394394012440726,
+          "accuracy": 0.9060333761232349,
+          "per_class_recall": {
+            "Asterionellopsis_cf._glacialis": 0.9428571428571428,
+            "Centric_diatoms": 0.9669421487603306,
+            "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.5263157894736842,
+            "Chaetoceros_spp": 0.9286242603550295,
+            "Cryptophyceae": 0.9361997226074896,
+            "Haslea_silbo": 0.9534883720930233,
+            "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.90625,
+            "Leptocylindrus_spp": 0.7184643510054844,
+            "Proboscia_spp._Rhizosolenia_spp": 0.7944444444444444,
+            "Prorocentrum_redfieldii": 0.9772727272727273,
+            "Pyramimonas_spp": 0.8398486759142497,
+            "Scrippsiella_acuminata_like": 0.9241071428571429,
+            "Tenuicylindrus_belgicus": 0.9454545454545454,
+            "Thalassionema_spp": 0.973568281938326,
+            "Thalassiosira_gravida": 0.9615384615384616
+          },
+          "global_nmae": 0.2732156019222777,
+          "paired_f1_gain_vs_filter95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "passed": {
+    "gated_alignment": false,
+    "noise_trained": true,
+    "gated_noise_trained": true
+  },
+  "development_scored": false,
+  "reserved_test_evaluated": false,
+  "da_flowcam_evaluated": false
+}

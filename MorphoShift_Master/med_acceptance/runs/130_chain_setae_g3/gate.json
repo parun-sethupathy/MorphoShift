@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-12",
+  "checked_by": "desktop session, by eye on panel.png, before any measurement of the pool and before any fit",
+  "path_failures_of_30": 2,
+  "setae_failures_of_30": 8,
+  "threshold_per_family": 10,
+  "families_kept": ["path", "curvature", "setae"],
+  "note": "The medial path follows the chain or colony in 28 of 30 crops; the two wanderings are compact Chaetoceros spp. crops where it cuts across a blob. Setae: faint setae of short Chaetoceros spp. chains are missed in 7 of 10 crops (setae_n 0 although thin lines are visible); one C. curvisetus crop with separated cells marks fragments near the cells. Spines of Asterionellopsis and setae of C. curvisetus are found. 8 of 30 is under the threshold of 10, so all three families are kept; the low sensitivity to faint setae is a stated weakness."
+}

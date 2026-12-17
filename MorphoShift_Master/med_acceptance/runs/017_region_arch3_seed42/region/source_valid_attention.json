@@ -1,0 +1,42 @@
+{
+  "concepts": [
+    "Area",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "FeretDiameter",
+    "MinorAxisLength",
+    "Extent",
+    "Area_over_PerimeterSquared",
+    "texture_entropy",
+    "texture_average_contrast",
+    "texture_average_gray_level"
+  ],
+  "mean_weight_first_high_contrast_region": [
+    0.5121437907218933,
+    0.5325438380241394,
+    0.4983651638031006,
+    0.499248743057251,
+    0.5181177854537964,
+    0.5144258737564087,
+    0.5082052946090698,
+    0.5078334212303162,
+    0.5428089499473572,
+    0.5365473628044128,
+    0.52565598487854
+  ],
+  "mean_weight_second_region": [
+    0.4878562092781067,
+    0.46745601296424866,
+    0.5016347765922546,
+    0.500751256942749,
+    0.4818820357322693,
+    0.48557427525520325,
+    0.4917946755886078,
+    0.4921664595603943,
+    0.4571911096572876,
+    0.4634525775909424,
+    0.47434404492378235
+  ],
+  "note": "attention weights are descriptive; they do not prove causal explanation"
+}

@@ -1,0 +1,27 @@
+{
+  "source_validation": {
+    "flat": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8353576691548857,
+      "corrected": 267,
+      "broken": 384,
+      "replacement_net": -117,
+      "specific_chaetoceros_recall": 0.4473684210526316
+    },
+    "grouped": {
+      "predicted_macro_f1": 0.8382577260553408,
+      "measured_macro_f1": 0.8303039117322625,
+      "corrected": 301,
+      "broken": 386,
+      "replacement_net": -85,
+      "specific_chaetoceros_recall": 0.42105263157894735
+    }
+  },
+  "qualified": false,
+  "labels": [
+    "Chaetoceros_spp",
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus"
+  ],
+  "criteria": "macro-F1 gain >=.005, subgroup recall gain >=.03, replacement net no worse",
+  "rationale": "specific subgroup was weakest in exploratory development; selection uses held-out source days"
+}

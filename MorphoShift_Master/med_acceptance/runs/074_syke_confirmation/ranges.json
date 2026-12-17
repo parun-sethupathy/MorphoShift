@@ -1,0 +1,29 @@
+[
+  {
+    "group": "Chaetoceros_spp",
+    "start": 802219320,
+    "stop": 823198087,
+    "file": "part_0.bin",
+    "members": 1687
+  },
+  {
+    "group": "Pyramimonas_spp",
+    "start": 1451043447,
+    "stop": 1452039632,
+    "file": "part_1.bin",
+    "members": 392
+  },
+  {
+    "group": "Thalassionema_spp",
+    "start": 1528248428,
+    "stop": 1528325304,
+    "file": "part_2.bin",
+    "members": 2
+  },
+  {
+    "group": "directory",
+    "start": 1565192947,
+    "stop": 1577775859,
+    "file": "directory.bin"
+  }
+]

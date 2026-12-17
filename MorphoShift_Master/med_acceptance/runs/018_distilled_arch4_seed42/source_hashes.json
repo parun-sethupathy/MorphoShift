@@ -1,0 +1,7 @@
+{
+  "distilled_arch4.py": "8fdb3c383e9d9f034aaa2963dadec91c4e999fad4a7bb5918f13b8e117cbfef3",
+  "analyze_distilled_arch4.py": "20e7f706c39453d2621d84e0aec5921ff8f50a86dfbcc6a3805ca1ac0756e672",
+  "spatial_arch1.py": "5b0de50fbc25907359001ead47e0503e474cc14c15ff02b768d75476c074660c",
+  "tests\\test_distilled_arch4.py": "a75cb1ab4eee94363595ff19ecf4c66dc711d71223b9e522d965b06a86b7b57a",
+  "runs\\018_distilled_arch4_seed42\\environment.txt": "c7b9d5152eae7e60ba8d8def6d61110a2e00dae23d4559e2071b8edbdec3fbce"
+}

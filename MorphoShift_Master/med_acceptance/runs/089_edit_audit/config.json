@@ -1,0 +1,35 @@
+{
+  "code_sha256": "8ed25f9a546a8742f71d9cb9048aa55118f587cff96085c0fdcb32a5932545bb",
+  "inputs": {
+    "044_noise_robustness/matched_ebm.joblib": "c475233e23ccb7638680764b13cc1d95d11f69d8900dec98b4587177b457e646",
+    "086_brightness_filter/no_gray_ebm.joblib": "a3db0835366829f9dad1df67afbb563c644cf734504f430a8aed4a8263a7f9e5",
+    "086_brightness_filter/config.json": "aa55e02979a01bde95c556a32747748d915bb052128770bf2a8171f8b3931dfa",
+    "086_brightness_filter/verification.json": "6664f114a745e745467d4ebfd9ada5826c6803b1049c3092ca3d88ed91e5a24c",
+    "086_brightness_filter/clean_predictions.csv": "4e315a99cfe7af0f4b136a75157463020673ce6948f367fe1d0e6984359b7ccf",
+    "086_brightness_filter/noise03_predictions.csv": "03d9418bd6b6b3be911665abb367d2bc074d40265baadbb87a0861ef38cc61f3",
+    "086_brightness_filter/defocus_predictions.csv": "0dff58515657517f09a0a0cd2f863cdbe6f5c633a9064face17637cf7cc00756",
+    "086_brightness_filter/motion_predictions.csv": "5cc7cae21ff6da63886c657491752a52f51f804ba361e3d9fe839d67527ee1cf"
+  },
+  "groups": {
+    "eccentricity": [
+      "Eccentricity"
+    ],
+    "ellipse_pair": [
+      "Eccentricity",
+      "MinorAxisLength"
+    ],
+    "texture_entropy": [
+      "texture_entropy"
+    ],
+    "contour_pair": [
+      "mirror_asymmetry_over_span",
+      "half_turn_asymmetry_over_span"
+    ],
+    "repetition": [
+      "grid_repetition_strength"
+    ]
+  },
+  "fit": 16852,
+  "score": 7790,
+  "sealed_tests_accessed": false
+}

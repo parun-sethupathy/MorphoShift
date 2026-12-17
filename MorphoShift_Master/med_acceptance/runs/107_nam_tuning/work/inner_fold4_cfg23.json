@@ -1,0 +1,34 @@
+{
+ "outer_fold": 4,
+ "config": 23,
+ "params": {
+  "width": 32,
+  "depth": 3,
+  "dropout": 0.1,
+  "term_dropout": 0.0,
+  "weight_decay": 0.01,
+  "lr": 0.001,
+  "penalty": 0.001,
+  "batch": 512,
+  "smoothing": 0.0,
+  "pairs": 10,
+  "jitter": 0.0,
+  "epochs": 100
+ },
+ "inner_f1": [
+  87.37879077444936,
+  86.98035252682087,
+  89.76703848043557
+ ],
+ "mean_inner_f1": 88.04206059390192,
+ "epochs": [
+  44,
+  23,
+  40
+ ],
+ "seconds": [
+  25.0,
+  19.9,
+  24.1
+ ]
+}

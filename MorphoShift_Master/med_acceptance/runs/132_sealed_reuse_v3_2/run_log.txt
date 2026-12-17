@@ -1,0 +1,26 @@
+08:12:34 hashes: 104 frozen files checked, 0 mismatches []
+08:13:56 features chunk 1/22  13.4 crops/s, about 13 min left
+08:14:20 features chunk 2/22  16.4 crops/s, about 10 min left
+08:14:49 features chunk 3/22  16.8 crops/s, about 10 min left
+08:15:11 features chunk 4/22  18.1 crops/s, about 8 min left
+08:15:42 features chunk 5/22  17.8 crops/s, about 8 min left
+08:16:11 features chunk 6/22  17.8 crops/s, about 8 min left
+08:16:36 features chunk 7/22  18.1 crops/s, about 7 min left
+08:17:09 features chunk 8/22  17.7 crops/s, about 7 min left
+08:17:46 features chunk 9/22  17.2 crops/s, about 6 min left
+08:18:42 features chunk 10/22  15.8 crops/s, about 6 min left
+08:19:30 features chunk 11/22  15.1 crops/s, about 6 min left
+08:20:14 features chunk 12/22  14.8 crops/s, about 6 min left
+08:20:52 features chunk 13/22  14.6 crops/s, about 5 min left
+08:21:22 features chunk 14/22  14.8 crops/s, about 5 min left
+08:21:57 features chunk 15/22  14.8 crops/s, about 4 min left
+08:22:25 features chunk 16/22  15.0 crops/s, about 3 min left
+08:22:54 features chunk 17/22  15.1 crops/s, about 3 min left
+08:23:21 features chunk 18/22  15.3 crops/s, about 2 min left
+08:23:46 features chunk 19/22  15.5 crops/s, about 2 min left
+08:24:30 features chunk 20/22  15.2 crops/s, about 1 min left
+08:25:51 features chunk 21/22  14.3 crops/s, about 1 min left
+08:26:48 features chunk 22/22  13.9 crops/s, about 0 min left
+08:26:48 features done in 810s
+08:27:16 check1 {'crops': 11223, 'failed': 0, 'img092_agreement': 0.99964, 'x_compared': 11223, 'x_max_abs_diff': 0.03125, 'passed': True}
+08:27:36 scored {'V3_2': 90.65, 'V3': 90.08, 'IMG092_A6': 95.7, 'LIB_R4_v2': 87.79, 'LIB_R4': 87.45, 'IMG090': 94.05, 'IMG092': 94.64, 'REF044': 83.42}

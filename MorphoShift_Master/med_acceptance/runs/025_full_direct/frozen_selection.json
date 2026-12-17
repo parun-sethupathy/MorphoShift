@@ -1,0 +1,38 @@
+{
+  "winner": "mlp_dims",
+  "source_validation_nmae": {
+    "mlp": [
+      0.29814012533273576,
+      0.29374849412354676,
+      0.28895477218776655
+    ],
+    "mlp_dims": [
+      0.2999870427935139,
+      0.29021117518139566,
+      0.2901825672659084
+    ],
+    "linear_dims": [
+      0.33080735379538095,
+      0.3324607754816803,
+      0.32817929352866304
+    ]
+  },
+  "held_out_station_days": [
+    "LTER-MC|20221124",
+    "LTER-MC|20230207",
+    "LTER-MC|20230623",
+    "LTER-MC|20231212",
+    "LTER-MC|20240227",
+    "LTER-MC|20240308",
+    "LTER-MC|20240506",
+    "LTER-MC|20240614",
+    "Sarno river|20240205"
+  ],
+  "n_inner": 19595,
+  "n_valid": 7790,
+  "feature_cache_sha256": "179d241c186097a4ae97df2f85efe09fbd8fd011e481532a63123c94db260949",
+  "feature_index_sha256": "6fdd8ccdeabb61b0a2d731b9b63e7bee6f4e63aa998b889612256818698cfaf5",
+  "head_sha256": "f3b1134a96804b1261651869db360388630cb1e2b0561d48a39fccbe3f0ed04f",
+  "split_sha256": "cee2fa301502a8a16815a19f0e1f8afd04064cb20642797c920afd6131700161",
+  "source_rows": 27385
+}

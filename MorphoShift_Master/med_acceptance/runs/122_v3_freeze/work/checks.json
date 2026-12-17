@@ -1,0 +1,71 @@
+{
+ "n_rows": 36983,
+ "n_days": 55,
+ "estimator": {
+  "seeds": [
+   42,
+   43,
+   44
+  ],
+  "device": "cuda",
+  "reload_max_abs_diff": 0.0
+ },
+ "model_shape": {
+  "n_terms": 60,
+  "n_pairs": 10,
+  "pairs": [
+   "MinorAxisLength & texture_entropy",
+   "MinorAxisLength & grid_edge_alignment",
+   "MinorAxisLength & efd_entropy",
+   "texture_entropy & skel_len_rel",
+   "mirror_asymmetry_over_span & skel_branch_pts",
+   "grid_edge_density & grid_repetition_strength",
+   "grid_edge_density & skel_len_rel",
+   "grid_edge_alignment & grid_repetition_strength",
+   "grid_repetition_strength & efd_h4",
+   "grid_repetition_strength & efd_h6"
+  ],
+  "pairs_allowed": true,
+  "declared_curves_present": 10,
+  "declared_curves_non_monotonic": 0,
+  "check_binning_passed": true,
+  "seconds": 856.9978356361389
+ },
+ "offsets": {
+  "values": {
+   "Asterionellopsis_cf._glacialis": -1.2,
+   "Centric_diatoms": 1.3,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": -1.4,
+   "Chaetoceros_spp": 0.1,
+   "Cryptophyceae": -1.2,
+   "Haslea_silbo": 0.9,
+   "Hemiaulus_hauckii_Hemiaulus_sinensis": -1.4,
+   "Leptocylindrus_spp": 0.0,
+   "Proboscia_spp._Rhizosolenia_spp": -0.1,
+   "Prorocentrum_redfieldii": -1.4,
+   "Pyramimonas_spp": 0.0,
+   "Scrippsiella_acuminata_like": -0.9,
+   "Tenuicylindrus_belgicus": -1.1,
+   "Thalassionema_spp": -0.7,
+   "Thalassiosira_gravida": -0.8
+  },
+  "oof_macro_f1_before": 93.1214197834053,
+  "oof_macro_f1_after_in_sample_for_offsets": 94.29456680844841
+ },
+ "image_head": {
+  "rows_fitted": 41983,
+  "aug_views": 5000,
+  "iterations": 121
+ },
+ "in_sample_sanity_only": {
+  "cross_fitted_estimates": {
+   "macro_f1": 96.27169961059808,
+   "macro_f1_without_offsets": 95.30134959467405
+  },
+  "final_estimator": {
+   "macro_f1": 96.47637581281522,
+   "macro_f1_without_offsets": 95.64641065655228
+  },
+  "image_head_macro_f1": 98.99083426569925
+ }
+}

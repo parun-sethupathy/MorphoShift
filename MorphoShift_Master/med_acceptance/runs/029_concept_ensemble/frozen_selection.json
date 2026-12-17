@@ -1,0 +1,26 @@
+{
+  "ensemble_qualified": true,
+  "enabled_specialists": [
+    "Eccentricity"
+  ],
+  "single_seed_source_nmae": [
+    0.2653797043653085,
+    0.2670955267913179,
+    0.2635890318435356
+  ],
+  "ensemble_source_nmae": 0.2571554951074111,
+  "specialist_source_nmae": {
+    "half_turn_asymmetry_over_span": 0.37672641454683664,
+    "Eccentricity": 0.3441260079188794
+  },
+  "ensemble_per_focus_source_nmae": {
+    "half_turn_asymmetry_over_span": 0.3778204974979907,
+    "Eccentricity": 0.36327497696108274
+  },
+  "focus_reason": "exploratory development replacement audit; selection on source only",
+  "choice_thresholds": {
+    "ensemble_relative": 0.03,
+    "specialist_relative": 0.05,
+    "seed_wins": 2
+  }
+}

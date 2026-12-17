@@ -1,0 +1,46 @@
+{
+  "station_day_groups": 12,
+  "bootstrap_resamples": 2000,
+  "comparisons": {
+    "region_minus_global": {
+      "macro_f1_difference": -0.0028108444732786175,
+      "macro_f1_95_interval": [
+        -0.02076928490060152,
+        0.014586694358353695
+      ],
+      "fraction_bootstraps_first_better": 0.327,
+      "normalized_concept_error_difference": 0.0018746554851531982,
+      "normalized_error_95_interval": [
+        0.00013080909848213197,
+        0.004137583076953885
+      ]
+    },
+    "region_minus_ridge": {
+      "macro_f1_difference": 0.011998022680766107,
+      "macro_f1_95_interval": [
+        -0.0031597338624846207,
+        0.029097207316730097
+      ],
+      "fraction_bootstraps_first_better": 0.948,
+      "normalized_concept_error_difference": -0.0015361309051513672,
+      "normalized_error_95_interval": [
+        -0.003074820339679718,
+        9.243190288543677e-06
+      ]
+    },
+    "region_minus_mlp": {
+      "macro_f1_difference": -0.0159848460289318,
+      "macro_f1_95_interval": [
+        -0.04008942357193712,
+        0.011546736391351372
+      ],
+      "fraction_bootstraps_first_better": 0.0855,
+      "normalized_concept_error_difference": 0.028080850839614868,
+      "normalized_error_95_interval": [
+        0.022051307559013366,
+        0.03315341174602508
+      ]
+    }
+  },
+  "reserved_test_evaluated": false
+}

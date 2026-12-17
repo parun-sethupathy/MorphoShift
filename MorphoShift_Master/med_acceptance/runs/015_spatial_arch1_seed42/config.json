@@ -1,0 +1,34 @@
+{
+  "architecture": "frozen Swin-T 14x14; local concept attention versus parameter-matched shared and pooled controls",
+  "bounded_pilot_due_failed_11_concept_oracle_gate": true,
+  "seed": 42,
+  "concepts": [
+    "Area",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "FeretDiameter",
+    "MinorAxisLength",
+    "Extent",
+    "Area_over_PerimeterSquared",
+    "texture_entropy",
+    "texture_average_contrast",
+    "texture_average_gray_level"
+  ],
+  "split_sha256": "cee2fa301502a8a16815a19f0e1f8afd04064cb20642797c920afd6131700161",
+  "sample_sha256": "b14f9b21c6b3930b659923d89beb7993be47901f25beadb9f92cf0bd1bba1e5e",
+  "counts": {
+    "source_train": 4000,
+    "source_valid": 1000,
+    "development": 1000
+  },
+  "source_days": {
+    "development": 12,
+    "source_train": 30,
+    "source_valid": 9
+  },
+  "max_epochs": 30,
+  "patience": 7,
+  "head_train_input": "measured concepts only",
+  "reserved_test_evaluated": false
+}

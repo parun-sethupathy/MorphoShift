@@ -1,0 +1,12 @@
+{
+  "model": "pvt_v2_b5.in1k",
+  "block": 2,
+  "checkpoint": {
+    "sha256": "070ea6f6e2b9c06fa8dc9ba943c04d5fb74df01f2cb328d95ae65c94c304176b",
+    "size": 327931912,
+    "url": "https://huggingface.co/timm/pvt_v2_b5.in1k/resolve/448b9d190e9895233a5da3d5dd3b50b9c0aaaea5/model.safetensors",
+    "revision": "448b9d190e9895233a5da3d5dd3b50b9c0aaaea5"
+  },
+  "torch": "2.8.0+cu128",
+  "timm": "1.0.31"
+}

@@ -1,0 +1,46 @@
+{
+  "Area": [
+    "a microscope image of a large plankton particle filling its crop",
+    "a microscope image of a tiny plankton particle"
+  ],
+  "Eccentricity": [
+    "an elongated plankton particle in a microscope image",
+    "a round plankton particle in a microscope image"
+  ],
+  "Solidity": [
+    "a solid compact plankton silhouette",
+    "a concave irregular plankton silhouette"
+  ],
+  "numBlobs": [
+    "several disconnected plankton pieces in a microscope crop",
+    "one connected plankton particle in a microscope crop"
+  ],
+  "FeretDiameter": [
+    "a plankton particle with a long overall span",
+    "a plankton particle with a short overall span"
+  ],
+  "MinorAxisLength": [
+    "a wide thick plankton particle",
+    "a thin narrow plankton particle"
+  ],
+  "Extent": [
+    "a plankton particle filling most of its bounding box",
+    "a plankton particle occupying little of its bounding box"
+  ],
+  "Area_over_PerimeterSquared": [
+    "a plankton particle with a smooth compact outline",
+    "a plankton particle with a jagged branched outline"
+  ],
+  "texture_entropy": [
+    "a plankton particle with varied internal texture",
+    "a plankton particle with uniform internal texture"
+  ],
+  "texture_average_contrast": [
+    "a plankton particle with strong dark and light contrast",
+    "a plankton particle with low internal contrast"
+  ],
+  "texture_average_gray_level": [
+    "a bright plankton particle in a microscope image",
+    "a dark plankton particle in a microscope image"
+  ]
+}

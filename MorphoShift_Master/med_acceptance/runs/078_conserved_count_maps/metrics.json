@@ -1,0 +1,93 @@
+{
+  "by_genus": {
+    "chaetoceros": {
+      "errors": {
+        "uniform_mae": 0.22035276106738858,
+        "uniform_occupied_mae": 1.2059071709564657,
+        "total_grid_mae": 0.16931359094285353,
+        "total_grid_occupied_mae": 1.0047994905158257,
+        "box_grid_mae": 0.0808910428448627,
+        "box_grid_occupied_mae": 0.6012695443170905
+      },
+      "box_gain_vs_total_95": {
+        "mae": [
+          0.08436646045624689,
+          0.0920357817553227
+        ],
+        "occupied_mae": [
+          0.39007099622912733,
+          0.41829812913405523
+        ]
+      }
+    },
+    "pseudo-nitzschia": {
+      "errors": {
+        "uniform_mae": 0.11761915232979592,
+        "uniform_occupied_mae": 0.9259292218655782,
+        "total_grid_mae": 0.10082308342415107,
+        "total_grid_occupied_mae": 0.7653792861753513,
+        "box_grid_mae": 0.042827733292182986,
+        "box_grid_occupied_mae": 0.2751024877753082
+      },
+      "box_gain_vs_total_95": {
+        "mae": [
+          0.0555684611293395,
+          0.05999027046127425
+        ],
+        "occupied_mae": [
+          0.4695948217897262,
+          0.5048955702452789
+        ]
+      }
+    },
+    "skeletonema": {
+      "errors": {
+        "uniform_mae": 0.1780422278019159,
+        "uniform_occupied_mae": 1.1245016132195425,
+        "total_grid_mae": 0.12205232273858631,
+        "total_grid_occupied_mae": 0.8585737037898141,
+        "box_grid_mae": 0.05725528804327297,
+        "box_grid_occupied_mae": 0.5059747337651236
+      },
+      "box_gain_vs_total_95": {
+        "mae": [
+          0.049889537334282315,
+          0.07652310240646874
+        ],
+        "occupied_mae": [
+          0.3384520998654869,
+          0.36960957199226757
+        ]
+      }
+    },
+    "thalassiosira": {
+      "errors": {
+        "uniform_mae": 0.243232905284798,
+        "uniform_occupied_mae": 1.0220560472662519,
+        "total_grid_mae": 0.16120398601793784,
+        "total_grid_occupied_mae": 0.6707986760427103,
+        "box_grid_mae": 0.07495219152244524,
+        "box_grid_occupied_mae": 0.36429679468431175
+      },
+      "box_gain_vs_total_95": {
+        "mae": [
+          0.08228323463664461,
+          0.08982497975618492
+        ],
+        "occupied_mae": [
+          0.29607039429199306,
+          0.3176280046887747
+        ]
+      }
+    }
+  },
+  "mean": {
+    "uniform_mae": 0.1898117616209746,
+    "uniform_occupied_mae": 1.0695985133269597,
+    "total_grid_mae": 0.13834824578088217,
+    "total_grid_occupied_mae": 0.8248877891309253,
+    "box_grid_mae": 0.06398156392569097,
+    "box_grid_occupied_mae": 0.43666089013545856
+  },
+  "passes": true
+}

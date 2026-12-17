@@ -1,0 +1,63 @@
+{
+ "seed": 44,
+ "outer_field": "proba_base",
+ "folds": [
+  {
+   "fold": 0,
+   "pred_differences": 0,
+   "pred_differences_proba_base": 0,
+   "pred_differences_proba_without_offsets": 0,
+   "inner": {
+    "finite": true,
+    "positions": 29862,
+    "covered_once": true
+   }
+  },
+  {
+   "fold": 1,
+   "pred_differences": 0,
+   "pred_differences_proba_base": 0,
+   "pred_differences_proba_without_offsets": 0,
+   "inner": {
+    "finite": true,
+    "positions": 28918,
+    "covered_once": true
+   }
+  },
+  {
+   "fold": 2,
+   "pred_differences": 0,
+   "pred_differences_proba_base": 0,
+   "pred_differences_proba_without_offsets": 0,
+   "inner": {
+    "finite": true,
+    "positions": 30273,
+    "covered_once": true
+   }
+  },
+  {
+   "fold": 3,
+   "pred_differences": 0,
+   "pred_differences_proba_base": 0,
+   "pred_differences_proba_without_offsets": 0,
+   "inner": {
+    "finite": true,
+    "positions": 28887,
+    "covered_once": true
+   }
+  },
+  {
+   "fold": 4,
+   "pred_differences": 0,
+   "pred_differences_proba_base": 0,
+   "pred_differences_proba_without_offsets": 0,
+   "inner": {
+    "finite": true,
+    "positions": 29992,
+    "covered_once": true
+   }
+  }
+ ],
+ "failed": [],
+ "passed": true
+}

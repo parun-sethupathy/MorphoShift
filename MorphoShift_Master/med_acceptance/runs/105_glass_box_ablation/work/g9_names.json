@@ -1,0 +1,18 @@
+{
+  "residual_0": {
+    "name": "separated cells strung along a thread (high) against close-up short chains with setae (low)",
+    "note": "analyst-proposed, low to moderate confidence: high end is 17/25 Thalassiosira gravida; low end is 18/25 Chaetoceros spp, mixed with Thalassionema and Rhizosolenia-type crops; no measurement above abs r 0.13"
+  },
+  "residual_1": {
+    "name": "no clear single trait; bright-centred or ringed cells appear more at the high end",
+    "note": "analyst-proposed, very low confidence: both ends mix several classes; no measurement above abs r 0.09. Treat as unnamed"
+  },
+  "residual_2": {
+    "name": "long straight chain with hair-fine setae (high) against flared colony of triangular cells with stout spines (low)",
+    "note": "analyst-proposed, moderate confidence: high end 20/25 Chaetoceros spp, low end 20/25 Asterionellopsis; no measurement above abs r 0.17"
+  },
+  "residual_3": {
+    "name": "needle-like, very elongated crop (high) against broad-celled chain with setae (low)",
+    "note": "analyst-proposed, moderate confidence: high end 21/25 Proboscia/Rhizosolenia, low end 19/25 Chaetoceros spp; no measurement above abs r 0.13"
+  }
+}

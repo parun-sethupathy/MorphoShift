@@ -1,0 +1,12 @@
+{
+  "name": "PCBM-h-style sequential linear residual accuracy reference",
+  "strict_concept_bank_sha256": "fea5d559b5112ab8fd16e272ce002c59c6cc0134b10ed9bc60532b19482fb6b8",
+  "seed": 42,
+  "max_epochs": 30,
+  "patience": 7,
+  "learning_rate": 0.001,
+  "checkpoint_selection": "source-validation cross-entropy",
+  "image_to_class_bypass": true,
+  "eligible_for_strict_selection": false,
+  "reserved_test_evaluated": false
+}

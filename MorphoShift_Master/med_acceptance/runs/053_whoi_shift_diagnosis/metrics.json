@@ -1,0 +1,81 @@
+{
+  "devices": [
+    "IFCB1",
+    "IFCB5"
+  ],
+  "shared_calendar_dates": 0,
+  "matched": {
+    "label": {
+      "cells": 11,
+      "images": [
+        1317,
+        844
+      ],
+      "recall": {
+        "observed": [
+          0.381169324221716,
+          0.3744075829383886
+        ],
+        "standardized": [
+          0.37914229264717897,
+          0.37846067927544946
+        ],
+        "raw_difference": 0.006761741283327405,
+        "standardized_difference": 0.0006816133717295059
+      },
+      "outside": {
+        "observed": [
+          0.5064540622627183,
+          0.46800947867298576
+        ],
+        "standardized": [
+          0.5047867300761757,
+          0.46657639895021064
+        ],
+        "raw_difference": 0.03844458358973252,
+        "standardized_difference": 0.03821033112596506
+      }
+    },
+    "season": {
+      "cells": 23,
+      "images": [
+        1146,
+        764
+      ],
+      "recall": {
+        "observed": [
+          0.37521815008726006,
+          0.3795811518324607
+        ],
+        "standardized": [
+          0.3744412583739477,
+          0.38100994845759245
+        ],
+        "raw_difference": -0.004363001745200656,
+        "standardized_difference": -0.006568690083644746
+      },
+      "outside": {
+        "observed": [
+          0.5104712041884817,
+          0.4698952879581152
+        ],
+        "standardized": [
+          0.5072018957042945,
+          0.4680705667223992
+        ],
+        "raw_difference": 0.04057591623036649,
+        "standardized_difference": 0.03913132898189531
+      }
+    },
+    "year_season": {
+      "cells": 0
+    }
+  },
+  "criteria": {
+    "min_images_per_device_cell": 10,
+    "min_dates_per_device_cell": 5
+  },
+  "whoi_crops": 2500,
+  "red_sea_crops": 3111,
+  "protected_tests_scored": false
+}

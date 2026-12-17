@@ -1,0 +1,22 @@
+{
+  "concept": {
+    "known_acceptance": 0.9248143701925214,
+    "known_correct_and_accepted": 0.7336712462762883,
+    "by_panel": {
+      "neighbor": 0.684375,
+      "nuisance": 0.5932203389830508
+    },
+    "unknown_acceptance": 0.6364985163204748,
+    "passes": false
+  },
+  "image": {
+    "known_acceptance": 0.888666577742208,
+    "known_correct_and_accepted": 0.790004890845227,
+    "by_panel": {
+      "neighbor": 0.659375,
+      "nuisance": 0.4604519774011299
+    },
+    "unknown_acceptance": 0.5548961424332344,
+    "passes": false
+  }
+}

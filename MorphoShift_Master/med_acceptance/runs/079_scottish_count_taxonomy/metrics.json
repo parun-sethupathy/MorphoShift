@@ -1,0 +1,428 @@
+{
+  "all": {
+    "rows": 4000,
+    "dates": 178,
+    "scores": {
+      "base": {
+        "f1": 0.9536669386831025,
+        "recall": {
+          "chaetoceros": 0.995,
+          "pseudo-nitzschia": 0.989,
+          "skeletonema": 0.835,
+          "thalassiosira": 0.997
+        }
+      },
+      "direct_blob": {
+        "f1": 0.9736892458996068,
+        "recall": {
+          "chaetoceros": 0.996,
+          "pseudo-nitzschia": 0.992,
+          "skeletonema": 0.91,
+          "thalassiosira": 0.997
+        }
+      },
+      "measured": {
+        "f1": 0.9877394778333667,
+        "recall": {
+          "chaetoceros": 0.993,
+          "pseudo-nitzschia": 0.994,
+          "skeletonema": 0.965,
+          "thalassiosira": 0.999
+        }
+      },
+      "predicted": {
+        "f1": 0.974670036707591,
+        "recall": {
+          "chaetoceros": 0.995,
+          "pseudo-nitzschia": 0.994,
+          "skeletonema": 0.911,
+          "thalassiosira": 0.999
+        }
+      },
+      "measured_only": {
+        "f1": 0.3684192685162233,
+        "recall": {
+          "chaetoceros": 0.518,
+          "pseudo-nitzschia": 0.89,
+          "skeletonema": 0.27,
+          "thalassiosira": 0.021
+        }
+      },
+      "predicted_only": {
+        "f1": 0.40742579759825953,
+        "recall": {
+          "chaetoceros": 0.518,
+          "pseudo-nitzschia": 0.84,
+          "skeletonema": 0.362,
+          "thalassiosira": 0.055
+        }
+      },
+      "image": {
+        "f1": 0.9974972230295224,
+        "recall": {
+          "chaetoceros": 1.0,
+          "pseudo-nitzschia": 0.999,
+          "skeletonema": 0.991,
+          "thalassiosira": 1.0
+        }
+      },
+      "edit": {
+        "f1": 0.9897407107926659,
+        "recall": {
+          "chaetoceros": 0.99,
+          "pseudo-nitzschia": 0.995,
+          "skeletonema": 0.975,
+          "thalassiosira": 0.999
+        }
+      }
+    },
+    "intervals": {
+      "direct_blob": [
+        -0.00021460928788405998,
+        0.04443419874127985
+      ],
+      "measured": [
+        0.00030391432924016526,
+        0.07894494834956264
+      ],
+      "predicted": [
+        0.0008859929384747833,
+        0.04562068293502213
+      ],
+      "edit": [
+        -0.0025783155931363767,
+        0.03945769186831907
+      ]
+    }
+  },
+  "date_balanced": {
+    "rows": 4000,
+    "dates": 178,
+    "scores": {
+      "base": {
+        "f1": 0.9710120899106103,
+        "recall": {
+          "chaetoceros": 0.9783984422538639,
+          "pseudo-nitzschia": 0.9403459607109871,
+          "skeletonema": 0.9666168410563019,
+          "thalassiosira": 0.998847926267281
+        }
+      },
+      "direct_blob": {
+        "f1": 0.9794522566807654,
+        "recall": {
+          "chaetoceros": 0.9931240111963002,
+          "pseudo-nitzschia": 0.9512479917743084,
+          "skeletonema": 0.9746245284361871,
+          "thalassiosira": 0.9989332650622973
+        }
+      },
+      "measured": {
+        "f1": 0.9815453847498978,
+        "recall": {
+          "chaetoceros": 0.979069959491646,
+          "pseudo-nitzschia": 0.9670553624203886,
+          "skeletonema": 0.9804968325147695,
+          "thalassiosira": 0.999615975422427
+        }
+      },
+      "predicted": {
+        "f1": 0.9806331680894925,
+        "recall": {
+          "chaetoceros": 0.9812161647567786,
+          "pseudo-nitzschia": 0.9670553624203886,
+          "skeletonema": 0.9747312976012522,
+          "thalassiosira": 0.999615975422427
+        }
+      },
+      "measured_only": {
+        "f1": 0.3381989310506782,
+        "recall": {
+          "chaetoceros": 0.3375510463981481,
+          "pseudo-nitzschia": 0.8931562177093898,
+          "skeletonema": 0.33319537711807323,
+          "thalassiosira": 0.00963843046326342
+        }
+      },
+      "predicted_only": {
+        "f1": 0.37610262960734503,
+        "recall": {
+          "chaetoceros": 0.3441612745305966,
+          "pseudo-nitzschia": 0.8724415946101939,
+          "skeletonema": 0.42305649962695396,
+          "thalassiosira": 0.04023235926167406
+        }
+      },
+      "image": {
+        "f1": 0.999601014877723,
+        "recall": {
+          "chaetoceros": 1.0,
+          "pseudo-nitzschia": 0.9993650793650793,
+          "skeletonema": 0.9990390775144138,
+          "thalassiosira": 1.0
+        }
+      },
+      "edit": {
+        "f1": 0.9748373304717509,
+        "recall": {
+          "chaetoceros": 0.9662537175654158,
+          "pseudo-nitzschia": 0.9678490132140394,
+          "skeletonema": 0.96579827745747,
+          "thalassiosira": 0.999615975422427
+        }
+      }
+    },
+    "intervals": {
+      "direct_blob": [
+        0.0013898104639008951,
+        0.017251598843490628
+      ],
+      "measured": [
+        0.0024882657895530457,
+        0.020133340389581922
+      ],
+      "predicted": [
+        0.0030852040419211994,
+        0.01691842112985305
+      ],
+      "edit": [
+        -0.01693524444159216,
+        0.003081135481686034
+      ]
+    }
+  },
+  "common_count": {
+    "rows": 2823,
+    "dates": 175,
+    "scores": {
+      "base": {
+        "f1": 0.9813019719669013,
+        "recall": {
+          "chaetoceros": 0.9989417989417989,
+          "pseudo-nitzschia": 0.9928299774098595,
+          "skeletonema": 0.9336217422082389,
+          "thalassiosira": 1.0
+        }
+      },
+      "direct_blob": {
+        "f1": 0.9948148203726035,
+        "recall": {
+          "chaetoceros": 0.9989417989417989,
+          "pseudo-nitzschia": 0.9978299774098595,
+          "skeletonema": 0.9825046843822158,
+          "thalassiosira": 1.0
+        }
+      },
+      "measured": {
+        "f1": 0.9891090531635539,
+        "recall": {
+          "chaetoceros": 0.9946864797928626,
+          "pseudo-nitzschia": 0.9931712743381872,
+          "skeletonema": 0.96858401313889,
+          "thalassiosira": 1.0
+        }
+      },
+      "predicted": {
+        "f1": 0.993721485531093,
+        "recall": {
+          "chaetoceros": 0.9975812547241117,
+          "pseudo-nitzschia": 0.9931712743381872,
+          "skeletonema": 0.9841575769441993,
+          "thalassiosira": 1.0
+        }
+      },
+      "measured_only": {
+        "f1": 0.1912436021747844,
+        "recall": {
+          "chaetoceros": 0.0785714285714288,
+          "pseudo-nitzschia": 0.36217765042979305,
+          "skeletonema": 0.2836384439359252,
+          "thalassiosira": 0.10679487179487204
+        }
+      },
+      "predicted_only": {
+        "f1": 0.24553275840683908,
+        "recall": {
+          "chaetoceros": 0.11413525402887138,
+          "pseudo-nitzschia": 0.3694033660287253,
+          "skeletonema": 0.3543061281513758,
+          "thalassiosira": 0.17897701883179107
+        }
+      },
+      "image": {
+        "f1": 0.9988109844115391,
+        "recall": {
+          "chaetoceros": 1.0,
+          "pseudo-nitzschia": 0.9994269340974213,
+          "skeletonema": 0.9958170218935768,
+          "thalassiosira": 1.0
+        }
+      },
+      "edit": {
+        "f1": 0.9890808985555496,
+        "recall": {
+          "chaetoceros": 0.989070616426239,
+          "pseudo-nitzschia": 0.9931712743381872,
+          "skeletonema": 0.9740495311538765,
+          "thalassiosira": 1.0
+        }
+      }
+    },
+    "intervals": {
+      "direct_blob": [
+        0.0,
+        0.03370036117436967
+      ],
+      "measured": [
+        -0.0027303491181387947,
+        0.022817187777690137
+      ],
+      "predicted": [
+        -0.0009340816696126908,
+        0.03416545279103837
+      ],
+      "edit": [
+        -0.010340449412902252,
+        -0.00027346621284796553
+      ]
+    }
+  },
+  "multi_genus_dates": {
+    "rows": 2980,
+    "dates": 85,
+    "scores": {
+      "base": {
+        "f1": 0.937613620877826,
+        "recall": {
+          "chaetoceros": 0.993368700265252,
+          "pseudo-nitzschia": 0.9858870967741935,
+          "skeletonema": 0.8343373493975904,
+          "thalassiosira": 1.0
+        }
+      },
+      "direct_blob": {
+        "f1": 0.9636212240830404,
+        "recall": {
+          "chaetoceros": 0.9946949602122016,
+          "pseudo-nitzschia": 0.9899193548387096,
+          "skeletonema": 0.9096385542168675,
+          "thalassiosira": 0.997275204359673
+        }
+      },
+      "measured": {
+        "f1": 0.98407439699869,
+        "recall": {
+          "chaetoceros": 0.9920424403183024,
+          "pseudo-nitzschia": 0.9939516129032258,
+          "skeletonema": 0.964859437751004,
+          "thalassiosira": 1.0
+        }
+      },
+      "predicted": {
+        "f1": 0.9651164161497984,
+        "recall": {
+          "chaetoceros": 0.993368700265252,
+          "pseudo-nitzschia": 0.9939516129032258,
+          "skeletonema": 0.9106425702811245,
+          "thalassiosira": 1.0
+        }
+      },
+      "measured_only": {
+        "f1": 0.3340563889836253,
+        "recall": {
+          "chaetoceros": 0.46816976127320953,
+          "pseudo-nitzschia": 0.8991935483870968,
+          "skeletonema": 0.2700803212851406,
+          "thalassiosira": 0.01634877384196185
+        }
+      },
+      "predicted_only": {
+        "f1": 0.3815268866707209,
+        "recall": {
+          "chaetoceros": 0.47214854111405835,
+          "pseudo-nitzschia": 0.8608870967741935,
+          "skeletonema": 0.36244979919678716,
+          "thalassiosira": 0.047683923705722074
+        }
+      },
+      "image": {
+        "f1": 0.9965183483577635,
+        "recall": {
+          "chaetoceros": 1.0,
+          "pseudo-nitzschia": 0.9979838709677419,
+          "skeletonema": 0.9909638554216867,
+          "thalassiosira": 1.0
+        }
+      },
+      "edit": {
+        "f1": 0.9871601973317039,
+        "recall": {
+          "chaetoceros": 0.9893899204244032,
+          "pseudo-nitzschia": 0.9939516129032258,
+          "skeletonema": 0.9748995983935743,
+          "thalassiosira": 1.0
+        }
+      }
+    },
+    "intervals": {
+      "direct_blob": [
+        -0.0008940485280214989,
+        0.05466555457411716
+      ],
+      "measured": [
+        -0.00016097247618722935,
+        0.10632525309534611
+      ],
+      "predicted": [
+        0.00040245388691161624,
+        0.056296601952861965
+      ],
+      "edit": [
+        -0.003327322123640028,
+        0.06209138516019572
+      ]
+    }
+  },
+  "intervention": {
+    "chaetoceros": {
+      "fixed": 0,
+      "broken": 5
+    },
+    "pseudo-nitzschia": {
+      "fixed": 1,
+      "broken": 0
+    },
+    "skeletonema": {
+      "fixed": 70,
+      "broken": 6
+    },
+    "thalassiosira": {
+      "fixed": 0,
+      "broken": 0
+    }
+  },
+  "count_mae": {
+    "all": 0.8456829665750265,
+    "genus": {
+      "chaetoceros": 1.026050309598446,
+      "pseudo-nitzschia": 0.2096551500558853,
+      "skeletonema": 1.3007898057699203,
+      "thalassiosira": 0.8462366008758545
+    }
+  },
+  "gain": {
+    "all": 0.02100309802448852,
+    "date_balanced": 0.009621078178882247,
+    "common_count": 0.012419513564191687,
+    "multi_genus_dates": 0.027502795271972413
+  },
+  "passing": true,
+  "source_hashes": {
+    "075_sams_cell_count/manifest.csv": "747972759073b468132a96f1e18b5ee8a93c2fd0517b1412b42e3cca4825107a",
+    "075_sams_cell_count/features.npz": "d0bcca0270bb77cb50b770bca1f9be63db6e57cb8df36b2c4b2051e0cfd0e40b",
+    "076_box_supervised_grid_count/capture.npz": "d058b86cf4d52945b2b80a2b05b3c13f58fdee83220c27dc6a92739215866acc",
+    "076_box_supervised_grid_count/run.py": "277a18928d8d3f3bcb590896c64d349381232817b88fe3b3e239f770ed7af083",
+    "079_scottish_count_taxonomy/run.py": "4e1233ed493ec7f90812c540077a9664f5782c34208d4e6c318b261aad3d2baa",
+    "079_scottish_count_taxonomy/DESIGN.md": "937bb99ac56133b26189ab9450d4381a59bd2268bfbca370cb7cc05f0e043bc6"
+  }
+}

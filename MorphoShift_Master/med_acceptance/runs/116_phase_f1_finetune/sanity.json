@@ -1,0 +1,11 @@
+{
+ "loss_epoch1": 0.26513,
+ "loss_epoch3": 0.16911,
+ "loss_fell": true,
+ "heldout_mse_finetuned": 0.1914,
+ "heldout_mse_frozen_run094": 0.20164,
+ "ratio": 0.9492,
+ "limit": 1.1,
+ "passed": true,
+ "held_out_crops": 9944
+}

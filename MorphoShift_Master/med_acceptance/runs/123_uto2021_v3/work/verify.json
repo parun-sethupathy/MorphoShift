@@ -1,0 +1,7 @@
+{
+ "check1_passed": true,
+ "coverage_36922_every_model": true,
+ "stored_models_equal_run099": true,
+ "predictions_csv_gives_metrics_json": true,
+ "report_matches_metrics_json": true
+}

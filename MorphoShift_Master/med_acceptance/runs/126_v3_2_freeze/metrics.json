@@ -1,0 +1,215 @@
+{
+ "model": "v3.2 = A10 = run 122 v3 model + post-processing layer (BCTS, per-day EM, offsets)",
+ "selection_label": "selected after seeing results",
+ "cv_from_run121_a10": {
+  "42": {
+   "A8": {
+    "macro_f1": 93.79562723416869,
+    "accuracy": 94.82194521807317,
+    "balanced_accuracy": 93.87742478890448,
+    "ece": 0.0044299523154412
+   },
+   "A10": {
+    "macro_f1": 94.46596263308079,
+    "accuracy": 95.36003028418463,
+    "balanced_accuracy": 94.48920302669467,
+    "ece": 0.006986972717671755
+   }
+  },
+  "44": {
+   "A8": {
+    "macro_f1": 93.8557523739211,
+    "accuracy": 94.7786820971798,
+    "balanced_accuracy": 94.0505867183574,
+    "ece": 0.004993959857216979
+   },
+   "A10": {
+    "macro_f1": 94.11636381798921,
+    "accuracy": 95.01392531703756,
+    "balanced_accuracy": 94.34987674269028,
+    "ece": 0.00901654906055375
+   }
+  }
+ },
+ "decision_run121": {
+  "rules": {
+   "1_seed42_gain_ge_0.30": true,
+   "2_seed44_gain_gt_0": true,
+   "3_seed42_lower_bound_gt_-0.25": true,
+   "4_fixes_gt_breaks_seed42": true,
+   "5_noise03_drop_rise_le_0.50": true,
+   "6_residual_share_le_10pct": true
+  },
+  "passes": true,
+  "failed": [],
+  "seed44_run": true,
+  "decision": "adopted",
+  "decision_reason": "passes all rules judged",
+  "seed42_gain_pp": 0.6703353989121013,
+  "seed42_ci": [
+   -0.211593402568849,
+   1.5283452821753336
+  ],
+  "fixes_seed42": 761,
+  "breaks_seed42": 562,
+  "seed44_gain_pp": 0.260611444068104,
+  "seed44_ci": [
+   -0.44801852567463524,
+   1.0702976403497533
+  ],
+  "fixes_seed44": 725,
+  "breaks_seed44": 638,
+  "noise03_drop_rise_pp": -0.323011948051942,
+  "residual_share_seed42": 0.07519105191650416
+ },
+ "layer": {
+  "model": "v3.2 = run 122 v3 model + A10 post-processing layer",
+  "classes": [
+   "Asterionellopsis_cf._glacialis",
+   "Centric_diatoms",
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus",
+   "Chaetoceros_spp",
+   "Cryptophyceae",
+   "Haslea_silbo",
+   "Hemiaulus_hauckii_Hemiaulus_sinensis",
+   "Leptocylindrus_spp",
+   "Proboscia_spp._Rhizosolenia_spp",
+   "Prorocentrum_redfieldii",
+   "Pyramimonas_spp",
+   "Scrippsiella_acuminata_like",
+   "Tenuicylindrus_belgicus",
+   "Thalassionema_spp",
+   "Thalassiosira_gravida"
+  ],
+  "unit": "day group (a day's crops are classified as one batch)",
+  "T": 0.9643620455923697,
+  "b": [
+   0.0,
+   1.0108560186887106,
+   -0.42822811210852124,
+   1.5037267311677127,
+   -0.28238771126878764,
+   1.0683770709769576,
+   -0.37807880191628274,
+   0.5815076278064059,
+   0.10801858487434707,
+   -0.5930758266396456,
+   0.09103253887744042,
+   -0.8391073132069389,
+   -0.5105296988946921,
+   0.6068505282692831,
+   0.0023407371519210385
+  ],
+  "pi_s": [
+   0.1102398399264527,
+   0.06630073276911014,
+   0.030987210339885895,
+   0.26679825865938406,
+   0.0443717383662764,
+   0.04804910364221399,
+   0.059162317821701865,
+   0.07898223508098315,
+   0.04596706594921991,
+   0.03961279506800422,
+   0.02950004055917584,
+   0.033366681989021985,
+   0.042857529135007975,
+   0.05989238298677771,
+   0.0439120677067842
+  ],
+  "alpha": 200.0,
+  "alpha_is_inf": false,
+  "offsets": [
+   0.1,
+   0.2,
+   -0.1,
+   0.0,
+   0.9,
+   0.0,
+   0.3,
+   0.3,
+   0.1,
+   -1.6,
+   0.0,
+   0.1,
+   0.8,
+   0.2,
+   -1.0
+  ],
+  "em_tol": 1e-08,
+  "em_max_iter": 1000
+ },
+ "checks": {
+  "1_reproduction": {
+   "fold": 0,
+   "seed": 42,
+   "n_rows": 8280,
+   "pred_differences": 0,
+   "alpha": 50.0,
+   "T": 1.0019453615546563,
+   "passed": true
+  },
+  "3_layer": {
+   "T_finite_positive": true,
+   "alpha": 200.0,
+   "grid_in_sample_for_layer": [
+    {
+     "alpha": 0.0,
+     "macro_f1": 94.85426866395647
+    },
+    {
+     "alpha": 25.0,
+     "macro_f1": 94.88877465563841
+    },
+    {
+     "alpha": 50.0,
+     "macro_f1": 94.90385447928352
+    },
+    {
+     "alpha": 100.0,
+     "macro_f1": 94.9264217916126
+    },
+    {
+     "alpha": 200.0,
+     "macro_f1": 94.95088582730189
+    },
+    {
+     "alpha": 400.0,
+     "macro_f1": 94.94478272106265
+    },
+    {
+     "alpha": 800.0,
+     "macro_f1": 94.90989088179568
+    },
+    {
+     "alpha": "inf",
+     "macro_f1": 94.37775268238425
+    }
+   ],
+   "fit_score": 94.95088582730189,
+   "rescored_from_json": 94.95088582730189,
+   "abs_diff": 0.0,
+   "nll_before": 0.18014659250349296,
+   "nll_after": 0.1386634255303457
+  },
+  "2_run122_hashes": {
+   "n_files": 46,
+   "n_inputs": 21,
+   "mismatches": []
+  },
+  "2_stored_model_path": {
+   "v3_in_sample_macro_f1": 96.47637581281522,
+   "run122_recorded": 96.47637581281522,
+   "abs_diff": 0.0,
+   "v3_2_in_sample_macro_f1_sanity_only": 96.62852503724704,
+   "crops_changed_v3_to_v3_2_in_sample": 853
+  },
+  "4_hashes": {
+   "n_files": 46,
+   "n_run122": 4,
+   "n_inputs": 13,
+   "mismatches": []
+  }
+ },
+ "held_out_evaluated": false
+}

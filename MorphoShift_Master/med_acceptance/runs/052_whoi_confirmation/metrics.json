@@ -1,0 +1,201 @@
+{
+  "modes": {
+    "clean": {
+      "models": {
+        "clean": {
+          "macro_f1": 0.5009234006719089,
+          "accuracy": 0.3804,
+          "out_of_slice": 0.4788,
+          "recall": {
+            "Chaetoceros_spp": 0.378,
+            "Leptocylindrus_spp": 0.244,
+            "Proboscia_spp._Rhizosolenia_spp": 0.41,
+            "Pyramimonas_spp": 0.448,
+            "Thalassionema_spp": 0.422
+          },
+          "nmae": 0.37781333754193325,
+          "per_concept_nmae": {
+            "Area": 0.35132429040547847,
+            "Eccentricity": 0.520114544317179,
+            "Solidity": 0.37076817076455626,
+            "numBlobs": 0.4472444240375075,
+            "MinorAxisLength": 0.29856221049595744,
+            "Extent": 0.27886638523092183
+          },
+          "edit": {
+            "before_f1": 0.5010171455092194,
+            "after_f1": 0.511136849507323,
+            "fixed": 57,
+            "broken": 39,
+            "f1_change_95": [
+              0.0013888642326500417,
+              0.01876244273147636
+            ],
+            "net_fraction_95": [
+              -0.0008049184354306924,
+              0.014992269037495155
+            ]
+          }
+        },
+        "noise": {
+          "macro_f1": 0.5073080114406979,
+          "accuracy": 0.3868,
+          "out_of_slice": 0.4712,
+          "recall": {
+            "Chaetoceros_spp": 0.394,
+            "Leptocylindrus_spp": 0.26,
+            "Proboscia_spp._Rhizosolenia_spp": 0.36,
+            "Pyramimonas_spp": 0.47,
+            "Thalassionema_spp": 0.45
+          },
+          "nmae": 0.3765475906717686,
+          "per_concept_nmae": {
+            "Area": 0.34682248539376687,
+            "Eccentricity": 0.5191297160215614,
+            "Solidity": 0.3732888528261133,
+            "numBlobs": 0.448110211707047,
+            "MinorAxisLength": 0.2923867669990653,
+            "Extent": 0.27954751108305603
+          },
+          "edit": {
+            "before_f1": 0.5073986344038597,
+            "after_f1": 0.5135282769358968,
+            "fixed": 54,
+            "broken": 40,
+            "f1_change_95": [
+              -0.0014311346210640452,
+              0.013538628658934465
+            ],
+            "net_fraction_95": [
+              -0.0016227674856603331,
+              0.012812406419252067
+            ]
+          }
+        }
+      },
+      "noise_filter_rate": 0.132,
+      "training_gain_95": [
+        -0.0062124306860932245,
+        0.01919520025903256
+      ]
+    },
+    "noise03": {
+      "models": {
+        "clean": {
+          "macro_f1": 0.4918478052731463,
+          "accuracy": 0.4012,
+          "out_of_slice": 0.3992,
+          "recall": {
+            "Chaetoceros_spp": 0.548,
+            "Leptocylindrus_spp": 0.234,
+            "Proboscia_spp._Rhizosolenia_spp": 0.24,
+            "Pyramimonas_spp": 0.588,
+            "Thalassionema_spp": 0.396
+          },
+          "nmae": 0.3811392255458093,
+          "per_concept_nmae": {
+            "Area": 0.362533218506727,
+            "Eccentricity": 0.5052567434503045,
+            "Solidity": 0.37528531296156825,
+            "numBlobs": 0.44628305581069055,
+            "MinorAxisLength": 0.321460720757785,
+            "Extent": 0.27601630178778125
+          },
+          "edit": {
+            "before_f1": 0.49147962136707246,
+            "after_f1": 0.5029122147064017,
+            "fixed": 76,
+            "broken": 49,
+            "f1_change_95": [
+              0.0021569363360792056,
+              0.02096241845287153
+            ],
+            "net_fraction_95": [
+              0.0019943957556799495,
+              0.019536149209046404
+            ]
+          }
+        },
+        "noise": {
+          "macro_f1": 0.4961172098182862,
+          "accuracy": 0.4076,
+          "out_of_slice": 0.3624,
+          "recall": {
+            "Chaetoceros_spp": 0.616,
+            "Leptocylindrus_spp": 0.284,
+            "Proboscia_spp._Rhizosolenia_spp": 0.294,
+            "Pyramimonas_spp": 0.43,
+            "Thalassionema_spp": 0.414
+          },
+          "nmae": 0.38147592054056706,
+          "per_concept_nmae": {
+            "Area": 0.3581801501294543,
+            "Eccentricity": 0.5277150171941075,
+            "Solidity": 0.379991448805195,
+            "numBlobs": 0.4501451117810557,
+            "MinorAxisLength": 0.28975195869420034,
+            "Extent": 0.28307183663939056
+          },
+          "edit": {
+            "before_f1": 0.49579244316440557,
+            "after_f1": 0.5183636271733467,
+            "fixed": 90,
+            "broken": 34,
+            "f1_change_95": [
+              0.01310406073908678,
+              0.031653547452532516
+            ],
+            "net_fraction_95": [
+              0.0136986301369863,
+              0.03127534672272218
+            ]
+          }
+        }
+      },
+      "noise_filter_rate": 1.0,
+      "training_gain_95": [
+        -0.010891268724037315,
+        0.019276680952269715
+      ]
+    }
+  },
+  "rows": 2500,
+  "valid_reference": 2499,
+  "reference_coverage": {
+    "Chaetoceros_spp": {
+      "n": 500,
+      "days": 354
+    },
+    "Pyramimonas_spp": {
+      "n": 500,
+      "days": 250
+    },
+    "Leptocylindrus_spp": {
+      "n": 499,
+      "days": 259
+    },
+    "Thalassionema_spp": {
+      "n": 500,
+      "days": 231
+    },
+    "Proboscia_spp._Rhizosolenia_spp": {
+      "n": 500,
+      "days": 266
+    }
+  },
+  "edit_ready": true,
+  "robustness_gate": false,
+  "intervention_confirmed": false,
+  "run_sha256": "3152212fbcb06174a8e328b2d388fd941f88bd183338303dda0cd071057ede37",
+  "frozen_sha256": {
+    "matched_ebm.joblib": "c475233e23ccb7638680764b13cc1d95d11f69d8900dec98b4587177b457e646",
+    "clean_seed42.pt": "13b1bf60df46c2df6ee7b89a14680bb5c5196252940605c2769c655c01cb7e1a",
+    "clean_seed43.pt": "4141b3c4a9040a40923f8036bcf3553a2148a735bef2cd4bf92da35d148bf993",
+    "clean_seed44.pt": "45d26731b7da0c688172bd334cc1b3062375a102486fa6715de213c689d74ae4",
+    "noise_seed42.pt": "ade3c6b0294eda6ebc81556f044e81c4b201f57be14a270e6820485b10fc63d0",
+    "noise_seed43.pt": "b5fd647f17a247e1bd6d7758a34575c97dd72889446da229e1ebd47611707d68",
+    "noise_seed44.pt": "8f3309c0c1c4a910b04a712777172a90c246f61ab19effe2d07a71b37186fec2"
+  },
+  "reserved_test_evaluated": false,
+  "da_flowcam_evaluated": false
+}

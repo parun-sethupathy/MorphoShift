@@ -1,0 +1,6 @@
+{
+  "reason": "fairness repair: source-train-only scaling for CLIP unit embeddings and crop dimensions",
+  "parent_embedding_sha256": "fc832b6a550f8bcdb64717857909b91d8d685b57d6ddc42bdbf30f1723086010",
+  "first_pass_retained": true,
+  "reserved_test_evaluated": false
+}

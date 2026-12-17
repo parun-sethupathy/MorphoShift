@@ -1,0 +1,167 @@
+{
+  "winner": null,
+  "options": {
+    "Area": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8469493495743059,
+      "corrected": 3,
+      "broken": 6,
+      "replacement_net": -3,
+      "macro_f1_gain": 0.00027650437957826846,
+      "count_edited": 333,
+      "positive_group_partitions": 0
+    },
+    "Eccentricity": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8471894623465274,
+      "corrected": 33,
+      "broken": 19,
+      "replacement_net": 14,
+      "macro_f1_gain": 0.0005166171517997364,
+      "count_edited": 1547,
+      "positive_group_partitions": 2
+    },
+    "Solidity": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8491390537269145,
+      "corrected": 29,
+      "broken": 15,
+      "replacement_net": 14,
+      "macro_f1_gain": 0.00246620853218682,
+      "count_edited": 841,
+      "positive_group_partitions": 1
+    },
+    "numBlobs": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.846458037652041,
+      "corrected": 24,
+      "broken": 22,
+      "replacement_net": 2,
+      "macro_f1_gain": -0.00021480754268665692,
+      "count_edited": 2117,
+      "positive_group_partitions": 1
+    },
+    "FeretDiameter": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8467800016581052,
+      "corrected": 1,
+      "broken": 0,
+      "replacement_net": 1,
+      "macro_f1_gain": 0.00010715646337755569,
+      "count_edited": 140,
+      "positive_group_partitions": 1
+    },
+    "MinorAxisLength": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8486787492507981,
+      "corrected": 25,
+      "broken": 7,
+      "replacement_net": 18,
+      "macro_f1_gain": 0.0020059040560704844,
+      "count_edited": 400,
+      "positive_group_partitions": 2
+    },
+    "Extent": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8462955334925027,
+      "corrected": 4,
+      "broken": 10,
+      "replacement_net": -6,
+      "macro_f1_gain": -0.00037731170222488064,
+      "count_edited": 387,
+      "positive_group_partitions": 0
+    },
+    "Area_over_PerimeterSquared": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8476289958955027,
+      "corrected": 4,
+      "broken": 0,
+      "replacement_net": 4,
+      "macro_f1_gain": 0.000956150700775038,
+      "count_edited": 316,
+      "positive_group_partitions": 2
+    },
+    "texture_entropy": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8456621132712187,
+      "corrected": 2,
+      "broken": 6,
+      "replacement_net": -4,
+      "macro_f1_gain": -0.0010107319235089784,
+      "count_edited": 330,
+      "positive_group_partitions": 0
+    },
+    "texture_average_contrast": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8453844078486745,
+      "corrected": 15,
+      "broken": 22,
+      "replacement_net": -7,
+      "macro_f1_gain": -0.0012884373460531062,
+      "count_edited": 671,
+      "positive_group_partitions": 0
+    },
+    "texture_average_gray_level": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8465655505604305,
+      "corrected": 9,
+      "broken": 7,
+      "replacement_net": 2,
+      "macro_f1_gain": -0.00010729463429715036,
+      "count_edited": 924,
+      "positive_group_partitions": 2
+    },
+    "mirror_asymmetry_over_span": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8485197089334909,
+      "corrected": 15,
+      "broken": 8,
+      "replacement_net": 7,
+      "macro_f1_gain": 0.0018468637387633047,
+      "count_edited": 2162,
+      "positive_group_partitions": 2
+    },
+    "half_turn_asymmetry_over_span": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.848677477750762,
+      "corrected": 41,
+      "broken": 55,
+      "replacement_net": -14,
+      "macro_f1_gain": 0.002004632556034336,
+      "count_edited": 1720,
+      "positive_group_partitions": 1
+    },
+    "quarter_turn_asymmetry_over_span": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.839735192575184,
+      "corrected": 11,
+      "broken": 36,
+      "replacement_net": -25,
+      "macro_f1_gain": -0.0069376526195435995,
+      "count_edited": 1160,
+      "positive_group_partitions": 0
+    },
+    "gray_level_skew": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.84538344104182,
+      "corrected": 11,
+      "broken": 26,
+      "replacement_net": -15,
+      "macro_f1_gain": -0.0012894041529076805,
+      "count_edited": 1536,
+      "positive_group_partitions": 0
+    },
+    "estimated_biovolume": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8475741324452657,
+      "corrected": 11,
+      "broken": 18,
+      "replacement_net": -7,
+      "macro_f1_gain": 0.0009012872505380631,
+      "count_edited": 952,
+      "positive_group_partitions": 1
+    }
+  },
+  "threshold": "0.5 inner training IQR",
+  "qualification": "source gain >=0.003 F1, net >=15, positive in 2 of 3 station-day partitions"
+}

@@ -1,0 +1,15 @@
+# Versions used for every analysis in the paper (Python 3.13.1).
+# PyTorch and torchvision were the CUDA 12.8 builds (2.8.0+cu128, 0.23.0+cu128); CPU builds of the same versions also load the model.
+torch==2.8.0
+torchvision==0.23.0
+timm==1.0.31
+scikit-learn==1.9.0
+interpret-core==0.7.8
+numpy==2.2.6
+pandas==3.0.5
+scipy==1.18.1
+joblib==1.6.0
+scikit-image==0.26.0
+opencv-python-headless==4.12.0.88
+pillow==12.3.0
+matplotlib==3.11.1

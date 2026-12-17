@@ -1,0 +1,51 @@
+{
+  "concepts": [
+    "Area",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "FeretDiameter",
+    "MinorAxisLength",
+    "Extent",
+    "Area_over_PerimeterSquared",
+    "texture_entropy",
+    "texture_average_contrast",
+    "texture_average_gray_level",
+    "mirror_asymmetry_over_span",
+    "half_turn_asymmetry_over_span",
+    "quarter_turn_asymmetry_over_span",
+    "gray_level_skew",
+    "estimated_biovolume",
+    "grid_edge_density",
+    "grid_edge_alignment",
+    "grid_repetition_strength",
+    "contrast_vertical_reflection_difference",
+    "contrast_horizontal_reflection_difference",
+    "contrast_half_turn_difference",
+    "contrast_quarter_turn_difference"
+  ],
+  "audit": {
+    "contrast_vertical_reflection_difference": {
+      "source_iqr": 0.3459252417087555,
+      "maximum_absolute_spearman": 0.7611962873548795,
+      "retain": true
+    },
+    "contrast_horizontal_reflection_difference": {
+      "source_iqr": 0.32797762751579285,
+      "maximum_absolute_spearman": 0.8033790218654034,
+      "retain": true
+    },
+    "contrast_half_turn_difference": {
+      "source_iqr": 0.23731914162635803,
+      "maximum_absolute_spearman": 0.701746683322649,
+      "retain": true
+    },
+    "contrast_quarter_turn_difference": {
+      "source_iqr": 0.27617305517196655,
+      "maximum_absolute_spearman": 0.7849448318627513,
+      "retain": true
+    }
+  },
+  "maximum_correlation": 0.9,
+  "source_labels_used_for_concept_choice": false
+}

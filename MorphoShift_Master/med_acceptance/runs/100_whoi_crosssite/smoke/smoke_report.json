@@ -1,0 +1,72 @@
+{
+ "n": 50,
+ "failed": 0,
+ "library_nan_rate": 0.0,
+ "gated": 0,
+ "x_shape": [
+  50,
+  386
+ ],
+ "direct_shape": [
+  50,
+  7
+ ],
+ "any_nonfinite_features": false,
+ "prediction_counts": {
+  "LIB_R4": {
+   "Tenuicylindrus_belgicus": 26,
+   "Proboscia_spp._Rhizosolenia_spp": 6,
+   "Cryptophyceae": 5,
+   "Leptocylindrus_spp": 5,
+   "Chaetoceros_spp": 4,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 3,
+   "Pyramimonas_spp": 1
+  },
+  "LIB_R0": {
+   "Tenuicylindrus_belgicus": 28,
+   "Proboscia_spp._Rhizosolenia_spp": 6,
+   "Chaetoceros_spp": 5,
+   "Cryptophyceae": 4,
+   "Leptocylindrus_spp": 4,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 1,
+   "Pyramimonas_spp": 1,
+   "Asterionellopsis_cf._glacialis": 1
+  },
+  "REF044": {
+   "Tenuicylindrus_belgicus": 26,
+   "Leptocylindrus_spp": 10,
+   "Cryptophyceae": 6,
+   "Chaetoceros_spp": 3,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 2,
+   "Proboscia_spp._Rhizosolenia_spp": 2,
+   "Hemiaulus_hauckii_Hemiaulus_sinensis": 1
+  },
+  "NOGRAY086": {
+   "Tenuicylindrus_belgicus": 25,
+   "Leptocylindrus_spp": 11,
+   "Cryptophyceae": 6,
+   "Chaetoceros_spp": 3,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 2,
+   "Proboscia_spp._Rhizosolenia_spp": 2,
+   "Hemiaulus_hauckii_Hemiaulus_sinensis": 1
+  },
+  "IMG090": {
+   "Tenuicylindrus_belgicus": 34,
+   "Chaetoceros_spp": 6,
+   "Leptocylindrus_spp": 5,
+   "Pyramimonas_spp": 2,
+   "Cryptophyceae": 2,
+   "Proboscia_spp._Rhizosolenia_spp": 1
+  },
+  "IMG092": {
+   "Tenuicylindrus_belgicus": 33,
+   "Chaetoceros_spp": 7,
+   "Leptocylindrus_spp": 5,
+   "Cryptophyceae": 2,
+   "Scrippsiella_acuminata_like": 1,
+   "Pyramimonas_spp": 1,
+   "Proboscia_spp._Rhizosolenia_spp": 1
+  }
+ },
+ "seconds": 36
+}

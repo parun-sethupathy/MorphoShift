@@ -1,0 +1,256 @@
+{
+  "calibration_ece_10_bins": {
+    "measured": 0.41971259710827263,
+    "plain": 0.40540820666905747,
+    "adapter": 0.42767697856993164,
+    "mlp_control": 0.45687401772153874,
+    "ridge": 0.4378913542531394
+  },
+  "models": {
+    "plain": {
+      "single_concept_interventions": {
+        "Area": {
+          "macro_f1": 0.7096772816426447,
+          "corrected": 34,
+          "broken": 70
+        },
+        "Eccentricity": {
+          "macro_f1": 0.7271489286677244,
+          "corrected": 29,
+          "broken": 37
+        },
+        "Solidity": {
+          "macro_f1": 0.7478176130378581,
+          "corrected": 62,
+          "broken": 48
+        },
+        "numBlobs": {
+          "macro_f1": 0.7247539338406384,
+          "corrected": 20,
+          "broken": 27
+        },
+        "FeretDiameter": {
+          "macro_f1": 0.7227342811277218,
+          "corrected": 28,
+          "broken": 38
+        },
+        "MinorAxisLength": {
+          "macro_f1": 0.720415754491025,
+          "corrected": 54,
+          "broken": 59
+        },
+        "Extent": {
+          "macro_f1": 0.7348796105358013,
+          "corrected": 37,
+          "broken": 33
+        },
+        "Area_over_PerimeterSquared": {
+          "macro_f1": 0.6975205437068782,
+          "corrected": 28,
+          "broken": 62
+        },
+        "texture_entropy": {
+          "macro_f1": 0.7141001851989658,
+          "corrected": 26,
+          "broken": 38
+        },
+        "texture_average_contrast": {
+          "macro_f1": 0.7449743906361981,
+          "corrected": 42,
+          "broken": 42
+        },
+        "texture_average_gray_level": {
+          "macro_f1": 0.7537595999231017,
+          "corrected": 41,
+          "broken": 30
+        }
+      },
+      "residual_only_class_macro_f1": 0.15265053980862023,
+      "residual_probe_max_iterations": 16
+    },
+    "adapter": {
+      "single_concept_interventions": {
+        "Area": {
+          "macro_f1": 0.7680674666659418,
+          "corrected": 31,
+          "broken": 50
+        },
+        "Eccentricity": {
+          "macro_f1": 0.7865317840738623,
+          "corrected": 22,
+          "broken": 19
+        },
+        "Solidity": {
+          "macro_f1": 0.7909349654356659,
+          "corrected": 39,
+          "broken": 31
+        },
+        "numBlobs": {
+          "macro_f1": 0.7743245659873329,
+          "corrected": 17,
+          "broken": 21
+        },
+        "FeretDiameter": {
+          "macro_f1": 0.7756371121315377,
+          "corrected": 23,
+          "broken": 29
+        },
+        "MinorAxisLength": {
+          "macro_f1": 0.774644712829461,
+          "corrected": 43,
+          "broken": 42
+        },
+        "Extent": {
+          "macro_f1": 0.7732059745709737,
+          "corrected": 28,
+          "broken": 38
+        },
+        "Area_over_PerimeterSquared": {
+          "macro_f1": 0.764398376333628,
+          "corrected": 25,
+          "broken": 39
+        },
+        "texture_entropy": {
+          "macro_f1": 0.7874019845416073,
+          "corrected": 28,
+          "broken": 18
+        },
+        "texture_average_contrast": {
+          "macro_f1": 0.7642463805253963,
+          "corrected": 24,
+          "broken": 42
+        },
+        "texture_average_gray_level": {
+          "macro_f1": 0.781026565694933,
+          "corrected": 23,
+          "broken": 23
+        }
+      },
+      "residual_only_class_macro_f1": 0.07874879920051606,
+      "residual_probe_max_iterations": 13
+    },
+    "mlp_control": {
+      "single_concept_interventions": {
+        "Area": {
+          "macro_f1": 0.7975896901047539,
+          "corrected": 21,
+          "broken": 46
+        },
+        "Eccentricity": {
+          "macro_f1": 0.8024319695430508,
+          "corrected": 10,
+          "broken": 20
+        },
+        "Solidity": {
+          "macro_f1": 0.814608588784091,
+          "corrected": 34,
+          "broken": 35
+        },
+        "numBlobs": {
+          "macro_f1": 0.804865386739261,
+          "corrected": 13,
+          "broken": 19
+        },
+        "FeretDiameter": {
+          "macro_f1": 0.803170081917394,
+          "corrected": 16,
+          "broken": 26
+        },
+        "MinorAxisLength": {
+          "macro_f1": 0.7882787514989446,
+          "corrected": 23,
+          "broken": 42
+        },
+        "Extent": {
+          "macro_f1": 0.7930262566101963,
+          "corrected": 18,
+          "broken": 35
+        },
+        "Area_over_PerimeterSquared": {
+          "macro_f1": 0.7718338956366002,
+          "corrected": 12,
+          "broken": 40
+        },
+        "texture_entropy": {
+          "macro_f1": 0.8147161648937885,
+          "corrected": 19,
+          "broken": 15
+        },
+        "texture_average_contrast": {
+          "macro_f1": 0.793675706090726,
+          "corrected": 19,
+          "broken": 38
+        },
+        "texture_average_gray_level": {
+          "macro_f1": 0.8010117950128922,
+          "corrected": 14,
+          "broken": 20
+        }
+      },
+      "residual_only_class_macro_f1": 0.0903031734791582,
+      "residual_probe_max_iterations": 14
+    },
+    "ridge": {
+      "single_concept_interventions": {
+        "Area": {
+          "macro_f1": 0.7682573815036416,
+          "corrected": 17,
+          "broken": 40
+        },
+        "Eccentricity": {
+          "macro_f1": 0.7931609633018908,
+          "corrected": 24,
+          "broken": 23
+        },
+        "Solidity": {
+          "macro_f1": 0.7789358368989282,
+          "corrected": 35,
+          "broken": 41
+        },
+        "numBlobs": {
+          "macro_f1": 0.7715882809137062,
+          "corrected": 13,
+          "broken": 26
+        },
+        "FeretDiameter": {
+          "macro_f1": 0.7712962082389345,
+          "corrected": 14,
+          "broken": 26
+        },
+        "MinorAxisLength": {
+          "macro_f1": 0.7571309486604129,
+          "corrected": 27,
+          "broken": 49
+        },
+        "Extent": {
+          "macro_f1": 0.7721861128347735,
+          "corrected": 18,
+          "broken": 34
+        },
+        "Area_over_PerimeterSquared": {
+          "macro_f1": 0.751597661569712,
+          "corrected": 17,
+          "broken": 46
+        },
+        "texture_entropy": {
+          "macro_f1": 0.7832435056414767,
+          "corrected": 19,
+          "broken": 20
+        },
+        "texture_average_contrast": {
+          "macro_f1": 0.78539822701429,
+          "corrected": 29,
+          "broken": 31
+        },
+        "texture_average_gray_level": {
+          "macro_f1": 0.7885372866102593,
+          "corrected": 24,
+          "broken": 18
+        }
+      },
+      "residual_only_class_macro_f1": 0.08649408828870983,
+      "residual_probe_max_iterations": 16
+    }
+  },
+  "reserved_test_evaluated": false
+}

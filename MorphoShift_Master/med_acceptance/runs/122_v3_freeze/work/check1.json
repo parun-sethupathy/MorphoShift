@@ -1,0 +1,17 @@
+{
+ "n_rows": 8280,
+ "n_noise_rows": 5134,
+ "rows_equal": true,
+ "pred_differences": 0,
+ "pre_offset_pred_differences": 0,
+ "noise03_pred_differences": 0,
+ "max_abs_proba_diff": 0.0,
+ "bundle_path_pred_differences": 0,
+ "bundle_path_max_abs_proba_diff": 0.0,
+ "image_head": {
+  "rows_equal": true,
+  "pred_differences": 0,
+  "max_abs_proba_diff": 0.0
+ },
+ "passed": true
+}

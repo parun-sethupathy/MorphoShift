@@ -1,0 +1,3034 @@
+{
+ "design": 2,
+ "split": {
+  "cs_fit": 11209,
+  "cs_early_stop": 1978,
+  "fc_test": 17808,
+  "train_sha_in_test": 0,
+  "fc_counts": {
+   "Aphanizomenon_flosaquae": 1138,
+   "Apocalathium_malmogiense": 1647,
+   "Chrysotila_roscoffensis": 453,
+   "Diatoma_tenuis": 939,
+   "Gymnodinium_corollarium": 2618,
+   "Kryptoperidium_foliaceum": 1030,
+   "Levanderina_fissa": 867,
+   "Melosira_arctica": 826,
+   "Nephroselmis_pyriformis": 286,
+   "Peridiniella_catenata": 585,
+   "Pseudopedinella_sp": 1849,
+   "Rhinomonas_nottbecki": 1394,
+   "Rhodomonas_salina": 2232,
+   "Teleaulax_acuta": 486,
+   "Tetraselmis_sp": 1458
+  },
+  "cs_fit_counts": {
+   "Aphanizomenon_flosaquae": 787,
+   "Apocalathium_malmogiense": 796,
+   "Chrysotila_roscoffensis": 596,
+   "Diatoma_tenuis": 733,
+   "Gymnodinium_corollarium": 695,
+   "Kryptoperidium_foliaceum": 1092,
+   "Levanderina_fissa": 740,
+   "Melosira_arctica": 517,
+   "Nephroselmis_pyriformis": 702,
+   "Peridiniella_catenata": 643,
+   "Pseudopedinella_sp": 925,
+   "Rhinomonas_nottbecki": 881,
+   "Rhodomonas_salina": 745,
+   "Teleaulax_acuta": 648,
+   "Tetraselmis_sp": 709
+  }
+ },
+ "fc_failures_dropped": [],
+ "fc_scored": {
+  "n": 17808,
+  "models": {
+   "V2": {
+    "macro_f1": 0.20656526920845175,
+    "accuracy": 0.21378032345013476,
+    "balanced_accuracy": 0.27639455691801335,
+    "ece_15": 0.5872,
+    "brier": 1.3045,
+    "bray_curtis": 0.6659,
+    "per_class": {
+     "Aphanizomenon_flosaquae": {
+      "support": 1138,
+      "recall": 0.2065,
+      "f1": 0.3248
+     },
+     "Apocalathium_malmogiense": {
+      "support": 1647,
+      "recall": 0.7492,
+      "f1": 0.664
+     },
+     "Chrysotila_roscoffensis": {
+      "support": 453,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "Diatoma_tenuis": {
+      "support": 939,
+      "recall": 0.2066,
+      "f1": 0.3365
+     },
+     "Gymnodinium_corollarium": {
+      "support": 2618,
+      "recall": 0.0405,
+      "f1": 0.0776
+     },
+     "Kryptoperidium_foliaceum": {
+      "support": 1030,
+      "recall": 0.4291,
+      "f1": 0.1554
+     },
+     "Levanderina_fissa": {
+      "support": 867,
+      "recall": 0.2111,
+      "f1": 0.1135
+     },
+     "Melosira_arctica": {
+      "support": 826,
+      "recall": 0.9201,
+      "f1": 0.5609
+     },
+     "Nephroselmis_pyriformis": {
+      "support": 286,
+      "recall": 0.528,
+      "f1": 0.6911
+     },
+     "Peridiniella_catenata": {
+      "support": 585,
+      "recall": 0.8427,
+      "f1": 0.1534
+     },
+     "Pseudopedinella_sp": {
+      "support": 1849,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "Rhinomonas_nottbecki": {
+      "support": 1394,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "Rhodomonas_salina": {
+      "support": 2232,
+      "recall": 0.0018,
+      "f1": 0.0034
+     },
+     "Teleaulax_acuta": {
+      "support": 486,
+      "recall": 0.0103,
+      "f1": 0.018
+     },
+     "Tetraselmis_sp": {
+      "support": 1458,
+      "recall": 0.0,
+      "f1": 0.0
+     }
+    },
+    "confusion": [
+     [
+      235,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      818,
+      0,
+      72,
+      0,
+      0,
+      9,
+      0,
+      0
+     ],
+     [
+      0,
+      1234,
+      0,
+      0,
+      0,
+      364,
+      11,
+      0,
+      0,
+      38,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      34,
+      0,
+      0,
+      1,
+      61,
+      45,
+      0,
+      0,
+      311,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      63,
+      0,
+      0,
+      194,
+      5,
+      0,
+      0,
+      276,
+      0,
+      361,
+      0,
+      0,
+      40,
+      0,
+      0
+     ],
+     [
+      0,
+      68,
+      0,
+      1,
+      106,
+      95,
+      946,
+      0,
+      0,
+      1402,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      158,
+      0,
+      1,
+      0,
+      442,
+      198,
+      0,
+      0,
+      231,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      91,
+      0,
+      0,
+      1,
+      387,
+      183,
+      0,
+      0,
+      205,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      10,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      760,
+      0,
+      40,
+      0,
+      0,
+      8,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      3,
+      5,
+      0,
+      0,
+      0,
+      8,
+      151,
+      2,
+      0,
+      0,
+      50,
+      66,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      1,
+      0,
+      8,
+      71,
+      10,
+      0,
+      493,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      56,
+      0,
+      0,
+      0,
+      25,
+      460,
+      0,
+      0,
+      1308,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      29,
+      0,
+      0,
+      1,
+      1297,
+      19,
+      1,
+      0,
+      43,
+      0,
+      0,
+      4,
+      0,
+      0
+     ],
+     [
+      0,
+      20,
+      0,
+      0,
+      0,
+      1530,
+      262,
+      4,
+      0,
+      412,
+      0,
+      0,
+      4,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      283,
+      2,
+      4,
+      0,
+      177,
+      0,
+      0,
+      15,
+      5,
+      0
+     ],
+     [
+      0,
+      379,
+      0,
+      0,
+      0,
+      166,
+      162,
+      3,
+      0,
+      747,
+      0,
+      0,
+      1,
+      0,
+      0
+     ]
+    ],
+    "terms": 53,
+    "ci_image": {
+     "macro_f1": [
+      0.20068,
+      0.21206
+     ],
+     "accuracy": [
+      0.20794,
+      0.21985
+     ],
+     "balanced_accuracy": [
+      0.2703,
+      0.28274
+     ]
+    }
+   },
+   "LIB_D": {
+    "macro_f1": 0.27102736896264884,
+    "accuracy": 0.2389937106918239,
+    "balanced_accuracy": 0.3306944925295852,
+    "ece_15": 0.5402,
+    "brier": 1.2162,
+    "bray_curtis": 0.6314,
+    "per_class": {
+     "Aphanizomenon_flosaquae": {
+      "support": 1138,
+      "recall": 0.116,
+      "f1": 0.2053
+     },
+     "Apocalathium_malmogiense": {
+      "support": 1647,
+      "recall": 0.5519,
+      "f1": 0.5742
+     },
+     "Chrysotila_roscoffensis": {
+      "support": 453,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "Diatoma_tenuis": {
+      "support": 939,
+      "recall": 0.8616,
+      "f1": 0.5951
+     },
+     "Gymnodinium_corollarium": {
+      "support": 2618,
+      "recall": 0.0141,
+      "f1": 0.0275
+     },
+     "Kryptoperidium_foliaceum": {
+      "support": 1030,
+      "recall": 0.2223,
+      "f1": 0.207
+     },
+     "Levanderina_fissa": {
+      "support": 867,
+      "recall": 0.9596,
+      "f1": 0.144
+     },
+     "Melosira_arctica": {
+      "support": 826,
+      "recall": 0.6695,
+      "f1": 0.6138
+     },
+     "Nephroselmis_pyriformis": {
+      "support": 286,
+      "recall": 0.6818,
+      "f1": 0.7975
+     },
+     "Peridiniella_catenata": {
+      "support": 585,
+      "recall": 0.6821,
+      "f1": 0.5503
+     },
+     "Pseudopedinella_sp": {
+      "support": 1849,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "Rhinomonas_nottbecki": {
+      "support": 1394,
+      "recall": 0.0445,
+      "f1": 0.0848
+     },
+     "Rhodomonas_salina": {
+      "support": 2232,
+      "recall": 0.013,
+      "f1": 0.0237
+     },
+     "Teleaulax_acuta": {
+      "support": 486,
+      "recall": 0.144,
+      "f1": 0.2422
+     },
+     "Tetraselmis_sp": {
+      "support": 1458,
+      "recall": 0.0,
+      "f1": 0.0
+     }
+    },
+    "confusion": [
+     [
+      132,
+      0,
+      0,
+      699,
+      1,
+      0,
+      5,
+      277,
+      1,
+      11,
+      0,
+      0,
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      909,
+      0,
+      0,
+      0,
+      4,
+      734,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      40,
+      0,
+      0,
+      7,
+      40,
+      337,
+      0,
+      0,
+      2,
+      0,
+      0,
+      26,
+      1,
+      0
+     ],
+     [
+      11,
+      0,
+      0,
+      809,
+      4,
+      0,
+      0,
+      92,
+      0,
+      22,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      37,
+      0,
+      0,
+      37,
+      32,
+      2126,
+      0,
+      0,
+      386,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      43,
+      0,
+      0,
+      0,
+      229,
+      753,
+      0,
+      0,
+      1,
+      0,
+      0,
+      3,
+      1,
+      0
+     ],
+     [
+      0,
+      28,
+      0,
+      0,
+      0,
+      5,
+      832,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      234,
+      2,
+      0,
+      0,
+      553,
+      4,
+      26,
+      0,
+      0,
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      7,
+      195,
+      0,
+      0,
+      2,
+      71,
+      8,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      12,
+      0,
+      5,
+      165,
+      0,
+      3,
+      399,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      71,
+      0,
+      0,
+      2,
+      5,
+      1751,
+      0,
+      0,
+      3,
+      0,
+      1,
+      16,
+      0,
+      0
+     ],
+     [
+      0,
+      52,
+      0,
+      1,
+      2,
+      382,
+      854,
+      24,
+      0,
+      0,
+      0,
+      62,
+      17,
+      0,
+      0
+     ],
+     [
+      0,
+      10,
+      0,
+      3,
+      7,
+      361,
+      1800,
+      4,
+      0,
+      4,
+      0,
+      4,
+      29,
+      10,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      16,
+      5,
+      119,
+      253,
+      6,
+      0,
+      1,
+      0,
+      0,
+      15,
+      70,
+      0
+     ],
+     [
+      0,
+      328,
+      0,
+      3,
+      5,
+      1,
+      1077,
+      13,
+      0,
+      8,
+      0,
+      0,
+      21,
+      2,
+      0
+     ]
+    ],
+    "terms": 37,
+    "ci_image": {
+     "macro_f1": [
+      0.26475,
+      0.27735
+     ],
+     "accuracy": [
+      0.23259,
+      0.24512
+     ],
+     "balanced_accuracy": [
+      0.32462,
+      0.3369
+     ]
+    }
+   },
+   "R4": {
+    "macro_f1": 0.22986425954176457,
+    "accuracy": 0.22282120395327942,
+    "balanced_accuracy": 0.2942167922595982,
+    "ece_15": 0.5511,
+    "brier": 1.2545,
+    "bray_curtis": 0.6488,
+    "per_class": {
+     "Aphanizomenon_flosaquae": {
+      "support": 1138,
+      "recall": 0.2882,
+      "f1": 0.4238
+     },
+     "Apocalathium_malmogiense": {
+      "support": 1647,
+      "recall": 0.8506,
+      "f1": 0.732
+     },
+     "Chrysotila_roscoffensis": {
+      "support": 453,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "Diatoma_tenuis": {
+      "support": 939,
+      "recall": 0.1565,
+      "f1": 0.2685
+     },
+     "Gymnodinium_corollarium": {
+      "support": 2618,
+      "recall": 0.0034,
+      "f1": 0.0068
+     },
+     "Kryptoperidium_foliaceum": {
+      "support": 1030,
+      "recall": 0.2252,
+      "f1": 0.1252
+     },
+     "Levanderina_fissa": {
+      "support": 867,
+      "recall": 0.4937,
+      "f1": 0.1517
+     },
+     "Melosira_arctica": {
+      "support": 826,
+      "recall": 0.8232,
+      "f1": 0.5497
+     },
+     "Nephroselmis_pyriformis": {
+      "support": 286,
+      "recall": 0.5909,
+      "f1": 0.7429
+     },
+     "Peridiniella_catenata": {
+      "support": 585,
+      "recall": 0.7829,
+      "f1": 0.1576
+     },
+     "Pseudopedinella_sp": {
+      "support": 1849,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "Rhinomonas_nottbecki": {
+      "support": 1394,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "Rhodomonas_salina": {
+      "support": 2232,
+      "recall": 0.0112,
+      "f1": 0.0195
+     },
+     "Teleaulax_acuta": {
+      "support": 486,
+      "recall": 0.1872,
+      "f1": 0.2704
+     },
+     "Tetraselmis_sp": {
+      "support": 1458,
+      "recall": 0.0,
+      "f1": 0.0
+     }
+    },
+    "confusion": [
+     [
+      328,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      574,
+      0,
+      134,
+      0,
+      0,
+      73,
+      27,
+      0
+     ],
+     [
+      0,
+      1401,
+      0,
+      0,
+      2,
+      152,
+      67,
+      0,
+      0,
+      25,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      23,
+      0,
+      0,
+      0,
+      19,
+      122,
+      0,
+      0,
+      281,
+      0,
+      0,
+      6,
+      2,
+      0
+     ],
+     [
+      66,
+      0,
+      0,
+      147,
+      23,
+      1,
+      0,
+      380,
+      0,
+      266,
+      0,
+      0,
+      53,
+      3,
+      0
+     ],
+     [
+      0,
+      78,
+      0,
+      1,
+      9,
+      25,
+      1255,
+      0,
+      0,
+      1250,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      147,
+      0,
+      0,
+      0,
+      232,
+      490,
+      0,
+      0,
+      157,
+      0,
+      0,
+      1,
+      3,
+      0
+     ],
+     [
+      0,
+      95,
+      0,
+      0,
+      2,
+      255,
+      428,
+      0,
+      0,
+      87,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      16,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      680,
+      0,
+      77,
+      0,
+      0,
+      48,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      169,
+      2,
+      2,
+      1,
+      57,
+      51,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      107,
+      14,
+      0,
+      458,
+      0,
+      0,
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      57,
+      0,
+      0,
+      0,
+      6,
+      611,
+      0,
+      0,
+      1174,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      28,
+      0,
+      0,
+      0,
+      1072,
+      202,
+      0,
+      0,
+      71,
+      0,
+      0,
+      20,
+      1,
+      0
+     ],
+     [
+      0,
+      12,
+      0,
+      0,
+      0,
+      701,
+      1029,
+      0,
+      0,
+      457,
+      0,
+      0,
+      25,
+      8,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      162,
+      15,
+      0,
+      0,
+      173,
+      0,
+      0,
+      45,
+      91,
+      0
+     ],
+     [
+      0,
+      339,
+      0,
+      0,
+      0,
+      50,
+      448,
+      0,
+      0,
+      617,
+      0,
+      0,
+      4,
+      0,
+      0
+     ]
+    ],
+    "terms": 53,
+    "ci_image": {
+     "macro_f1": [
+      0.22346,
+      0.23574
+     ],
+     "accuracy": [
+      0.21681,
+      0.229
+     ],
+     "balanced_accuracy": [
+      0.28766,
+      0.30095
+     ]
+    }
+   },
+   "IMG": {
+    "macro_f1": 0.2278371581989293,
+    "accuracy": 0.2122079964061096,
+    "balanced_accuracy": 0.3176693537769806,
+    "ece_15": 0.7201,
+    "brier": 1.4747,
+    "bray_curtis": 0.6988,
+    "per_class": {
+     "Aphanizomenon_flosaquae": {
+      "support": 1138,
+      "recall": 0.138,
+      "f1": 0.2423
+     },
+     "Apocalathium_malmogiense": {
+      "support": 1647,
+      "recall": 0.2435,
+      "f1": 0.3848
+     },
+     "Chrysotila_roscoffensis": {
+      "support": 453,
+      "recall": 0.4481,
+      "f1": 0.091
+     },
+     "Diatoma_tenuis": {
+      "support": 939,
+      "recall": 0.5698,
+      "f1": 0.7235
+     },
+     "Gymnodinium_corollarium": {
+      "support": 2618,
+      "recall": 0.0894,
+      "f1": 0.164
+     },
+     "Kryptoperidium_foliaceum": {
+      "support": 1030,
+      "recall": 0.8068,
+      "f1": 0.2165
+     },
+     "Levanderina_fissa": {
+      "support": 867,
+      "recall": 0.0381,
+      "f1": 0.0663
+     },
+     "Melosira_arctica": {
+      "support": 826,
+      "recall": 0.4867,
+      "f1": 0.5894
+     },
+     "Nephroselmis_pyriformis": {
+      "support": 286,
+      "recall": 0.7902,
+      "f1": 0.2296
+     },
+     "Peridiniella_catenata": {
+      "support": 585,
+      "recall": 0.5761,
+      "f1": 0.3154
+     },
+     "Pseudopedinella_sp": {
+      "support": 1849,
+      "recall": 0.0049,
+      "f1": 0.0095
+     },
+     "Rhinomonas_nottbecki": {
+      "support": 1394,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     "Rhodomonas_salina": {
+      "support": 2232,
+      "recall": 0.0757,
+      "f1": 0.1279
+     },
+     "Teleaulax_acuta": {
+      "support": 486,
+      "recall": 0.4979,
+      "f1": 0.2574
+     },
+     "Tetraselmis_sp": {
+      "support": 1458,
+      "recall": 0.0,
+      "f1": 0.0
+     }
+    },
+    "confusion": [
+     [
+      157,
+      0,
+      32,
+      2,
+      0,
+      12,
+      0,
+      133,
+      760,
+      13,
+      0,
+      0,
+      4,
+      18,
+      7
+     ],
+     [
+      0,
+      401,
+      90,
+      0,
+      0,
+      1156,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      203,
+      0,
+      0,
+      90,
+      0,
+      0,
+      0,
+      23,
+      0,
+      0,
+      3,
+      134,
+      0
+     ],
+     [
+      0,
+      0,
+      3,
+      535,
+      0,
+      0,
+      0,
+      3,
+      387,
+      0,
+      0,
+      1,
+      8,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      789,
+      0,
+      234,
+      730,
+      35,
+      0,
+      0,
+      728,
+      40,
+      0,
+      60,
+      2,
+      0
+     ],
+     [
+      0,
+      10,
+      178,
+      0,
+      0,
+      831,
+      0,
+      0,
+      1,
+      7,
+      0,
+      0,
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      18,
+      121,
+      0,
+      2,
+      674,
+      33,
+      0,
+      9,
+      7,
+      0,
+      0,
+      3,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      69,
+      3,
+      0,
+      8,
+      0,
+      402,
+      279,
+      1,
+      0,
+      0,
+      47,
+      4,
+      12
+     ],
+     [
+      0,
+      0,
+      53,
+      0,
+      0,
+      0,
+      0,
+      0,
+      226,
+      0,
+      0,
+      0,
+      0,
+      7,
+      0
+     ],
+     [
+      0,
+      0,
+      97,
+      0,
+      0,
+      48,
+      0,
+      0,
+      20,
+      337,
+      5,
+      0,
+      77,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      1036,
+      0,
+      0,
+      127,
+      56,
+      0,
+      0,
+      234,
+      9,
+      0,
+      7,
+      379,
+      0
+     ],
+     [
+      0,
+      1,
+      167,
+      0,
+      0,
+      1143,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      4,
+      76,
+      0
+     ],
+     [
+      0,
+      1,
+      42,
+      0,
+      0,
+      1592,
+      1,
+      0,
+      0,
+      30,
+      0,
+      0,
+      169,
+      397,
+      0
+     ],
+     [
+      0,
+      0,
+      92,
+      0,
+      0,
+      128,
+      0,
+      0,
+      1,
+      6,
+      0,
+      0,
+      17,
+      242,
+      0
+     ],
+     [
+      0,
+      5,
+      1035,
+      0,
+      0,
+      109,
+      4,
+      0,
+      0,
+      163,
+      0,
+      0,
+      8,
+      134,
+      0
+     ]
+    ],
+    "ci_image": {
+     "macro_f1": [
+      0.22218,
+      0.2336
+     ],
+     "accuracy": [
+      0.20648,
+      0.21822
+     ],
+     "balanced_accuracy": [
+      0.31029,
+      0.3248
+     ]
+    }
+   }
+  },
+  "paired": {
+   "V2_minus_IMG": {
+    "macro_f1_diff_pp": -2.13,
+    "ci_pp_image": [
+     -2.86,
+     -1.37
+    ],
+    "accuracy_diff_pp": 0.16,
+    "primary_question": true
+   },
+   "V2_minus_LIB_D": {
+    "macro_f1_diff_pp": -6.45,
+    "ci_pp_image": [
+     -7.14,
+     -5.76
+    ],
+    "accuracy_diff_pp": -2.52,
+    "primary_question": true
+   },
+   "R4_minus_IMG": {
+    "macro_f1_diff_pp": 0.2,
+    "ci_pp_image": [
+     -0.59,
+     0.95
+    ],
+    "accuracy_diff_pp": 1.06,
+    "primary_question": false
+   },
+   "LIB_D_minus_IMG": {
+    "macro_f1_diff_pp": 4.32,
+    "ci_pp_image": [
+     3.51,
+     5.09
+    ],
+    "accuracy_diff_pp": 2.68,
+    "primary_question": false
+   },
+   "V2_minus_R4": {
+    "macro_f1_diff_pp": -2.33,
+    "ci_pp_image": [
+     -2.8,
+     -1.86
+    ],
+    "accuracy_diff_pp": -0.9,
+    "primary_question": false
+   }
+  }
+ },
+ "cs_early_stop_source_check": {
+  "n": 1978,
+  "models": {
+   "V2": {
+    "macro_f1": 0.8860697146152695,
+    "accuracy": 0.8877654196157735,
+    "balanced_accuracy": 0.8883889878141863,
+    "ece_15": 0.0183,
+    "brier": 0.1656,
+    "bray_curtis": 0.0283,
+    "per_class": {
+     "Aphanizomenon_flosaquae": {
+      "support": 139,
+      "recall": 0.8849,
+      "f1": 0.9044
+     },
+     "Apocalathium_malmogiense": {
+      "support": 140,
+      "recall": 0.9929,
+      "f1": 0.9789
+     },
+     "Chrysotila_roscoffensis": {
+      "support": 105,
+      "recall": 0.8095,
+      "f1": 0.8213
+     },
+     "Diatoma_tenuis": {
+      "support": 129,
+      "recall": 0.8992,
+      "f1": 0.8992
+     },
+     "Gymnodinium_corollarium": {
+      "support": 123,
+      "recall": 0.9512,
+      "f1": 0.9474
+     },
+     "Kryptoperidium_foliaceum": {
+      "support": 193,
+      "recall": 0.9067,
+      "f1": 0.9309
+     },
+     "Levanderina_fissa": {
+      "support": 130,
+      "recall": 0.9308,
+      "f1": 0.8996
+     },
+     "Melosira_arctica": {
+      "support": 91,
+      "recall": 0.978,
+      "f1": 0.9468
+     },
+     "Nephroselmis_pyriformis": {
+      "support": 124,
+      "recall": 1.0,
+      "f1": 0.992
+     },
+     "Peridiniella_catenata": {
+      "support": 114,
+      "recall": 0.8947,
+      "f1": 0.9231
+     },
+     "Pseudopedinella_sp": {
+      "support": 163,
+      "recall": 0.8712,
+      "f1": 0.8632
+     },
+     "Rhinomonas_nottbecki": {
+      "support": 156,
+      "recall": 0.8718,
+      "f1": 0.886
+     },
+     "Rhodomonas_salina": {
+      "support": 132,
+      "recall": 0.6288,
+      "f1": 0.6946
+     },
+     "Teleaulax_acuta": {
+      "support": 114,
+      "recall": 0.8421,
+      "f1": 0.8067
+     },
+     "Tetraselmis_sp": {
+      "support": 125,
+      "recall": 0.864,
+      "f1": 0.797
+     }
+    },
+    "confusion": [
+     [
+      123,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      139,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      85,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      0,
+      1,
+      3,
+      6
+     ],
+     [
+      10,
+      0,
+      0,
+      116,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      117,
+      0,
+      0,
+      0,
+      0,
+      3,
+      3,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      5,
+      0,
+      0,
+      0,
+      175,
+      12,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      5,
+      4,
+      121,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      89,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      124,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      6,
+      0,
+      0,
+      102,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      142,
+      0,
+      0,
+      1,
+      13
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      136,
+      9,
+      7,
+      4
+     ],
+     [
+      0,
+      0,
+      7,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      10,
+      83,
+      17,
+      12
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5,
+      9,
+      96,
+      3
+     ],
+     [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      8,
+      0,
+      4,
+      0,
+      108
+     ]
+    ],
+    "terms": 53,
+    "ci_image": {
+     "macro_f1": [
+      0.87062,
+      0.89878
+     ],
+     "accuracy": [
+      0.8726,
+      0.90142
+     ],
+     "balanced_accuracy": [
+      0.8736,
+      0.90142
+     ]
+    }
+   },
+   "LIB_D": {
+    "macro_f1": 0.8069207147114332,
+    "accuracy": 0.8119312436804853,
+    "balanced_accuracy": 0.8110182344048125,
+    "ece_15": 0.0435,
+    "brier": 0.2663,
+    "bray_curtis": 0.0268,
+    "per_class": {
+     "Aphanizomenon_flosaquae": {
+      "support": 139,
+      "recall": 0.8417,
+      "f1": 0.8448
+     },
+     "Apocalathium_malmogiense": {
+      "support": 140,
+      "recall": 0.9714,
+      "f1": 0.9544
+     },
+     "Chrysotila_roscoffensis": {
+      "support": 105,
+      "recall": 0.6762,
+      "f1": 0.6514
+     },
+     "Diatoma_tenuis": {
+      "support": 129,
+      "recall": 0.8372,
+      "f1": 0.8538
+     },
+     "Gymnodinium_corollarium": {
+      "support": 123,
+      "recall": 0.9024,
+      "f1": 0.881
+     },
+     "Kryptoperidium_foliaceum": {
+      "support": 193,
+      "recall": 0.8497,
+      "f1": 0.8865
+     },
+     "Levanderina_fissa": {
+      "support": 130,
+      "recall": 0.8615,
+      "f1": 0.8453
+     },
+     "Melosira_arctica": {
+      "support": 91,
+      "recall": 0.8462,
+      "f1": 0.8105
+     },
+     "Nephroselmis_pyriformis": {
+      "support": 124,
+      "recall": 0.9516,
+      "f1": 0.9183
+     },
+     "Peridiniella_catenata": {
+      "support": 114,
+      "recall": 0.886,
+      "f1": 0.8821
+     },
+     "Pseudopedinella_sp": {
+      "support": 163,
+      "recall": 0.7853,
+      "f1": 0.805
+     },
+     "Rhinomonas_nottbecki": {
+      "support": 156,
+      "recall": 0.7564,
+      "f1": 0.754
+     },
+     "Rhodomonas_salina": {
+      "support": 132,
+      "recall": 0.4924,
+      "f1": 0.5394
+     },
+     "Teleaulax_acuta": {
+      "support": 114,
+      "recall": 0.7632,
+      "f1": 0.7565
+     },
+     "Tetraselmis_sp": {
+      "support": 125,
+      "recall": 0.744,
+      "f1": 0.7209
+     }
+    },
+    "confusion": [
+     [
+      117,
+      0,
+      0,
+      10,
+      0,
+      0,
+      0,
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      136,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      71,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      1,
+      8,
+      8,
+      7
+     ],
+     [
+      13,
+      0,
+      0,
+      108,
+      0,
+      0,
+      0,
+      7,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      111,
+      0,
+      0,
+      0,
+      0,
+      6,
+      5,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      4,
+      0,
+      0,
+      2,
+      164,
+      20,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      4,
+      0,
+      0,
+      6,
+      6,
+      112,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      8,
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      77,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      118,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      4,
+      5,
+      2,
+      1,
+      0,
+      101,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      13,
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      128,
+      1,
+      4,
+      1,
+      13
+     ],
+     [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      118,
+      22,
+      10,
+      2
+     ],
+     [
+      0,
+      1,
+      10,
+      0,
+      1,
+      0,
+      0,
+      2,
+      1,
+      1,
+      5,
+      23,
+      65,
+      10,
+      13
+     ],
+     [
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      13,
+      8,
+      87,
+      1
+     ],
+     [
+      0,
+      0,
+      11,
+      0,
+      1,
+      0,
+      0,
+      0,
+      12,
+      1,
+      5,
+      1,
+      1,
+      0,
+      93
+     ]
+    ],
+    "terms": 37,
+    "ci_image": {
+     "macro_f1": [
+      0.78937,
+      0.82387
+     ],
+     "accuracy": [
+      0.79474,
+      0.82863
+     ],
+     "balanced_accuracy": [
+      0.79453,
+      0.82834
+     ]
+    }
+   },
+   "R4": {
+    "macro_f1": 0.8853104988079626,
+    "accuracy": 0.8867542972699697,
+    "balanced_accuracy": 0.8874686531508895,
+    "ece_15": 0.0215,
+    "brier": 0.1699,
+    "bray_curtis": 0.0228,
+    "per_class": {
+     "Aphanizomenon_flosaquae": {
+      "support": 139,
+      "recall": 0.8849,
+      "f1": 0.9111
+     },
+     "Apocalathium_malmogiense": {
+      "support": 140,
+      "recall": 0.9857,
+      "f1": 0.9753
+     },
+     "Chrysotila_roscoffensis": {
+      "support": 105,
+      "recall": 0.8095,
+      "f1": 0.8252
+     },
+     "Diatoma_tenuis": {
+      "support": 129,
+      "recall": 0.9225,
+      "f1": 0.9119
+     },
+     "Gymnodinium_corollarium": {
+      "support": 123,
+      "recall": 0.9512,
+      "f1": 0.9551
+     },
+     "Kryptoperidium_foliaceum": {
+      "support": 193,
+      "recall": 0.9067,
+      "f1": 0.9333
+     },
+     "Levanderina_fissa": {
+      "support": 130,
+      "recall": 0.9308,
+      "f1": 0.8963
+     },
+     "Melosira_arctica": {
+      "support": 91,
+      "recall": 0.967,
+      "f1": 0.9462
+     },
+     "Nephroselmis_pyriformis": {
+      "support": 124,
+      "recall": 1.0,
+      "f1": 0.9841
+     },
+     "Peridiniella_catenata": {
+      "support": 114,
+      "recall": 0.9386,
+      "f1": 0.9345
+     },
+     "Pseudopedinella_sp": {
+      "support": 163,
+      "recall": 0.8712,
+      "f1": 0.8659
+     },
+     "Rhinomonas_nottbecki": {
+      "support": 156,
+      "recall": 0.859,
+      "f1": 0.8562
+     },
+     "Rhodomonas_salina": {
+      "support": 132,
+      "recall": 0.6364,
+      "f1": 0.6914
+     },
+     "Teleaulax_acuta": {
+      "support": 114,
+      "recall": 0.8246,
+      "f1": 0.8069
+     },
+     "Tetraselmis_sp": {
+      "support": 125,
+      "recall": 0.824,
+      "f1": 0.7863
+     }
+    },
+    "confusion": [
+     [
+      123,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      138,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      85,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,
+      0,
+      1,
+      3,
+      7
+     ],
+     [
+      8,
+      0,
+      0,
+      119,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      117,
+      0,
+      0,
+      0,
+      0,
+      4,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      4,
+      0,
+      0,
+      0,
+      175,
+      12,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      4,
+      4,
+      121,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      88,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      124,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      6,
+      0,
+      0,
+      107,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      142,
+      0,
+      2,
+      1,
+      12
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      134,
+      12,
+      6,
+      3
+     ],
+     [
+      0,
+      0,
+      5,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      3,
+      13,
+      84,
+      15,
+      10
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      10,
+      7,
+      94,
+      2
+     ],
+     [
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      9,
+      0,
+      4,
+      0,
+      103
+     ]
+    ],
+    "terms": 53,
+    "ci_image": {
+     "macro_f1": [
+      0.87071,
+      0.8978
+     ],
+     "accuracy": [
+      0.87209,
+      0.8999
+     ],
+     "balanced_accuracy": [
+      0.87331,
+      0.90018
+     ]
+    }
+   },
+   "IMG": {
+    "macro_f1": 0.9700371522901589,
+    "accuracy": 0.9701718907987866,
+    "balanced_accuracy": 0.9704583070455283,
+    "ece_15": 0.0102,
+    "brier": 0.0434,
+    "bray_curtis": 0.0076,
+    "per_class": {
+     "Aphanizomenon_flosaquae": {
+      "support": 139,
+      "recall": 0.9928,
+      "f1": 0.9928
+     },
+     "Apocalathium_malmogiense": {
+      "support": 140,
+      "recall": 0.9929,
+      "f1": 0.9893
+     },
+     "Chrysotila_roscoffensis": {
+      "support": 105,
+      "recall": 0.9619,
+      "f1": 0.9484
+     },
+     "Diatoma_tenuis": {
+      "support": 129,
+      "recall": 1.0,
+      "f1": 0.9961
+     },
+     "Gymnodinium_corollarium": {
+      "support": 123,
+      "recall": 0.9837,
+      "f1": 0.9798
+     },
+     "Kryptoperidium_foliaceum": {
+      "support": 193,
+      "recall": 0.9689,
+      "f1": 0.9816
+     },
+     "Levanderina_fissa": {
+      "support": 130,
+      "recall": 0.9846,
+      "f1": 0.9808
+     },
+     "Melosira_arctica": {
+      "support": 91,
+      "recall": 0.978,
+      "f1": 0.9889
+     },
+     "Nephroselmis_pyriformis": {
+      "support": 124,
+      "recall": 0.9919,
+      "f1": 0.988
+     },
+     "Peridiniella_catenata": {
+      "support": 114,
+      "recall": 0.9912,
+      "f1": 0.9956
+     },
+     "Pseudopedinella_sp": {
+      "support": 163,
+      "recall": 0.9632,
+      "f1": 0.9602
+     },
+     "Rhinomonas_nottbecki": {
+      "support": 156,
+      "recall": 0.9551,
+      "f1": 0.9582
+     },
+     "Rhodomonas_salina": {
+      "support": 132,
+      "recall": 0.8939,
+      "f1": 0.9147
+     },
+     "Teleaulax_acuta": {
+      "support": 114,
+      "recall": 0.9386,
+      "f1": 0.9386
+     },
+     "Tetraselmis_sp": {
+      "support": 125,
+      "recall": 0.96,
+      "f1": 0.9375
+     }
+    },
+    "confusion": [
+     [
+      138,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      139,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      101,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      129,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      121,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      0,
+      1,
+      187,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      128,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      89,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      123,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      113,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      157,
+      0,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      149,
+      3,
+      3,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5,
+      118,
+      3,
+      4
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      3,
+      107,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      120
+     ]
+    ],
+    "ci_image": {
+     "macro_f1": [
+      0.96245,
+      0.97704
+     ],
+     "accuracy": [
+      0.96259,
+      0.97725
+     ],
+     "balanced_accuracy": [
+      0.96299,
+      0.97743
+     ]
+    }
+   }
+  },
+  "paired": {
+   "V2_minus_IMG": {
+    "macro_f1_diff_pp": -8.4,
+    "ci_pp_image": [
+     -9.99,
+     -6.94
+    ],
+    "accuracy_diff_pp": -8.24,
+    "primary_question": true
+   },
+   "V2_minus_LIB_D": {
+    "macro_f1_diff_pp": 7.91,
+    "ci_pp_image": [
+     6.19,
+     9.61
+    ],
+    "accuracy_diff_pp": 7.58,
+    "primary_question": true
+   },
+   "R4_minus_IMG": {
+    "macro_f1_diff_pp": -8.47,
+    "ci_pp_image": [
+     -10.07,
+     -7.01
+    ],
+    "accuracy_diff_pp": -8.34,
+    "primary_question": false
+   },
+   "LIB_D_minus_IMG": {
+    "macro_f1_diff_pp": -16.31,
+    "ci_pp_image": [
+     -18.14,
+     -14.48
+    ],
+    "accuracy_diff_pp": -15.82,
+    "primary_question": false
+   },
+   "V2_minus_R4": {
+    "macro_f1_diff_pp": 0.08,
+    "ci_pp_image": [
+     -0.88,
+     0.98
+    ],
+    "accuracy_diff_pp": 0.1,
+    "primary_question": false
+   }
+  }
+ },
+ "group_bootstrap": "not run: the manifest and file names carry no culture or sample identifier",
+ "library_nan_rate_fc": 0.0,
+ "noise_gated_share_fc": 0.0,
+ "frozen": {
+  "097_checked": 23,
+  "108_checked": 12
+ },
+ "published_context": {
+  "table3_no_adaptation_avg": {
+   "alexnet": 38.5,
+   "resnet18": 28.9
+  },
+  "table3_to_fc_no_adaptation": {
+   "ifcb_to_fc": {
+    "alexnet": 31.7,
+    "resnet18": 13.8
+   },
+   "cs_to_fc": {
+    "alexnet": 19.0,
+    "resnet18": 6.3
+   }
+  },
+  "table3_deep_meda": {
+   "avg_resnet": 67.0,
+   "cs_to_fc": {
+    "alexnet": 47.4,
+    "resnet": 43.1
+   }
+  },
+  "note": "accuracy, 80/20 random splits, unlabelled target images used for adaptation; context only"
+ },
+ "seconds": 1677
+}

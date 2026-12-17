@@ -1,0 +1,78 @@
+{
+ "score_dap_py_sha256": "f851218ee73b363b46061bfbf4721f9c2c0fb99213a7e52bb0803084b211ac36",
+ "front117_py_sha256": "1e9af15be6e4f71e8260b49be81d8091199132f3f85c96795e825fa10da0ad0d",
+ "libworker117_py_sha256": "2d6f0f6ef1bb1ca7262f057d11a2e7ee5029b0149dba4a21c58beebb820ef92a",
+ "amendment_sha256": "992be387e2055d266386c0cf2626228f0dbd7fe6ba5f37332bebb6cad607b606",
+ "manifest_sha256": "94ab64778877071bb4649804b4493c845f791df24abafce3f42de6dc9d64e795",
+ "specs": [
+  [
+   "V2",
+   "v2",
+   true
+  ],
+  [
+   "LIB_D",
+   "lib_d",
+   true
+  ],
+  [
+   "R4",
+   "r4",
+   false
+  ],
+  [
+   "IMG",
+   null,
+   null
+  ]
+ ],
+ "pairs": [
+  [
+   "V2",
+   "IMG"
+  ],
+  [
+   "V2",
+   "LIB_D"
+  ],
+  [
+   "R4",
+   "IMG"
+  ],
+  [
+   "LIB_D",
+   "IMG"
+  ],
+  [
+   "V2",
+   "R4"
+  ]
+ ],
+ "workers": 2,
+ "prerun": {
+  "written": "2026-12-08 01:09 IST, before the full pass; the script rewrote config.json at its end, so this block was merged back after the pass",
+  "scripts_sha256": {
+   "score_dap.py": "f851218ee73b363b46061bfbf4721f9c2c0fb99213a7e52bb0803084b211ac36",
+   "front117.py": "1e9af15be6e4f71e8260b49be81d8091199132f3f85c96795e825fa10da0ad0d",
+   "libworker117.py": "2d6f0f6ef1bb1ca7262f057d11a2e7ee5029b0149dba4a21c58beebb820ef92a",
+   "cpu_shim117.py": "aae4e34714d32d96bc66f88cf00159efe8b355bc84ba166d39a46707108308e7"
+  },
+  "scripts_identical_to_run117": {
+   "score_dap.py": true,
+   "front117.py": true,
+   "libworker117.py": true,
+   "cpu_shim117.py": true
+  },
+  "amendment_sha256": "992be387e2055d266386c0cf2626228f0dbd7fe6ba5f37332bebb6cad607b606",
+  "protocol_sha256": "8202fb37b24c1f6f59ada4430121d8dde7ff86c15495b664dd71ff41abcf3c60",
+  "frozen_json_sha256": {
+   "097": "6350e30bcf8e96a230df4194e5d63320a3ffebd5da26a2a54f0ea727967302d1",
+   "108": "3a4b8e6e71ead64351d4bfc9a8cbf4cafd0bbc7be1d116b089163995761b190d"
+  },
+  "seed": 42,
+  "bootstrap_draws": 2000,
+  "library_workers": 2,
+  "ebm_n_jobs": 4,
+  "device": "CUDA (RTX 4050) for the full pass; CPU shim only for the smoke test"
+ }
+}

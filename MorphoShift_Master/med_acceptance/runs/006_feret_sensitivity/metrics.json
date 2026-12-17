@@ -1,0 +1,12 @@
+{
+  "balanced_logistic": {
+    "macro_f1": 0.6064266163872823,
+    "macro_recall": 0.6501008016253087,
+    "accuracy": 0.612213106241562
+  },
+  "additive_ebm": {
+    "macro_f1": 0.6166795887554524,
+    "macro_recall": 0.673379381681753,
+    "accuracy": 0.6225984006646589
+  }
+}

@@ -1,0 +1,215 @@
+{
+ "prior_only_nll_by_fold": [
+  2.92051,
+  2.50512,
+  2.21632,
+  3.39293,
+  2.85957
+ ],
+ "declared": {
+  "folds": {
+   "named46": [
+    {
+     "nll": 0.3057,
+     "accuracy": 91.62,
+     "n_iter": 56,
+     "val_loss_min": 0.1132,
+     "val_loss_final": 0.1151,
+     "valid": true
+    },
+    {
+     "nll": 0.19815,
+     "accuracy": 93.79,
+     "n_iter": 60,
+     "val_loss_min": 0.1403,
+     "val_loss_final": 0.1441,
+     "valid": true
+    },
+    {
+     "nll": 0.11354,
+     "accuracy": 96.42,
+     "n_iter": 61,
+     "val_loss_min": 0.152,
+     "val_loss_final": 0.1554,
+     "valid": true
+    },
+    {
+     "nll": 7.09811,
+     "accuracy": 70.92,
+     "n_iter": 42,
+     "val_loss_min": 0.1665,
+     "val_loss_final": 93.2759,
+     "valid": false
+    },
+    {
+     "nll": 6.94795,
+     "accuracy": 71.17,
+     "n_iter": 34,
+     "val_loss_min": 0.1616,
+     "val_loss_final": 16.4651,
+     "valid": false
+    }
+   ],
+   "named_plus_residual50": [
+    {
+     "nll": 0.28979,
+     "accuracy": 92.02,
+     "n_iter": 53,
+     "val_loss_min": 0.1123,
+     "val_loss_final": 0.1163,
+     "valid": true
+    },
+    {
+     "nll": 0.18365,
+     "accuracy": 94.12,
+     "n_iter": 53,
+     "val_loss_min": 0.1305,
+     "val_loss_final": 0.1318,
+     "valid": true
+    },
+    {
+     "nll": 0.10929,
+     "accuracy": 96.66,
+     "n_iter": 53,
+     "val_loss_min": 0.1431,
+     "val_loss_final": 0.1458,
+     "valid": true
+    },
+    {
+     "nll": 2.53672,
+     "accuracy": 82.01,
+     "n_iter": 30,
+     "val_loss_min": 0.2031,
+     "val_loss_final": 33.4229,
+     "valid": false
+    },
+    {
+     "nll": 4.42201,
+     "accuracy": 79.5,
+     "n_iter": 33,
+     "val_loss_min": 0.149,
+     "val_loss_final": 25.1459,
+     "valid": false
+    }
+   ]
+  },
+  "nll_named46": 2.93391,
+  "nll_named_plus_residual50": 1.5092,
+  "delta_nats_per_crop": 1.42471,
+  "lo": 0.01551,
+  "hi": 3.336,
+  "delta_bits_per_crop": 2.05542,
+  "delta_by_fold": [
+   0.01592,
+   0.0145,
+   0.00425,
+   4.5614,
+   2.52594
+  ],
+  "all_folds_valid": false,
+  "rule_result": "inconclusive"
+ },
+ "stabilised": {
+  "folds": {
+   "named46": [
+    {
+     "nll": 0.25299,
+     "accuracy": 92.09,
+     "n_iter": 100,
+     "val_loss_min": 0.1055,
+     "val_loss_final": 0.1055,
+     "valid": true
+    },
+    {
+     "nll": 0.18228,
+     "accuracy": 94.03,
+     "n_iter": 100,
+     "val_loss_min": 0.1252,
+     "val_loss_final": 0.1252,
+     "valid": true
+    },
+    {
+     "nll": 0.11574,
+     "accuracy": 96.0,
+     "n_iter": 100,
+     "val_loss_min": 0.1384,
+     "val_loss_final": 0.1384,
+     "valid": true
+    },
+    {
+     "nll": 0.38633,
+     "accuracy": 90.3,
+     "n_iter": 100,
+     "val_loss_min": 0.128,
+     "val_loss_final": 0.128,
+     "valid": true
+    },
+    {
+     "nll": 0.26217,
+     "accuracy": 92.18,
+     "n_iter": 100,
+     "val_loss_min": 0.1145,
+     "val_loss_final": 0.1145,
+     "valid": true
+    }
+   ],
+   "named_plus_residual50": [
+    {
+     "nll": 0.24588,
+     "accuracy": 92.6,
+     "n_iter": 100,
+     "val_loss_min": 0.1051,
+     "val_loss_final": 0.1051,
+     "valid": true
+    },
+    {
+     "nll": 0.16663,
+     "accuracy": 94.36,
+     "n_iter": 100,
+     "val_loss_min": 0.1261,
+     "val_loss_final": 0.1261,
+     "valid": true
+    },
+    {
+     "nll": 0.10954,
+     "accuracy": 96.42,
+     "n_iter": 100,
+     "val_loss_min": 0.129,
+     "val_loss_final": 0.129,
+     "valid": true
+    },
+    {
+     "nll": 0.34923,
+     "accuracy": 91.01,
+     "n_iter": 100,
+     "val_loss_min": 0.1244,
+     "val_loss_final": 0.1244,
+     "valid": true
+    },
+    {
+     "nll": 0.24501,
+     "accuracy": 92.85,
+     "n_iter": 100,
+     "val_loss_min": 0.1031,
+     "val_loss_final": 0.1031,
+     "valid": true
+    }
+   ]
+  },
+  "nll_named46": 0.23991,
+  "nll_named_plus_residual50": 0.22326,
+  "delta_nats_per_crop": 0.01665,
+  "lo": 0.0059,
+  "hi": 0.03206,
+  "delta_bits_per_crop": 0.02402,
+  "delta_by_fold": [
+   0.00712,
+   0.01565,
+   0.0062,
+   0.03711,
+   0.01716
+  ],
+  "all_folds_valid": true,
+  "rule_result": "residual carries label information"
+ }
+}

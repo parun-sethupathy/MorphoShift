@@ -1,0 +1,5 @@
+# Train the mixed head for measured eccentricity edits
+
+Hold the mixed calibration samples, seeds, 23 concept values and frozen extractor fixed. Compare three training inputs for the same logistic head. The reference uses estimated values. The paired arm uses estimated and measured eccentricity for each ROI. The control substitutes a permuted estimate-to-measurement difference within each site and fits the same number of rows. All other columns stay unchanged. Divide each duplicated ROI's weight by two, account for that weight in feature standardization and match regularization to the original head. Use Med fitting references and early-WHOI measurements only.
+
+Score original and edited inputs on released later WHOI and Red Sea. Report coverage, fixed and broken decisions, paired acquisition-day intervals, and both edited and unedited F1. Require unedited F1 within 0.5 points of the original head and edited F1 at least one point above its own unedited performance on both sites. The paired arm must also beat the shuffled arm on edited inputs. The comparison is retrospective and cannot promote the model.

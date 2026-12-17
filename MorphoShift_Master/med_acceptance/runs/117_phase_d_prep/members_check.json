@@ -1,0 +1,540 @@
+{
+ "syke2022_zip_bytes": 508905214,
+ "syke2022_zip_md5": "7fadc894fa922a4e770937c9fb2ac08e",
+ "syke2022_zip_md5_matches_record": true,
+ "uto2021_zip_md5": "aaafe8b377ff8a8516ca65858c32440b",
+ "uto2021_zip_md5_matches_record": true,
+ "syke2022_archive_entries": 63126,
+ "syke2022_dir_entries": 51,
+ "syke2022_files": 63075,
+ "syke2022_top_dirs": [
+  [
+   "",
+   1
+  ],
+  [
+   "labeled_20201020",
+   63074
+  ]
+ ],
+ "syke2022_depths": [
+  [
+   1,
+   1
+  ],
+  [
+   3,
+   63074
+  ]
+ ],
+ "syke2022_nonmatching_names": [
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_1.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_10.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_11.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_12.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_13.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_14.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_15.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_16.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_17.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_18.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_19.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_2.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_3.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_4.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_5.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_6.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_7.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_8.png",
+  "labeled_20201020/Amylax_triacantha/Amylax_triacantha_9.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_10.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_100.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1000.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1001.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1002.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1003.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1004.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1005.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1006.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1007.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1008.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1009.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_101.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1010.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1011.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1012.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1013.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1014.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1015.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1016.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1017.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1018.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1019.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_102.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1020.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1021.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1022.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1023.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1024.png",
+  "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_1025.png"
+ ],
+ "syke2022_nonmatching_count": 63075,
+ "syke2022_extensions": [
+  [
+   ".pdf",
+   1
+  ],
+  [
+   ".png",
+   63074
+  ]
+ ],
+ "syke2022_folders": [
+  [
+   "",
+   1
+  ],
+  [
+   "Amylax_triacantha",
+   19
+  ],
+  [
+   "Aphanizomenon_flosaquae",
+   6989
+  ],
+  [
+   "Aphanothece_paralleliformis",
+   29
+  ],
+  [
+   "Beads",
+   125
+  ],
+  [
+   "Centrales_sp",
+   480
+  ],
+  [
+   "Ceratoneis_closterium",
+   45
+  ],
+  [
+   "Chaetoceros_sp",
+   1382
+  ],
+  [
+   "Chaetoceros_sp_single",
+   213
+  ],
+  [
+   "Chlorococcales",
+   95
+  ],
+  [
+   "Chroococcales",
+   142
+  ],
+  [
+   "Chroococcus_small",
+   827
+  ],
+  [
+   "Ciliata",
+   243
+  ],
+  [
+   "Cryptomonadales",
+   713
+  ],
+  [
+   "Cryptophyceae-Teleaulax",
+   6830
+  ],
+  [
+   "Cyclotella_choctawhatcheeana",
+   102
+  ],
+  [
+   "Cymbomonas_tetramitiformis",
+   199
+  ],
+  [
+   "Dinophyceae",
+   1433
+  ],
+  [
+   "Dinophysis_acuminata",
+   217
+  ],
+  [
+   "Dolichospermum-Anabaenopsis",
+   12280
+  ],
+  [
+   "Dolichospermum-Anabaenopsis-coiled",
+   2504
+  ],
+  [
+   "Euglenophyceae",
+   102
+  ],
+  [
+   "Eutreptiella_sp",
+   2247
+  ],
+  [
+   "Gonyaulax_verior",
+   22
+  ],
+  [
+   "Gymnodiniales",
+   69
+  ],
+  [
+   "Gymnodinium_like",
+   158
+  ],
+  [
+   "Heterocapsa_rotundata",
+   614
+  ],
+  [
+   "Heterocapsa_triquetra",
+   3276
+  ],
+  [
+   "Heterocyte",
+   263
+  ],
+  [
+   "Katablepharis_remigera",
+   54
+  ],
+  [
+   "Licmophora_sp",
+   74
+  ],
+  [
+   "Melosira_arctica",
+   43
+  ],
+  [
+   "Merismopedia_sp",
+   98
+  ],
+  [
+   "Mesodinium_rubrum",
+   1132
+  ],
+  [
+   "Monoraphidium_contortum",
+   327
+  ],
+  [
+   "Nitzschia_paleacea",
+   65
+  ],
+  [
+   "Nodularia_spumigena",
+   169
+  ],
+  [
+   "Oocystis_sp",
+   842
+  ],
+  [
+   "Oscillatoriales",
+   4440
+  ],
+  [
+   "Pauliella_taeniata",
+   119
+  ],
+  [
+   "Pennales_sp_thick",
+   210
+  ],
+  [
+   "Pennales_sp_thin",
+   781
+  ],
+  [
+   "Peridiniella_catenata_chain",
+   193
+  ],
+  [
+   "Peridiniella_catenata_single",
+   899
+  ],
+  [
+   "Prorocentrum_cordatum",
+   276
+  ],
+  [
+   "Pseudopedinella_sp",
+   379
+  ],
+  [
+   "Pyramimonas_sp",
+   1224
+  ],
+  [
+   "Skeletonema_marinoi",
+   4128
+  ],
+  [
+   "Snowella-Woronichinia",
+   2950
+  ],
+  [
+   "Thalassiosira_levanderi",
+   2537
+  ],
+  [
+   "Uroglenopsis_sp",
+   516
+  ]
+ ],
+ "syke2022_n_folders": 51,
+ "syke2022_n_bins": 0,
+ "syke2022_instruments": [],
+ "syke2022_date_range": [],
+ "syke2022_n_days": 0,
+ "syke2022_years": [],
+ "syke2022_bins_per_folder": {
+  "": 1,
+  "Amylax_triacantha": 1,
+  "Aphanizomenon_flosaquae": 1,
+  "Aphanothece_paralleliformis": 1,
+  "Beads": 1,
+  "Centrales_sp": 1,
+  "Ceratoneis_closterium": 1,
+  "Chaetoceros_sp": 1,
+  "Chaetoceros_sp_single": 1,
+  "Chlorococcales": 1,
+  "Chroococcales": 1,
+  "Chroococcus_small": 1,
+  "Ciliata": 1,
+  "Cryptomonadales": 1,
+  "Cryptophyceae-Teleaulax": 1,
+  "Cyclotella_choctawhatcheeana": 1,
+  "Cymbomonas_tetramitiformis": 1,
+  "Dinophyceae": 1,
+  "Dinophysis_acuminata": 1,
+  "Dolichospermum-Anabaenopsis": 1,
+  "Dolichospermum-Anabaenopsis-coiled": 1,
+  "Euglenophyceae": 1,
+  "Eutreptiella_sp": 1,
+  "Gonyaulax_verior": 1,
+  "Gymnodiniales": 1,
+  "Gymnodinium_like": 1,
+  "Heterocapsa_rotundata": 1,
+  "Heterocapsa_triquetra": 1,
+  "Heterocyte": 1,
+  "Katablepharis_remigera": 1,
+  "Licmophora_sp": 1,
+  "Melosira_arctica": 1,
+  "Merismopedia_sp": 1,
+  "Mesodinium_rubrum": 1,
+  "Monoraphidium_contortum": 1,
+  "Nitzschia_paleacea": 1,
+  "Nodularia_spumigena": 1,
+  "Oocystis_sp": 1,
+  "Oscillatoriales": 1,
+  "Pauliella_taeniata": 1,
+  "Pennales_sp_thick": 1,
+  "Pennales_sp_thin": 1,
+  "Peridiniella_catenata_chain": 1,
+  "Peridiniella_catenata_single": 1,
+  "Prorocentrum_cordatum": 1,
+  "Pseudopedinella_sp": 1,
+  "Pyramimonas_sp": 1,
+  "Skeletonema_marinoi": 1,
+  "Snowella-Woronichinia": 1,
+  "Thalassiosira_levanderi": 1,
+  "Uroglenopsis_sp": 1
+ },
+ "syke2022_dup_groups": 0,
+ "syke2022_dup_files": 0,
+ "syke2022_dup_groups_conflicting_folder": 0,
+ "syke2022_dup_folder_pairs": [],
+ "uto2021_member_rows": 151235,
+ "overlap_syke22_uto21_md5_files": 0,
+ "overlap_syke22_uto21_md5_by_folder": [],
+ "overlap_syke22_uto21_same_filename": 0,
+ "overlap_syke22_uto21_same_bin": 0,
+ "dap_manifest_sha256": "94ab64778877071bb4649804b4493c845f791df24abafce3f42de6dc9d64e795",
+ "dap_manifest_sha256_matches": true,
+ "dap_manifest_rows": 111924,
+ "dap_manifest_columns": [
+  "relpath",
+  "subset",
+  "instrument",
+  "label",
+  "bytes",
+  "sha256",
+  "width",
+  "height",
+  "mode",
+  "format",
+  "phash16",
+  "role"
+ ],
+ "dap_counts_branch_role": [
+  [
+   "lab/CS/source_early_stop",
+   1978
+  ],
+  [
+   "lab/CS/source_train",
+   11209
+  ],
+  [
+   "lab/FC/reserved_test",
+   17808
+  ],
+  [
+   "lab/IFCB/development",
+   16476
+  ],
+  [
+   "sea/CS/deferred_sea",
+   12831
+  ],
+  [
+   "sea/IFCB/deferred_sea",
+   51622
+  ]
+ ],
+ "dap_mode_format": [
+  [
+   "lab/CS/L/JPEG/256x256",
+   13187
+  ],
+  [
+   "lab/FC/RGB/PNG/256x256",
+   17808
+  ],
+  [
+   "lab/IFCB/L/PNG/256x256",
+   16476
+  ],
+  [
+   "sea/CS/L/JPEG/256x256",
+   12831
+  ],
+  [
+   "sea/IFCB/L/PNG/256x256",
+   51622
+  ]
+ ],
+ "dap_lab_counts": {
+  "Aphanizomenon_flosaquae": {
+   "CS:source_early_stop": 139,
+   "CS:source_train": 787,
+   "FC:reserved_test": 1138,
+   "IFCB:development": 1088
+  },
+  "Apocalathium_malmogiense": {
+   "CS:source_early_stop": 140,
+   "CS:source_train": 796,
+   "FC:reserved_test": 1647,
+   "IFCB:development": 1003
+  },
+  "Chrysotila_roscoffensis": {
+   "CS:source_early_stop": 105,
+   "CS:source_train": 596,
+   "FC:reserved_test": 453,
+   "IFCB:development": 1064
+  },
+  "Diatoma_tenuis": {
+   "CS:source_early_stop": 129,
+   "CS:source_train": 733,
+   "FC:reserved_test": 939,
+   "IFCB:development": 1376
+  },
+  "Gymnodinium_corollarium": {
+   "CS:source_early_stop": 123,
+   "CS:source_train": 695,
+   "FC:reserved_test": 2618,
+   "IFCB:development": 1072
+  },
+  "Kryptoperidium_foliaceum": {
+   "CS:source_early_stop": 193,
+   "CS:source_train": 1092,
+   "FC:reserved_test": 1030,
+   "IFCB:development": 1075
+  },
+  "Levanderina_fissa": {
+   "CS:source_early_stop": 130,
+   "CS:source_train": 740,
+   "FC:reserved_test": 867,
+   "IFCB:development": 1001
+  },
+  "Melosira_arctica": {
+   "CS:source_early_stop": 91,
+   "CS:source_train": 517,
+   "FC:reserved_test": 826,
+   "IFCB:development": 1002
+  },
+  "Nephroselmis_pyriformis": {
+   "CS:source_early_stop": 124,
+   "CS:source_train": 702,
+   "FC:reserved_test": 286,
+   "IFCB:development": 1326
+  },
+  "Peridiniella_catenata": {
+   "CS:source_early_stop": 114,
+   "CS:source_train": 643,
+   "FC:reserved_test": 585,
+   "IFCB:development": 1250
+  },
+  "Pseudopedinella_sp": {
+   "CS:source_early_stop": 163,
+   "CS:source_train": 925,
+   "FC:reserved_test": 1849,
+   "IFCB:development": 1018
+  },
+  "Rhinomonas_nottbecki": {
+   "CS:source_early_stop": 156,
+   "CS:source_train": 881,
+   "FC:reserved_test": 1394,
+   "IFCB:development": 1001
+  },
+  "Rhodomonas_salina": {
+   "CS:source_early_stop": 132,
+   "CS:source_train": 745,
+   "FC:reserved_test": 2232,
+   "IFCB:development": 1149
+  },
+  "Teleaulax_acuta": {
+   "CS:source_early_stop": 114,
+   "CS:source_train": 648,
+   "FC:reserved_test": 486,
+   "IFCB:development": 1011
+  },
+  "Tetraselmis_sp": {
+   "CS:source_early_stop": 125,
+   "CS:source_train": 709,
+   "FC:reserved_test": 1458,
+   "IFCB:development": 1040
+  }
+ },
+ "dap_files_missing": 0,
+ "dap_files_hash_mismatch": 0,
+ "dap_files_hash_mismatch_list": [],
+ "dap_disk_files": 111924,
+ "dap_disk_not_in_manifest": [],
+ "dap_disk_not_in_manifest_count": 0,
+ "dap_fc_unique_sha": 17808,
+ "dap_fc_within_dup_groups": 0,
+ "dap_fc_overlap_other_sha_files": 0,
+ "dap_fc_overlap_other_by_role": [],
+ "sea_ifcb_files": 51622,
+ "overlap_syke22_seaifcb_md5_files": 0,
+ "overlap_syke22_seaifcb_by_folder": [],
+ "overlap_uto21_seaifcb_md5_files": 0,
+ "overlap_syke22_any_dap_md5_files": 0,
+ "decoder_modules_loaded": []
+}

@@ -1,0 +1,66 @@
+{
+ "top1_same_label": {
+  "overall_pct": 84.95,
+  "class_mean_pct": 82.17,
+  "per_class_pct": {
+   "Asterionellopsis_cf._glacialis": 91.88,
+   "Centric_diatoms": 85.33,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 38.04,
+   "Chaetoceros_spp": 89.29,
+   "Cryptophyceae": 96.03,
+   "Haslea_silbo": 96.98,
+   "Hemiaulus_hauckii_Hemiaulus_sinensis": 89.43,
+   "Leptocylindrus_spp": 79.28,
+   "Proboscia_spp._Rhizosolenia_spp": 55.97,
+   "Prorocentrum_redfieldii": 91.46,
+   "Pyramimonas_spp": 77.46,
+   "Scrippsiella_acuminata_like": 89.87,
+   "Tenuicylindrus_belgicus": 95.08,
+   "Thalassionema_spp": 75.96,
+   "Thalassiosira_gravida": 80.53
+  }
+ },
+ "top5_any_same_label": {
+  "overall_pct": 94.56,
+  "class_mean_pct": 92.77,
+  "per_class_pct": {
+   "Asterionellopsis_cf._glacialis": 98.7,
+   "Centric_diatoms": 95.44,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 71.25,
+   "Chaetoceros_spp": 97.75,
+   "Cryptophyceae": 98.43,
+   "Haslea_silbo": 99.18,
+   "Hemiaulus_hauckii_Hemiaulus_sinensis": 97.39,
+   "Leptocylindrus_spp": 94.07,
+   "Proboscia_spp._Rhizosolenia_spp": 76.27,
+   "Prorocentrum_redfieldii": 96.23,
+   "Pyramimonas_spp": 91.09,
+   "Scrippsiella_acuminata_like": 98.29,
+   "Tenuicylindrus_belgicus": 98.86,
+   "Thalassionema_spp": 87.24,
+   "Thalassiosira_gravida": 91.39
+  }
+ },
+ "top5_same_label_share": {
+  "overall_pct": 81.1,
+  "class_mean_pct": 77.82,
+  "per_class_pct": {
+   "Asterionellopsis_cf._glacialis": 87.11,
+   "Centric_diatoms": 82.59,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 35.22,
+   "Chaetoceros_spp": 87.68,
+   "Cryptophyceae": 95.49,
+   "Haslea_silbo": 96.57,
+   "Hemiaulus_hauckii_Hemiaulus_sinensis": 82.65,
+   "Leptocylindrus_spp": 75.62,
+   "Proboscia_spp._Rhizosolenia_spp": 51.19,
+   "Prorocentrum_redfieldii": 88.18,
+   "Pyramimonas_spp": 67.42,
+   "Scrippsiella_acuminata_like": 87.44,
+   "Tenuicylindrus_belgicus": 93.39,
+   "Thalassionema_spp": 64.84,
+   "Thalassiosira_gravida": 71.97
+  }
+ },
+ "top1_same_as_model_prediction_pct": 84.24
+}

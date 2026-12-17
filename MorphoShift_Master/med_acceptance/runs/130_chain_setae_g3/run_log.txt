@@ -1,0 +1,150 @@
+10:04:58 panel written
+10:06:47 measure clean: chunk 1 of 74 (41s)
+10:14:33 measure clean: chunk 11 of 74 (507s)
+10:16:31 measure clean: chunk 21 of 74 (625s)
+10:22:35 measure clean: chunk 31 of 74 (989s)
+10:28:10 measure clean: chunk 41 of 74 (1325s)
+10:35:27 measure clean: chunk 51 of 74 (1761s)
+10:42:09 measure clean: chunk 61 of 74 (2163s)
+10:55:47 measure clean: chunk 71 of 74 (2981s)
+10:59:26 measure clean done: 36983 crops, 0 errors, all-NaN rows 0, median 0.079s per crop
+10:59:52 measure noise03: chunk 1 of 55 (26s)
+11:05:53 measure noise03: chunk 11 of 55 (387s)
+11:11:04 measure noise03: chunk 21 of 55 (698s)
+11:15:20 measure noise03: chunk 31 of 55 (954s)
+11:22:47 measure noise03: chunk 41 of 55 (1401s)
+11:33:47 measure noise03: chunk 51 of 55 (2061s)
+11:50:19 measure noise03 done: 27385 crops, 0 errors, all-NaN rows 0, median 0.080s per crop
+19:38:27 EBM fit started G3 42 0 in0
+19:38:27 EBM fit started G3 42 0 in1
+19:53:02 A1b fold 836s terms 68 non-monotone 0
+19:53:02 EBM fit G3 seed 42 fold 0 in1: 836s
+19:53:10 A1b fold 845s terms 68 non-monotone 0
+19:53:10 EBM fit G3 seed 42 fold 0 in0: 845s
+19:53:12 EBM fit started G3 42 0 in2
+19:53:27 EBM fit started G3 42 0 outer
+20:01:26 A1b fold 481s terms 68 non-monotone 0
+20:01:26 EBM fit G3 seed 42 fold 0 in2: 481s
+20:01:43 EBM fit started G3 42 1 in0
+20:06:02 A1b fold 737s terms 68 non-monotone 0
+20:06:02 EBM fit G3 seed 42 fold 0 outer: 737s
+20:07:48 post G3 seed 42 fold 0: macro-F1 93.50, with layer 94.20
+20:07:48 EBM fit started G3 42 1 in1
+20:09:45 A1b fold 462s terms 68 non-monotone 0
+20:09:45 EBM fit G3 seed 42 fold 1 in0: 462s
+20:10:03 EBM fit started G3 42 1 in2
+20:15:39 A1b fold 454s terms 68 non-monotone 0
+20:15:39 EBM fit G3 seed 42 fold 1 in1: 454s
+20:15:48 EBM fit started G3 42 1 outer
+20:18:57 A1b fold 515s terms 68 non-monotone 0
+20:18:58 EBM fit G3 seed 42 fold 1 in2: 515s
+20:19:03 EBM fit started G3 42 2 in0
+20:28:41 A1b fold 557s terms 68 non-monotone 0
+20:28:41 EBM fit G3 seed 42 fold 2 in0: 557s
+20:28:48 EBM fit started G3 42 2 in1
+20:28:49 A1b fold 762s terms 68 non-monotone 0
+20:28:49 EBM fit G3 seed 42 fold 1 outer: 762s
+20:30:24 post G3 seed 42 fold 1: macro-F1 92.69, with layer 93.92
+20:30:24 EBM fit started G3 42 2 in2
+20:36:46 A1b fold 462s terms 68 non-monotone 0
+20:36:46 EBM fit G3 seed 42 fold 2 in1: 462s
+20:36:54 EBM fit started G3 42 2 outer
+20:39:05 A1b fold 500s terms 68 non-monotone 0
+20:39:06 EBM fit G3 seed 42 fold 2 in2: 500s
+20:39:09 EBM fit started G3 42 3 in0
+20:48:04 A1b fold 516s terms 68 non-monotone 0
+20:48:04 EBM fit G3 seed 42 fold 3 in0: 516s
+20:48:09 EBM fit started G3 42 3 in1
+20:48:20 A1b fold 665s terms 68 non-monotone 0
+20:48:20 EBM fit G3 seed 42 fold 2 outer: 665s
+20:49:40 post G3 seed 42 fold 2: macro-F1 89.92, with layer 91.73
+20:49:40 EBM fit started G3 42 3 in2
+20:58:04 A1b fold 582s terms 68 non-monotone 0
+20:58:04 EBM fit G3 seed 42 fold 3 in1: 582s
+20:58:10 EBM fit started G3 42 3 outer
+20:58:30 A1b fold 510s terms 68 non-monotone 0
+20:58:30 EBM fit G3 seed 42 fold 3 in2: 510s
+20:58:40 EBM fit started G3 42 4 in0
+21:08:20 A1b fold 558s terms 68 non-monotone 0
+21:08:20 EBM fit G3 seed 42 fold 4 in0: 558s
+21:08:25 EBM fit started G3 42 4 in1
+21:10:56 A1b fold 749s terms 68 non-monotone 0
+21:10:56 EBM fit G3 seed 42 fold 3 outer: 749s
+21:12:31 post G3 seed 42 fold 3: macro-F1 94.25, with layer 92.48
+21:12:31 EBM fit started G3 42 4 in2
+21:15:05 A1b fold 381s terms 68 non-monotone 0
+21:15:06 EBM fit G3 seed 42 fold 4 in1: 381s
+21:15:16 EBM fit started G3 42 4 outer
+21:21:31 A1b fold 519s terms 68 non-monotone 0
+21:21:32 EBM fit G3 seed 42 fold 4 in2: 519s
+21:21:46 EBM fit started A11 42 0 in0
+21:28:03 A1b fold 746s terms 68 non-monotone 0
+21:28:03 EBM fit G3 seed 42 fold 4 outer: 746s
+21:29:23 post G3 seed 42 fold 4: macro-F1 91.33, with layer 92.92
+21:29:23 EBM fit started A11 42 0 in1
+21:29:35 A0 fold 448s terms 72 non-monotone 0
+21:29:35 EBM fit A11 seed 42 fold 0 in0: 448s
+21:29:38 EBM fit started A11 42 0 in2
+21:38:17 A0 fold 518s terms 72 non-monotone 0
+21:38:17 EBM fit A11 seed 42 fold 0 in1: 518s
+21:38:21 A0 fold 510s terms 72 non-monotone 0
+21:38:21 EBM fit A11 seed 42 fold 0 in2: 510s
+21:38:23 EBM fit started A11 42 0 outer
+21:38:23 EBM fit started A11 42 1 in0
+21:49:06 A0 fold 632s terms 72 non-monotone 0
+21:49:06 EBM fit A11 seed 42 fold 1 in0: 632s
+21:49:23 EBM fit started A11 42 1 in1
+21:50:59 A0 fold 745s terms 72 non-monotone 0
+21:50:59 EBM fit A11 seed 42 fold 0 outer: 745s
+21:52:27 post A11 seed 42 fold 0: macro-F1 95.00, with layer 95.06
+21:52:27 EBM fit started A11 42 1 in2
+21:57:28 A0 fold 472s terms 72 non-monotone 0
+21:57:28 EBM fit A11 seed 42 fold 1 in1: 472s
+21:57:42 EBM fit started A11 42 1 outer
+22:01:29 A0 fold 520s terms 72 non-monotone 0
+22:01:29 EBM fit A11 seed 42 fold 1 in2: 520s
+22:01:42 EBM fit started A11 42 2 in0
+22:11:28 A0 fold 803s terms 72 non-monotone 0
+22:11:28 EBM fit A11 seed 42 fold 1 outer: 803s
+22:11:34 A0 fold 571s terms 72 non-monotone 0
+22:11:34 EBM fit A11 seed 42 fold 2 in0: 571s
+22:12:30 post A11 seed 42 fold 1: macro-F1 93.92, with layer 94.47
+22:12:30 EBM fit started A11 42 2 in1
+22:12:30 EBM fit started A11 42 2 in2
+22:21:54 A0 fold 553s terms 72 non-monotone 0
+22:21:54 EBM fit A11 seed 42 fold 2 in2: 553s
+22:21:56 A0 fold 554s terms 72 non-monotone 0
+22:21:56 EBM fit A11 seed 42 fold 2 in1: 555s
+22:22:00 EBM fit started A11 42 2 outer
+22:22:00 EBM fit started A11 42 3 in0
+22:30:54 A0 fold 522s terms 72 non-monotone 0
+22:30:54 EBM fit A11 seed 42 fold 3 in0: 522s
+22:31:00 EBM fit started A11 42 3 in1
+22:35:34 A0 fold 803s terms 72 non-monotone 0
+22:35:35 EBM fit A11 seed 42 fold 2 outer: 803s
+22:37:08 post A11 seed 42 fold 2: macro-F1 91.59, with layer 92.73
+22:37:08 EBM fit started A11 42 3 in2
+22:41:24 A0 fold 600s terms 72 non-monotone 0
+22:41:24 EBM fit A11 seed 42 fold 3 in1: 600s
+22:41:38 EBM fit started A11 42 3 outer
+22:48:15 A0 fold 644s terms 72 non-monotone 0
+22:48:15 EBM fit A11 seed 42 fold 3 in2: 645s
+22:48:23 EBM fit started A11 42 4 in0
+23:03:44 A0 fold 1294s terms 72 non-monotone 0
+23:03:44 EBM fit A11 seed 42 fold 3 outer: 1294s
+23:03:50 A0 fold 875s terms 72 non-monotone 0
+23:03:50 EBM fit A11 seed 42 fold 4 in0: 875s
+23:04:46 post A11 seed 42 fold 3: macro-F1 95.31, with layer 93.45
+23:04:46 EBM fit started A11 42 4 in1
+23:04:46 EBM fit started A11 42 4 in2
+23:14:24 A0 fold 559s terms 72 non-monotone 0
+23:14:24 EBM fit A11 seed 42 fold 4 in1: 559s
+23:14:31 EBM fit started A11 42 4 outer
+23:14:48 A0 fold 582s terms 72 non-monotone 0
+23:14:48 EBM fit A11 seed 42 fold 4 in2: 582s
+23:21:32 A0 fold 402s terms 72 non-monotone 0
+23:21:32 EBM fit A11 seed 42 fold 4 outer: 402s
+23:22:38 post A11 seed 42 fold 4: macro-F1 91.73, with layer 92.57
+23:22:39 A11 futility check seed 42 {'rules_seed42': {'1_seed42_gain_ge_0.30': True, '2_seed44_gain_gt_0': None, '3_seed42_lower_bound_gt_-0.25': True, '4_fixes_gt_breaks_seed42': True, '5_noise03_drop_rise_le_0.50': False, '6_residual_share_le_10pct': True}, 'failed': ['5_noise03_drop_rise_le_0.50'], 'run_seed44': False, 'seed42_gain_pp': 0.44384400257092693, 'ci': [0.13161311727220876, 0.8122989454748561], 'fixes': 446, 'breaks': 320, 'noise03_drop_rise_pp': 0.6844326242136702, 'residual_share': 0.06290007680017116}
+23:22:44 report written
+23:22:44 EXIT=0 run 130 complete

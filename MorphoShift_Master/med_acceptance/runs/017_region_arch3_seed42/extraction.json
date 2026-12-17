@@ -1,0 +1,10 @@
+{
+  "images": 6000,
+  "seconds": 770.6567166999448,
+  "cache_bytes": 12288128,
+  "peak_gpu_gib": 0.3610706329345703,
+  "fallbacks": 0,
+  "median_top_two_energy_coverage": 0.7375432848930359,
+  "sample_sha256": "b14f9b21c6b3930b659923d89beb7993be47901f25beadb9f92cf0bd1bba1e5e",
+  "reserved_test_evaluated": false
+}

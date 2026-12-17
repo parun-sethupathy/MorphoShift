@@ -1,0 +1,110 @@
+{
+ "split_sha256": "cee2fa301502a8a16815a19f0e1f8afd04064cb20642797c920afd6131700161",
+ "code_sha256": "044e83ce77b89c5fad6e7bb0aac00af5ce754369676380c96144ae32c7421fbf",
+ "feature_cache_sha256": "179d241c186097a4ae97df2f85efe09fbd8fd011e481532a63123c94db260949",
+ "symmetry_sha256": "d8df534c80b5e4294a026b74d67cd3614b63a062a4c09431264c0518aa198ae8",
+ "reference_ebm_sha256": "f3b1134a96804b1261651869db360388630cb1e2b0561d48a39fccbe3f0ed04f",
+ "cohort": "training role only",
+ "crops": 27385,
+ "days": 42,
+ "outer": "random 14/14/14 day assignment, numpy default_rng(44), first draw with all 15 classes per assessment fold and 20-45% of crops; accepted draw 1",
+ "inner": "StratifiedGroupKFold(3, shuffle, seed 43) inside each outer fitting portion",
+ "fold_sizes": [
+  [
+   18707,
+   8678
+  ],
+  [
+   15144,
+   12241
+  ],
+  [
+   20919,
+   6466
+  ]
+ ],
+ "schema": [
+  "Area",
+  "Eccentricity",
+  "Solidity",
+  "numBlobs",
+  "FeretDiameter",
+  "MinorAxisLength",
+  "Extent",
+  "Area_over_PerimeterSquared",
+  "texture_entropy",
+  "texture_average_contrast",
+  "texture_average_gray_level",
+  "mirror_asymmetry_over_span",
+  "half_turn_asymmetry_over_span",
+  "quarter_turn_asymmetry_over_span",
+  "gray_level_skew",
+  "estimated_biovolume",
+  "grid_edge_density",
+  "grid_edge_alignment",
+  "grid_repetition_strength",
+  "contrast_vertical_reflection_difference",
+  "contrast_horizontal_reflection_difference",
+  "contrast_half_turn_difference",
+  "contrast_quarter_turn_difference"
+ ],
+ "device": "cuda",
+ "torch": "2.8.0+cu128",
+ "development_scored": false,
+ "reserved_test_evaluated": false,
+ "arms": [
+  "R",
+  "E"
+ ],
+ "purpose": "pre-declared repeat: near-threshold gaps at outer seed 42",
+ "assessment_days": [
+  [
+   "Ammontatura|20231018",
+   "LTER-MC|20221124",
+   "LTER-MC|20230330",
+   "LTER-MC|20230623",
+   "LTER-MC|20230901",
+   "LTER-MC|20231010",
+   "LTER-MC|20231212",
+   "LTER-MC|20240124",
+   "LTER-MC|20240214",
+   "LTER-MC|20240215",
+   "LTER-MC|20240614",
+   "LTER-MC|20250204",
+   "Sarno river|20231017",
+   "Torre del Greco|20240206"
+  ],
+  [
+   "Capri canyon|20221207",
+   "LTER-MC|20221125",
+   "LTER-MC|20230112",
+   "LTER-MC|20230207",
+   "LTER-MC|20230214",
+   "LTER-MC|20230223",
+   "LTER-MC|20230228",
+   "LTER-MC|20231109",
+   "LTER-MC|20240129",
+   "LTER-MC|20240227",
+   "LTER-MC|20240404",
+   "LTER-MC|20240506",
+   "Sarno river|20230719",
+   "Sarno river|20240205"
+  ],
+  [
+   "Ammontatura|20230720",
+   "Capri canyon|20250224",
+   "LTER-MC|20230131",
+   "LTER-MC|20230912",
+   "LTER-MC|20231018",
+   "LTER-MC|20240220",
+   "LTER-MC|20240308",
+   "LTER-MC|20240422",
+   "LTER-MC|20250121",
+   "LTER-MC|20250205",
+   "Napoli Porto|20231018",
+   "Napoli Porto|20240206",
+   "Napoli Porto|20240618",
+   "Torre del Greco|20231017"
+  ]
+ ]
+}

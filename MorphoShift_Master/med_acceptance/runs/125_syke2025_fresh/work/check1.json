@@ -1,0 +1,23 @@
+{
+ "n": 512,
+ "failed": 0,
+ "direct_max_abs_diff": 0.0,
+ "direct_allclose_atol_1e-6": true,
+ "gate_equal": true,
+ "gated_crops": 0,
+ "x_min_cosine_vs_run099": 0.9999998650515193,
+ "agreement_with_run123_pct": {
+  "V3": 100.0,
+  "V3_no_offsets": 100.0,
+  "IMG092_A6": 100.0,
+  "LIB_R4_v2": 100.0
+ },
+ "comparison_code_reproduces_run099": {
+  "diff_pp": -2.43,
+  "lo_pp": -4.81,
+  "hi_pp": 0.2,
+  "fixes": 3728,
+  "breaks": 6106
+ },
+ "passed": true
+}

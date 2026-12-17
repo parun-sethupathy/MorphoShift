@@ -1,0 +1,79 @@
+{
+  "models": {
+    "clean": {
+      "macro_f1": 0.4918478052731463,
+      "accuracy": 0.4012,
+      "out_of_slice": 0.3992,
+      "recall": {
+        "Chaetoceros_spp": 0.548,
+        "Leptocylindrus_spp": 0.234,
+        "Proboscia_spp._Rhizosolenia_spp": 0.24,
+        "Pyramimonas_spp": 0.588,
+        "Thalassionema_spp": 0.396
+      },
+      "nmae": 0.3811392255458093,
+      "per_concept_nmae": {
+        "Area": 0.362533218506727,
+        "Eccentricity": 0.5052567434503045,
+        "Solidity": 0.37528531296156825,
+        "numBlobs": 0.44628305581069055,
+        "MinorAxisLength": 0.321460720757785,
+        "Extent": 0.27601630178778125
+      },
+      "edit": {
+        "before_f1": 0.49147962136707246,
+        "after_f1": 0.5029122147064017,
+        "fixed": 76,
+        "broken": 49,
+        "f1_change_95": [
+          0.0021569363360792056,
+          0.02096241845287153
+        ],
+        "net_fraction_95": [
+          0.0019943957556799495,
+          0.019536149209046404
+        ]
+      }
+    },
+    "noise": {
+      "macro_f1": 0.4961172098182862,
+      "accuracy": 0.4076,
+      "out_of_slice": 0.3624,
+      "recall": {
+        "Chaetoceros_spp": 0.616,
+        "Leptocylindrus_spp": 0.284,
+        "Proboscia_spp._Rhizosolenia_spp": 0.294,
+        "Pyramimonas_spp": 0.43,
+        "Thalassionema_spp": 0.414
+      },
+      "nmae": 0.38147592054056706,
+      "per_concept_nmae": {
+        "Area": 0.3581801501294543,
+        "Eccentricity": 0.5277150171941075,
+        "Solidity": 0.379991448805195,
+        "numBlobs": 0.4501451117810557,
+        "MinorAxisLength": 0.28975195869420034,
+        "Extent": 0.28307183663939056
+      },
+      "edit": {
+        "before_f1": 0.49579244316440557,
+        "after_f1": 0.5183636271733467,
+        "fixed": 90,
+        "broken": 34,
+        "f1_change_95": [
+          0.01310406073908678,
+          0.031653547452532516
+        ],
+        "net_fraction_95": [
+          0.0136986301369863,
+          0.03127534672272218
+        ]
+      }
+    }
+  },
+  "noise_filter_rate": 1.0,
+  "training_gain_95": [
+    -0.010891268724037315,
+    0.019276680952269715
+  ]
+}

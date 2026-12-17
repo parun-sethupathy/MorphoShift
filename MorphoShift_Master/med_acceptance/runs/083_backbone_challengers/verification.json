@@ -1,0 +1,21 @@
+{
+  "replayed": [
+    "swin_tiny",
+    "swin_base",
+    "convnext_v2_base",
+    "beit_v2_base",
+    "davit_base",
+    "pvt_v2_b5",
+    "tnt_base"
+  ],
+  "score_rois": 1000,
+  "conditions": [
+    "clean",
+    "noise03"
+  ],
+  "station_days": 9,
+  "concept_dimensions": [
+    16,
+    7
+  ]
+}

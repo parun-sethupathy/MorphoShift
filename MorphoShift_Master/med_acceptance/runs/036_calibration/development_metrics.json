@@ -1,0 +1,17 @@
+{
+  "temperature": 0.776477988584073,
+  "raw": {
+    "nll": 0.3607929812548137,
+    "ece_15_equal_width": 0.0297996618424596,
+    "multiclass_brier": 0.17914789641555318
+  },
+  "calibrated": {
+    "nll": 0.3649348085644014,
+    "ece_15_equal_width": 0.015009830607354252,
+    "multiclass_brier": 0.1781468637767162
+  },
+  "class_decisions_changed": 0,
+  "promote": false,
+  "reserved_test_evaluated": false,
+  "da_flowcam_evaluated": false
+}

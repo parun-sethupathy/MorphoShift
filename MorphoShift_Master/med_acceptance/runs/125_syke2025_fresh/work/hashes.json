@@ -1,0 +1,17 @@
+{
+ "run108": {
+  "checked": 12,
+  "mismatches": 0
+ },
+ "run122": {
+  "checked": 67,
+  "mismatches": 0
+ },
+ "run092_image_head_matches_run118": true,
+ "run044_estimators_match_run090": true,
+ "syke2025_archive_md5_matches": true,
+ "uto_archive_md5_matches": true,
+ "syke2022_archive_md5_matches": true,
+ "mapping_csv_sha256_matches_amendment": true,
+ "amendment_sha256": "7f3e27aa67e17f40a7bd4cebca86f9c59ef8bdd0d0520cb17a2b7e184cca8ecf"
+}

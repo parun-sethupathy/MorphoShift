@@ -1,0 +1,60 @@
+{
+  "winner": "wider",
+  "source_validation_nmae": {
+    "baseline": [
+      0.2999870427935139,
+      0.29021117518139566,
+      0.2901825672659084
+    ],
+    "longer": [
+      0.2806752100923757,
+      0.274346924827869,
+      0.2800611700398674
+    ],
+    "wider": [
+      0.2653797043653085,
+      0.2670955267913179,
+      0.2635890318435356
+    ],
+    "symmetry_cues": [
+      0.28883107159461985,
+      0.28438878545016405,
+      0.28331103087387177
+    ]
+  },
+  "options": {
+    "baseline": [
+      "mlp",
+      20,
+      false
+    ],
+    "longer": [
+      "mlp",
+      60,
+      false
+    ],
+    "wider": [
+      "wide",
+      40,
+      false
+    ],
+    "symmetry_cues": [
+      "mlp",
+      20,
+      true
+    ]
+  },
+  "acceptance": "3% lower mean normalized error and 2 of 3 seeds improved",
+  "source_validation_days": [
+    "LTER-MC|20221124",
+    "LTER-MC|20230207",
+    "LTER-MC|20230623",
+    "LTER-MC|20231212",
+    "LTER-MC|20240227",
+    "LTER-MC|20240308",
+    "LTER-MC|20240506",
+    "LTER-MC|20240614",
+    "Sarno river|20240205"
+  ],
+  "eval_sha256": "bb7091cf81fe8fd786fa07cbc0f6169e771d908fed3038116612b884f23bd961"
+}

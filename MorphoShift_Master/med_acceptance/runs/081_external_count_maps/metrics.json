@@ -1,0 +1,116 @@
+{
+  "overall": {
+    "crops": 301,
+    "dates": 45,
+    "arms": {
+      "all": {
+        "errors": {
+          "all_uniform_all": 0.10851888199186109,
+          "all_uniform_occupied": 0.9479454351481457,
+          "all_total_grid_all": 0.10106607949963463,
+          "all_total_grid_occupied": 0.8919406746711953,
+          "all_box_grid_all": 0.03919603801408288,
+          "all_box_grid_occupied": 0.39226580303536485
+        },
+        "relative_occupied_tile_mae_gain": 0.5602108815365219,
+        "mae_gain_95": [
+          0.4607515132352488,
+          0.5295546426368202
+        ],
+        "passing": true
+      },
+      "other_genera": {
+        "errors": {
+          "other_genera_uniform_all": 0.11996438362863758,
+          "other_genera_uniform_occupied": 0.9348598677469661,
+          "other_genera_total_grid_all": 0.10831261534414609,
+          "other_genera_total_grid_occupied": 0.8440912924112958,
+          "other_genera_box_grid_all": 0.06455057129171915,
+          "other_genera_box_grid_occupied": 0.553712366346715
+        },
+        "relative_occupied_tile_mae_gain": 0.34401364956041913,
+        "mae_gain_95": [
+          0.2586619076244677,
+          0.32824505363086676
+        ],
+        "passing": true
+      }
+    }
+  },
+  "IFCB104": {
+    "crops": 89,
+    "dates": 24,
+    "arms": {
+      "all": {
+        "errors": {
+          "all_uniform_all": 0.10225233799400062,
+          "all_uniform_occupied": 0.9467152047542613,
+          "all_total_grid_all": 0.09499219063243744,
+          "all_total_grid_occupied": 0.8807912874948802,
+          "all_box_grid_all": 0.04069208815896464,
+          "all_box_grid_occupied": 0.4204447881373265
+        },
+        "relative_occupied_tile_mae_gain": 0.5226510592161479,
+        "mae_gain_95": [
+          0.3892469080512901,
+          0.5229127108233136
+        ],
+        "passing": true
+      },
+      "other_genera": {
+        "errors": {
+          "other_genera_uniform_all": 0.11664560368292237,
+          "other_genera_uniform_occupied": 0.9305392757930137,
+          "other_genera_total_grid_all": 0.10217360695797628,
+          "other_genera_total_grid_occupied": 0.8005325521218772,
+          "other_genera_box_grid_all": 0.05875120873860042,
+          "other_genera_box_grid_occupied": 0.4933262964580428
+        },
+        "relative_occupied_tile_mae_gain": 0.38375235941319186,
+        "mae_gain_95": [
+          0.240994287610433,
+          0.38201105766146104
+        ],
+        "passing": true
+      }
+    }
+  },
+  "IFCB161": {
+    "crops": 209,
+    "dates": 19,
+    "arms": {
+      "all": {
+        "errors": {
+          "all_uniform_all": 0.11173096604365405,
+          "all_uniform_occupied": 0.9482859132376394,
+          "all_total_grid_all": 0.10409601378612234,
+          "all_total_grid_occupied": 0.8957618382597964,
+          "all_box_grid_all": 0.038638619996636425,
+          "all_box_grid_occupied": 0.37987157991635884
+        },
+        "relative_occupied_tile_mae_gain": 0.5759234612468662,
+        "mae_gain_95": [
+          0.4791363453027219,
+          0.5489611857600376
+        ],
+        "passing": true
+      },
+      "other_genera": {
+        "errors": {
+          "other_genera_uniform_all": 0.12202497916398469,
+          "other_genera_uniform_occupied": 0.9363931415063634,
+          "other_genera_total_grid_all": 0.11141606254323623,
+          "other_genera_total_grid_occupied": 0.8611644246102966,
+          "other_genera_box_grid_all": 0.06724946923593485,
+          "other_genera_box_grid_occupied": 0.5798081310989293
+        },
+        "relative_occupied_tile_mae_gain": 0.3267161130566787,
+        "mae_gain_95": [
+          0.24550891862221016,
+          0.32391880121096334
+        ],
+        "passing": true
+      }
+    }
+  }
+}

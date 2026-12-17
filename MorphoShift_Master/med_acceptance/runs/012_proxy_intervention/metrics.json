@@ -1,0 +1,11 @@
+{
+  "images": 9598,
+  "before_macro_f1": 0.651704034518102,
+  "after_macro_f1": 0.518921245629548,
+  "corrected": 675,
+  "broken": 2139,
+  "changed_prediction": 4066,
+  "intervention": "all five predicted concepts replaced by published V2/V4 measured proxies",
+  "human_reference": false,
+  "reserved_test_evaluated": false
+}

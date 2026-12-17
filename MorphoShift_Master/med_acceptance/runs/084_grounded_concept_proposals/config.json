@@ -1,0 +1,82 @@
+{
+  "backbone_decision": "retain Swin-Tiny",
+  "backbone_leaderboard_sha256": "04cc191980f6606afe054aba9e81026fe3e61552ea0b6d353aa43758ba65bdb3",
+  "source": {
+    "revision": "3c7c055aace2b556314d53f12c228500c4ae3abb",
+    "archive_sha256": "e27fd85e0a865cdbce036277145073d1a6052c4bce00e54c1d8ec2e168d73460",
+    "manifest_sha256": "747972759073b468132a96f1e18b5ee8a93c2fd0517b1412b42e3cca4825107a",
+    "annotation_files": 4000,
+    "excluded": 0,
+    "unlabelled_train_val": 0,
+    "unlabelled_test": 2000,
+    "duplicate_rows": 0,
+    "support": {
+      "chaetoceros": {
+        "images": 1000,
+        "days": 83,
+        "devices": 2,
+        "minimum": 1,
+        "maximum": 34
+      },
+      "pseudo-nitzschia": {
+        "images": 1000,
+        "days": 45,
+        "devices": 2,
+        "minimum": 1,
+        "maximum": 6
+      },
+      "skeletonema": {
+        "images": 1000,
+        "days": 21,
+        "devices": 1,
+        "minimum": 1,
+        "maximum": 21
+      },
+      "thalassiosira": {
+        "images": 1000,
+        "days": 124,
+        "devices": 2,
+        "minimum": 2,
+        "maximum": 41
+      }
+    }
+  },
+  "scoring_sha256": "c749fd99689d107057796faad9cd08a1f7113363639a7316d93d3bdb5ad776be",
+  "checkpoint": {
+    "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+    "size": 689359096,
+    "url": "https://huggingface.co/IDEA-Research/grounding-dino-tiny/resolve/a2bb814dd30d776dcf7e30523b00659f4f141c71/model.safetensors"
+  },
+  "processor_hashes": {
+    "added_tokens.json": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2",
+    "config.json": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a",
+    "model.json": "4e566ffb45da6fa115c08998fb8046d19eee398db61a60ff7581f196280b781b",
+    "preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "prompt": "plankton cell.",
+  "box_threshold": 0.25,
+  "text_threshold": 0.25,
+  "nms_threshold": 0.5,
+  "budget": 8,
+  "primary_iou": 0.3,
+  "seed": 42,
+  "transformers": "4.57.3",
+  "torch": "2.8.0+cu128",
+  "runner_sha256": "79c9ac7af2c786b002e7d4a52f40a8db30acdf32243a809737a4f681d70b3e96",
+  "runtime_sha256": "7694764f20f1cfa4144926766aa9b5c21310518360d128b35bf8c2a184484ef0",
+  "modes": [
+    "clean",
+    "defocus",
+    "motion"
+  ],
+  "defocus_radius": 1,
+  "motion_kernel": 5,
+  "calibration_rows": 0,
+  "reserved_test_evaluated": false,
+  "da_flowcam_evaluated": false
+}

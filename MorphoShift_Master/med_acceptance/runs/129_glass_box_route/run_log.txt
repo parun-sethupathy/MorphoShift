@@ -1,0 +1,139 @@
+09:06:23 A1b fold 52s terms 46 non-monotone 0
+09:06:59 A0 fold 36s terms 46 non-monotone 0
+09:12:39 M component 0: CV R2 all 0.318 (unnamed); best |rho| 0.210 fv2:HOG03
+09:15:59 M component 1: CV R2 all 0.136 (unnamed); best |rho| 0.111 fv2:Ring05
+09:19:02 M component 2: CV R2 all 0.276 (unnamed); best |rho| 0.122 fv2:Ring48
+09:21:38 M component 3: CV R2 all 0.402 (unnamed); best |rho| 0.248 fv2:Ring03
+09:21:38 map written
+16:28:15 EBM fit started G2 0 in0
+16:28:15 EBM fit started G2 0 in1
+16:36:02 A1b fold 451s terms 56 non-monotone 0
+16:36:02 EBM fit G2 fold 0 in1: 451s
+16:36:05 A1b fold 453s terms 56 non-monotone 0
+16:36:05 EBM fit G2 fold 0 in0: 454s
+16:36:15 EBM fit started G2 0 in2
+16:36:15 EBM fit started G2 0 outer
+16:43:48 A1b fold 439s terms 56 non-monotone 0
+16:43:49 EBM fit G2 fold 0 in2: 439s
+16:44:00 EBM fit started G2 1 in0
+16:46:12 A1b fold 583s terms 56 non-monotone 0
+16:46:12 EBM fit G2 fold 0 outer: 583s
+16:47:52 post G2 fold 0: macro-F1 92.59, with layer 93.66
+16:47:52 EBM fit started G2 1 in1
+16:50:51 A1b fold 391s terms 56 non-monotone 0
+16:50:51 EBM fit G2 fold 1 in0: 392s
+16:51:07 EBM fit started G2 1 in2
+16:54:47 A1b fold 396s terms 56 non-monotone 0
+16:54:47 EBM fit G2 fold 1 in1: 396s
+16:54:52 EBM fit started G2 1 outer
+16:58:37 A1b fold 430s terms 56 non-monotone 0
+16:58:37 EBM fit G2 fold 1 in2: 430s
+16:58:52 EBM fit started G2 2 in0
+17:05:47 A1b fold 635s terms 56 non-monotone 0
+17:05:47 EBM fit G2 fold 1 outer: 635s
+17:06:28 A1b fold 437s terms 56 non-monotone 0
+17:06:28 EBM fit G2 fold 2 in0: 437s
+17:06:49 post G2 fold 1: macro-F1 92.35, with layer 93.27
+17:06:49 EBM fit started G2 2 in1
+17:06:49 EBM fit started G2 2 in2
+17:14:46 A1b fold 461s terms 56 non-monotone 0
+17:14:46 EBM fit G2 fold 2 in1: 462s
+17:14:49 EBM fit started G2 2 outer
+17:14:54 A1b fold 469s terms 56 non-monotone 0
+17:14:54 EBM fit G2 fold 2 in2: 469s
+17:15:04 EBM fit started G2 3 in0
+17:23:23 A1b fold 485s terms 56 non-monotone 0
+17:23:23 EBM fit G2 fold 3 in0: 485s
+17:23:34 EBM fit started G2 3 in1
+17:24:39 A1b fold 575s terms 56 non-monotone 0
+17:24:39 EBM fit G2 fold 2 outer: 575s
+17:26:07 post G2 fold 2: macro-F1 88.77, with layer 92.02
+17:26:07 EBM fit started G2 3 in2
+17:32:07 A1b fold 497s terms 56 non-monotone 0
+17:32:07 EBM fit G2 fold 3 in1: 497s
+17:32:22 EBM fit started G2 3 outer
+17:33:19 A1b fold 412s terms 56 non-monotone 0
+17:33:19 EBM fit G2 fold 3 in2: 412s
+17:33:22 EBM fit started G2 4 in0
+17:41:37 A1b fold 475s terms 56 non-monotone 0
+17:41:37 EBM fit G2 fold 4 in0: 475s
+17:41:52 EBM fit started G2 4 in1
+17:42:34 A1b fold 597s terms 56 non-monotone 0
+17:42:34 EBM fit G2 fold 3 outer: 597s
+17:44:09 post G2 fold 3: macro-F1 93.34, with layer 91.42
+17:44:09 EBM fit started G2 4 in2
+17:47:46 A1b fold 338s terms 56 non-monotone 0
+17:47:46 EBM fit G2 fold 4 in1: 338s
+17:47:54 EBM fit started G2 4 outer
+17:51:48 A1b fold 439s terms 56 non-monotone 0
+17:51:48 EBM fit G2 fold 4 in2: 439s
+17:51:54 EBM fit started G1 0 in0
+17:58:02 A1b fold 589s terms 56 non-monotone 0
+17:58:02 EBM fit G2 fold 4 outer: 589s
+17:58:53 A0 fold 400s terms 56 non-monotone 0
+17:58:53 EBM fit G1 fold 0 in0: 400s
+17:59:05 post G2 fold 4: macro-F1 90.66, with layer 90.65
+17:59:05 EBM fit started G1 0 in1
+17:59:05 EBM fit started G1 0 in2
+18:06:00 A0 fold 404s terms 56 non-monotone 0
+18:06:00 EBM fit G1 fold 0 in2: 404s
+18:06:05 EBM fit started G1 0 outer
+18:06:10 A0 fold 415s terms 56 non-monotone 0
+18:06:10 EBM fit G1 fold 0 in1: 415s
+18:06:20 EBM fit started G1 1 in0
+18:14:46 A0 fold 490s terms 56 non-monotone 0
+18:14:46 EBM fit G1 fold 1 in0: 490s
+18:14:50 EBM fit started G1 1 in1
+18:16:06 A0 fold 589s terms 56 non-monotone 0
+18:16:06 EBM fit G1 fold 0 outer: 589s
+18:17:39 post G1 fold 0: macro-F1 93.72, with layer 94.00
+18:17:39 EBM fit started G1 1 in2
+18:20:49 A0 fold 340s terms 56 non-monotone 0
+18:20:49 EBM fit G1 fold 1 in1: 341s
+18:20:54 EBM fit started G1 1 outer
+18:25:21 A0 fold 442s terms 56 non-monotone 0
+18:25:21 EBM fit G1 fold 1 in2: 442s
+18:25:24 EBM fit started G1 2 in0
+18:31:49 A0 fold 634s terms 56 non-monotone 0
+18:31:49 EBM fit G1 fold 1 outer: 634s
+18:32:37 A0 fold 413s terms 56 non-monotone 0
+18:32:37 EBM fit G1 fold 2 in0: 413s
+18:32:51 post G1 fold 1: macro-F1 92.59, with layer 92.53
+18:32:51 EBM fit started G1 2 in1
+18:32:51 EBM fit started G1 2 in2
+18:40:26 A0 fold 444s terms 56 non-monotone 0
+18:40:26 EBM fit G1 fold 2 in2: 444s
+18:40:32 A0 fold 450s terms 56 non-monotone 0
+18:40:33 EBM fit G1 fold 2 in1: 450s
+18:40:36 EBM fit started G1 2 outer
+18:40:36 EBM fit started G1 3 in0
+18:48:06 A0 fold 439s terms 56 non-monotone 0
+18:48:06 EBM fit G1 fold 3 in0: 439s
+18:48:21 EBM fit started G1 3 in1
+18:50:17 A0 fold 570s terms 56 non-monotone 0
+18:50:17 EBM fit G1 fold 2 outer: 570s
+18:51:41 post G1 fold 2: macro-F1 90.10, with layer 91.78
+18:51:41 EBM fit started G1 3 in2
+18:56:15 A0 fold 455s terms 56 non-monotone 0
+18:56:15 EBM fit G1 fold 3 in1: 455s
+18:56:26 EBM fit started G1 3 outer
+18:58:43 A0 fold 402s terms 56 non-monotone 0
+18:58:43 EBM fit G1 fold 3 in2: 403s
+18:58:56 EBM fit started G1 4 in0
+19:10:37 A0 fold 681s terms 56 non-monotone 0
+19:10:37 EBM fit G1 fold 4 in0: 681s
+19:10:41 EBM fit started G1 4 in1
+19:10:47 A0 fold 838s terms 56 non-monotone 0
+19:10:47 EBM fit G1 fold 3 outer: 838s
+19:13:08 post G1 fold 3: macro-F1 93.52, with layer 90.80
+19:13:08 EBM fit started G1 4 in2
+19:20:04 A0 fold 550s terms 56 non-monotone 0
+19:20:04 EBM fit G1 fold 4 in1: 550s
+19:20:23 EBM fit started G1 4 outer
+19:21:56 A0 fold 476s terms 56 non-monotone 0
+19:21:57 EBM fit G1 fold 4 in2: 477s
+19:34:23 A0 fold 817s terms 56 non-monotone 0
+19:34:23 EBM fit G1 fold 4 outer: 818s
+19:36:13 post G1 fold 4: macro-F1 90.08, with layer 91.63
+19:36:21 cost report written; done ['G2', 'G1'] missing []
+19:36:21 EXIT=0 run 129 cost complete

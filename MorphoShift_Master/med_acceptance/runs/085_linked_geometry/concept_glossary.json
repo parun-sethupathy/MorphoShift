@@ -1,0 +1,232 @@
+[
+  {
+    "id": "Area",
+    "label": "Largest segmented region area",
+    "units": "px\u00b2",
+    "reference": "IFCB V4",
+    "model_transform": "log1p",
+    "scope_and_limit": "The footprint of the largest segmented region in the crop.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "Eccentricity",
+    "label": "Largest region ellipse eccentricity",
+    "units": "ratio",
+    "reference": "IFCB V4",
+    "model_transform": "identity",
+    "scope_and_limit": "Zero is circular. Values near one describe an elongated fitted ellipse.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "Solidity",
+    "label": "Largest region hull fill",
+    "units": "ratio",
+    "reference": "IFCB V4",
+    "model_transform": "identity",
+    "scope_and_limit": "Region area divided by convex-hull area. It depends on the outline.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "numBlobs",
+    "label": "Segmented region count",
+    "units": "regions",
+    "reference": "IFCB V4",
+    "model_transform": "log1p",
+    "scope_and_limit": "Counts separate connected regions in the crop. One region can contain multiple cells. The model estimate can be fractional.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "FeretDiameter",
+    "label": "Largest region caliper span",
+    "units": "px",
+    "reference": "IFCB V4 archive",
+    "model_transform": "log1p",
+    "scope_and_limit": "Maximum span across the region outline. This uses the V4 archive field.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "MinorAxisLength",
+    "label": "Largest region ellipse short axis",
+    "units": "px",
+    "reference": "IFCB V4",
+    "model_transform": "log1p",
+    "scope_and_limit": "The full short-axis length of the fitted ellipse. It is a footprint measurement in pixels.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "Extent",
+    "label": "Largest region bounding-box fill",
+    "units": "ratio",
+    "reference": "IFCB V4",
+    "model_transform": "identity",
+    "scope_and_limit": "Fraction of the axis-aligned bounding rectangle filled by the region. It can change under rotation.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "Area_over_PerimeterSquared",
+    "label": "Largest region contour compactness",
+    "units": "ratio",
+    "reference": "IFCB V4",
+    "model_transform": "identity",
+    "scope_and_limit": "Area divided by perimeter squared. Boundary noise can affect it.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "texture_entropy",
+    "label": "Pixel-intensity entropy",
+    "units": "IFCB V2 units",
+    "reference": "IFCB V2",
+    "model_transform": "identity",
+    "scope_and_limit": "Intensity-distribution statistic from the extractor's brightness-adjusted texture input. It does not describe where pixels occur.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "texture_average_contrast",
+    "label": "Pixel-intensity contrast statistic",
+    "units": "IFCB V2 units",
+    "reference": "IFCB V2",
+    "model_transform": "identity",
+    "scope_and_limit": "Contrast statistic from the extractor's texture input. Its stability under camera changes must be checked.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "texture_average_gray_level",
+    "label": "Average gray-level statistic",
+    "units": "IFCB V2 units",
+    "reference": "IFCB V2",
+    "model_transform": "identity",
+    "scope_and_limit": "Predicted IFCB texture brightness statistic. It can reflect exposure. The challenger presents it as a quality diagnostic.",
+    "value_source": "estimated",
+    "challenger_role": "quality"
+  },
+  {
+    "id": "mirror_asymmetry_over_span",
+    "label": "Contour mirror difference per caliper span",
+    "units": "ratio",
+    "reference": "IFCB V2 / V4",
+    "model_transform": "identity",
+    "scope_and_limit": "Largest-region contour discrepancy under V2 major-axis reflection, divided by V4 caliper span. Both segmentations can affect it.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "half_turn_asymmetry_over_span",
+    "label": "Contour half-turn difference per caliper span",
+    "units": "ratio",
+    "reference": "IFCB V2 / V4",
+    "model_transform": "identity",
+    "scope_and_limit": "Largest-region contour discrepancy after a 180-degree turn, divided by V4 caliper span.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "quarter_turn_asymmetry_over_span",
+    "label": "Contour quarter-turn difference per caliper span",
+    "units": "ratio",
+    "reference": "IFCB V2 / V4",
+    "model_transform": "identity",
+    "scope_and_limit": "Largest-region contour discrepancy after a 90-degree turn, divided by V4 caliper span.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "gray_level_skew",
+    "label": "Pixel-intensity third moment",
+    "units": "IFCB V2 units",
+    "reference": "IFCB V2",
+    "model_transform": "identity",
+    "scope_and_limit": "Uses the archived texture third-moment field. Its historical ID does not imply standardized skewness.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "estimated_biovolume",
+    "label": "Volume estimated from a 2D outline",
+    "units": "px\u00b3",
+    "reference": "IFCB V4",
+    "model_transform": "log1p",
+    "scope_and_limit": "The extractor estimates volume from the largest region outline. A physical volume needs verified instrument calibration.",
+    "value_source": "estimated",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "grid_edge_density",
+    "label": "Image grid edge fraction",
+    "units": "fraction",
+    "reference": "Direct pixels",
+    "model_transform": "identity",
+    "scope_and_limit": "Fraction of valid stencil locations in local tiles above the fixed gradient threshold, pooled over the 384 px canvas by valid tile area.",
+    "value_source": "direct",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "grid_edge_alignment",
+    "label": "Image grid edge-direction agreement",
+    "units": "ratio",
+    "reference": "Direct pixels",
+    "model_transform": "identity",
+    "scope_and_limit": "Local gradient-direction agreement pooled over the 384 px canvas. Flat tiles contribute zero.",
+    "value_source": "direct",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "grid_repetition_strength",
+    "label": "Image grid repetition score at 4\u201316 canvas pixels",
+    "units": "correlation",
+    "reference": "Direct pixels",
+    "model_transform": "identity",
+    "scope_and_limit": "Best positive intensity correlation at lags 4, 8, 12 or 16 along the canvas axes within each tile, averaged by valid tile area.",
+    "value_source": "direct",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "contrast_vertical_reflection_difference",
+    "label": "Top-to-bottom image contrast difference",
+    "units": "ratio",
+    "reference": "Direct pixels",
+    "model_transform": "identity",
+    "scope_and_limit": "Reflect the centered contrast image top to bottom. Zero means identical patterns under this operation.",
+    "value_source": "direct",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "contrast_horizontal_reflection_difference",
+    "label": "Left-to-right image contrast difference",
+    "units": "ratio",
+    "reference": "Direct pixels",
+    "model_transform": "identity",
+    "scope_and_limit": "Reflect the centered contrast image left to right. Zero means identical patterns under this operation.",
+    "value_source": "direct",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "contrast_half_turn_difference",
+    "label": "Image contrast half-turn difference",
+    "units": "ratio",
+    "reference": "Direct pixels",
+    "model_transform": "identity",
+    "scope_and_limit": "Compare centered contrast to a 180-degree turn. This describes the crop pattern.",
+    "value_source": "direct",
+    "challenger_role": "class_input"
+  },
+  {
+    "id": "contrast_quarter_turn_difference",
+    "label": "Image contrast quarter-turn difference",
+    "units": "ratio",
+    "reference": "Direct pixels",
+    "model_transform": "identity",
+    "scope_and_limit": "Compare centered contrast to a 90-degree turn. This describes the crop pattern.",
+    "value_source": "direct",
+    "challenger_role": "class_input"
+  }
+]

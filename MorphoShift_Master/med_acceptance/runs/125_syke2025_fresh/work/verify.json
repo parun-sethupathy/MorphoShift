@@ -1,0 +1,13 @@
+{
+ "check1_passed": true,
+ "coverage_equals_cohort_every_model": true,
+ "comparison_code_reproduces_run099": true,
+ "predictions_csv_gives_metrics_json": true,
+ "report_matches_metrics_json": true,
+ "no_byte_or_pixel_copy_in_cohort": true,
+ "no_uto2021_cohort_bin_in_cohort": true,
+ "no_duplicate_bytes_in_cohort": true,
+ "members_csv_written_before_first_features": true,
+ "amendment_unchanged": true,
+ "code_unchanged_since_features": true
+}

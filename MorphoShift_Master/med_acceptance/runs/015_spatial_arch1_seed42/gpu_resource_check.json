@@ -1,0 +1,6 @@
+{
+  "batch": 128,
+  "local_train_step_peak_gib": 0.0590825080871582,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "note": "replayed train step on saved spatial maps"
+}

@@ -1,0 +1,162 @@
+{
+ "archive_md5": "badd9f0db1bd4d6584f8a6125fb11763",
+ "mapping_csv_sha256": "7fdc5a18400aefb9e1f886f4d4359a350251f56a239187ee2ecfd3b20ac1c1e0",
+ "amendment_sha256": "7f3e27aa67e17f40a7bd4cebca86f9c59ef8bdd0d0520cb17a2b7e184cca8ecf",
+ "members_csv_sha256": "fba49d0d2a2c3e3205a01bc93998c7b5a7e0054b807c044b0a5e231d6e6ba8ea",
+ "mapping": {
+  "Chaetoceros_spp_chain": "Chaetoceros_spp",
+  "Chaetoceros_spp_chain2": "Chaetoceros_spp",
+  "Chaetoceros_spp_single": "Chaetoceros_spp",
+  "Coscinodiscus_granii": "Centric_diatoms",
+  "Cryptomonadales": "Cryptophyceae",
+  "Cyclotella_choctawhatcheeana": "Centric_diatoms",
+  "Melosira_arctica": "Centric_diatoms",
+  "Melosira_arctica2": "Centric_diatoms",
+  "Plagioselmis_prolonga": "Cryptophyceae",
+  "Pyramimonas_spp": "Pyramimonas_spp",
+  "Skeletonema_marinoi": "Centric_diatoms",
+  "Teleaulax_amphioxeia": "Cryptophyceae",
+  "Teleaulax_spp": "Cryptophyceae",
+  "Thalassionema_nitzschioides": "Thalassionema_spp",
+  "Thalassiosira_levanderi": "Centric_diatoms"
+ },
+ "min_crops": 30,
+ "noise_threshold": 0.011628247797489166,
+ "bootstrap": {
+  "draws": 2000,
+  "seed": 42,
+  "group": "ifcb_bin"
+ },
+ "overlap": {
+  "archive_png": {
+   "all_images": 71606,
+   "mapped_images": 13837
+  },
+  "file_names_without_bin": 17,
+  "hashed_archives": {
+   "syke2022": 63074,
+   "uto2021": 151235
+  },
+  "step1_byte_copies": {
+   "dropped": {
+    "all_images": 52562,
+    "mapped_images": 12751
+   },
+   "matches_by_source": {
+    "syke2022": {
+     "all_images": 49845,
+     "mapped_images": 12294
+    },
+    "uto2021": {
+     "all_images": 2717,
+     "mapped_images": 457
+    }
+   },
+   "remaining": {
+    "all_images": 19044,
+    "mapped_images": 1086
+   }
+  },
+  "step2_pixel_copies": {
+   "dropped": {
+    "all_images": 100,
+    "mapped_images": 0
+   },
+   "matches_by_source": {
+    "syke2022": {
+     "all_images": 57,
+     "mapped_images": 0
+    },
+    "uto2021": {
+     "all_images": 43,
+     "mapped_images": 0
+    }
+   },
+   "remaining": {
+    "all_images": 18944,
+    "mapped_images": 1086
+   }
+  },
+  "step3_uto2021_cohort_bins": {
+   "dropped": {
+    "all_images": 0,
+    "mapped_images": 0
+   },
+   "run099_bins": 58,
+   "bins_found_in_2025": 0,
+   "remaining": {
+    "all_images": 18944,
+    "mapped_images": 1086
+   }
+  },
+  "step4_internal_duplicates": {
+   "dropped": {
+    "all_images": 3,
+    "mapped_images": 3
+   },
+   "same_label_groups": 0,
+   "conflicting_label_groups": 3,
+   "remaining": {
+    "all_images": 18941,
+    "mapped_images": 1083
+   }
+  },
+  "step5_load_failures": {
+   "dropped": {
+    "all_images": 0,
+    "mapped_images": 0
+   },
+   "members": [],
+   "remaining": {
+    "all_images": 18941,
+    "mapped_images": 1083
+   }
+  },
+  "primary_cohort": {
+   "crops": 1083,
+   "bins": 79,
+   "by_class": {
+    "Centric_diatoms": 503,
+    "Chaetoceros_spp": 327,
+    "Cryptophyceae": 241,
+    "Pyramimonas_spp": 10,
+    "Thalassionema_spp": 2
+   },
+   "by_folder": {
+    "Chaetoceros_spp_chain": 256,
+    "Chaetoceros_spp_chain2": 69,
+    "Chaetoceros_spp_single": 2,
+    "Coscinodiscus_granii": 2,
+    "Melosira_arctica": 37,
+    "Melosira_arctica2": 20,
+    "Plagioselmis_prolonga": 85,
+    "Pyramimonas_spp": 10,
+    "Skeletonema_marinoi": 263,
+    "Teleaulax_spp": 156,
+    "Thalassionema_nitzschioides": 2,
+    "Thalassiosira_levanderi": 181
+   },
+   "by_year": {
+    "2016": 56,
+    "2017": 4,
+    "2018": 32,
+    "2019": 2,
+    "2023": 793,
+    "2024": 196
+   },
+   "by_ifcb": {
+    "IFCB114": 94,
+    "IFCB167": 989
+   },
+   "eligible_classes": [
+    "Centric_diatoms",
+    "Chaetoceros_spp",
+    "Cryptophyceae"
+   ],
+   "below_min_crops": {
+    "Pyramimonas_spp": 10,
+    "Thalassionema_spp": 2
+   }
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "cv_macro_f1": 91.85,
+ "expected": 91.85,
+ "tolerance": 0.05,
+ "agreement_with_run104_predictions": 1.0,
+ "noise03_macro_f1": 89.58,
+ "noise03_drop": 2.27,
+ "passed": true
+}

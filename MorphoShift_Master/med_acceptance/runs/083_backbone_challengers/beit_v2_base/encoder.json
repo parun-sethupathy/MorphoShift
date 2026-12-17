@@ -1,0 +1,12 @@
+{
+  "model": "beitv2_base_patch16_224.in1k_ft_in1k",
+  "block": 5,
+  "checkpoint": {
+    "url": "https://huggingface.co/timm/beitv2_base_patch16_224.in1k_ft_in1k/resolve/6b0aa6017bfba02455aab9acb8913d58fd6d31e1/model.safetensors",
+    "sha256": "f2a8bd0cdb681727f14eaa0a16a93406c009984e85ea33c63ce961a9e816c3b1",
+    "size": 349869368,
+    "revision": "6b0aa6017bfba02455aab9acb8913d58fd6d31e1"
+  },
+  "torch": "2.8.0+cu128",
+  "timm": "1.0.31"
+}

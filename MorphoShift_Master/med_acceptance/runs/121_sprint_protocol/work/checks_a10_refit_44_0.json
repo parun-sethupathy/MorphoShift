@@ -1,0 +1,18 @@
+{
+ "seed": 44,
+ "fold": 0,
+ "n_rows": 7121,
+ "clean": {
+  "rows_equal": true,
+  "pred_differences": 0,
+  "base_pred_differences": 0,
+  "max_abs_share_diff": 0.0,
+  "max_abs_proba_diff": 0.0
+ },
+ "noise03": {
+  "rows_equal": true,
+  "pred_differences": 0,
+  "base_pred_differences": 0,
+  "max_abs_share_diff": 0.0
+ }
+}

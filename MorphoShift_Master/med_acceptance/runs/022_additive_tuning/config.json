@@ -1,0 +1,63 @@
+{
+  "source": {
+    "split_manifest.csv": "cee2fa301502a8a16815a19f0e1f8afd04064cb20642797c920afd6131700161",
+    "sample_manifest.csv": "b14f9b21c6b3930b659923d89beb7993be47901f25beadb9f92cf0bd1bba1e5e",
+    "FeaturesV2.zip": "63e3dc62b4d53f0a47cb76d2321fecf9d494239e9c95da2be6163f2af5bfd0ba",
+    "FeaturesV4.zip": "7bd56e876de3a598cd69557d2a76fb1d6d4a1a68ec13d47089a618c76d39e6d4"
+  },
+  "grid_sha256": "54d27ad58037cc06f694448e404f4b0694c75c19c22f632d7ab0c86362d5028b",
+  "script_sha256": "4486a6c6f02a508ee867ce08183b505a8134a4b0b184f4a0bc19c305752b832d",
+  "concepts": [
+    "Area",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "FeretDiameter",
+    "MinorAxisLength",
+    "Extent",
+    "Area_over_PerimeterSquared",
+    "texture_entropy",
+    "texture_average_contrast",
+    "texture_average_gray_level",
+    "mirror_asymmetry_over_span",
+    "half_turn_asymmetry_over_span",
+    "quarter_turn_asymmetry_over_span",
+    "gray_level_skew",
+    "estimated_biovolume",
+    "grid_edge_density",
+    "grid_edge_alignment",
+    "grid_repetition_strength"
+  ],
+  "group": "station-day",
+  "folds": 3,
+  "seed": 42,
+  "settings": {
+    "baseline": [
+      200,
+      1024,
+      1.0
+    ],
+    "rounds400": [
+      400,
+      1024,
+      1.0
+    ],
+    "rounds800": [
+      800,
+      1024,
+      1.0
+    ],
+    "bins256": [
+      400,
+      256,
+      1.0
+    ],
+    "weight075": [
+      400,
+      1024,
+      0.75
+    ]
+  },
+  "min_cv_gain": 0.0047,
+  "gate": 0.867
+}

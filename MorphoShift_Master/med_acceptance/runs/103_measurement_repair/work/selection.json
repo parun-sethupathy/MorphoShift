@@ -1,0 +1,30 @@
+{
+ "families": [
+  "F1",
+  "F3",
+  "F4"
+ ],
+ "config": "all_minus_F2",
+ "table": {
+  "F1": {
+   "rule_a_clean_gain": true,
+   "rule_b_noise": false,
+   "passes": true
+  },
+  "F2": {
+   "rule_a_clean_gain": false,
+   "rule_b_noise": false,
+   "passes": false
+  },
+  "F3": {
+   "rule_a_clean_gain": true,
+   "rule_b_noise": true,
+   "passes": true
+  },
+  "F4": {
+   "rule_a_clean_gain": false,
+   "rule_b_noise": true,
+   "passes": true
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "n_per_source": 50,
+ "sample_seed": 42,
+ "tolerance": {
+  "max_abs_diff": 0.0001,
+  "min_cosine": 0.9999
+ },
+ "sources": {
+  "syke2022": {
+   "x": {
+    "max_abs": 0.00390625,
+    "min_cos": 0.9999999705574318,
+    "n_fail": 0
+   },
+   "direct": {
+    "max_abs": 0.0,
+    "min_cos": 0.9999999999999998,
+    "n_fail": 0
+   },
+   "L": {
+    "max_abs": 0.0,
+    "min_cos": 0.9999999999999998,
+    "n_fail": 0
+   },
+   "gate_flag_mismatches": 0,
+   "n": 50,
+   "passed": true
+  },
+  "whoi_pyramimonas": {
+   "x": {
+    "max_abs": 0.001953125,
+    "min_cos": 0.9999999801337734,
+    "n_fail": 0
+   },
+   "direct": {
+    "max_abs": 0.0,
+    "min_cos": 0.9999999999999998,
+    "n_fail": 0
+   },
+   "L": {
+    "max_abs": 0.0,
+    "min_cos": 0.9999999999999998,
+    "n_fail": 0
+   },
+   "gate_flag_mismatches": 0,
+   "n": 50,
+   "passed": true
+  },
+  "whoi_rhizosolenia": {
+   "x": {
+    "max_abs": 0.03125,
+    "min_cos": 0.9999998746845439,
+    "n_fail": 0
+   },
+   "direct": {
+    "max_abs": 0.0,
+    "min_cos": 0.9999999999999998,
+    "n_fail": 0
+   },
+   "L": {
+    "max_abs": 0.0,
+    "min_cos": 0.9999999999999998,
+    "n_fail": 0
+   },
+   "gate_flag_mismatches": 0,
+   "n": 50,
+   "passed": true
+  }
+ },
+ "library_names_equal_A0": true,
+ "lib_names": [
+  "efd_h2",
+  "efd_h3",
+  "efd_h4",
+  "efd_h5",
+  "efd_h6",
+  "efd_h7",
+  "efd_h8",
+  "efd_entropy",
+  "skel_len_rel",
+  "skel_branch_pts",
+  "skel_end_pts",
+  "skel_tortuosity",
+  "skel_width_mean_rel",
+  "skel_width_cv",
+  "chain_wprof_period_rel",
+  "chain_wprof_acf_peak",
+  "chain_width_minima",
+  "chain_iprof_period_rel",
+  "chain_iprof_acf_peak",
+  "sym_rot_best_iou",
+  "sym_rot_best_angle",
+  "sym_mirror_best_iou",
+  "sym_mirror_best_angle",
+  "qc_log_major_px"
+ ],
+ "passed_cache": true,
+ "image_head_reproduction_seed42_fold0": {
+  "IMG090": {
+   "predictions_identical": true,
+   "n_clean": 8280,
+   "n_noise03": 348,
+   "n_different": 0,
+   "max_abs_proba_diff": 0.0,
+   "required": true
+  },
+  "IMG092": {
+   "predictions_identical": true,
+   "n_clean": 8280,
+   "n_noise03": 348,
+   "n_different": 0,
+   "max_abs_proba_diff": 0.0,
+   "required": false
+  }
+ },
+ "passed_reproduction": true,
+ "all_passed": true
+}

@@ -1,0 +1,28 @@
+{
+  "coverage": null,
+  "source_oof": {
+    "0.1": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8476858706722947,
+      "corrected": 10,
+      "broken": 2,
+      "replacement_net": 8,
+      "edit_requests": 762,
+      "positive_folds": 2,
+      "f1_gain": 0.0010130254775670977
+    },
+    "0.25": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.848235932016078,
+      "corrected": 24,
+      "broken": 12,
+      "replacement_net": 12,
+      "edit_requests": 1739,
+      "positive_folds": 2,
+      "f1_gain": 0.0015630868213504234
+    }
+  },
+  "allowed_concepts": [],
+  "disagreement_threshold": null,
+  "criteria": "net at least 15, F1 gain at least .002, 2 positive folds"
+}

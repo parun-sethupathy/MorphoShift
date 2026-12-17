@@ -1,0 +1,1909 @@
+{
+ "n_scored": 22388,
+ "n_test_plankton_after_dedup": 27329,
+ "days": 27,
+ "bins": 111,
+ "classes_scored": {
+  "Amphidinium_sp": 66,
+  "Asterionellopsis": 128,
+  "Cerataulina": 412,
+  "Cerataulina_flagellate": 5,
+  "Ceratium": 6,
+  "Chaetoceros": 1871,
+  "Chaetoceros_didymus": 11,
+  "Chaetoceros_didymus_flagellate": 1,
+  "Chaetoceros_flagellate": 4,
+  "Chaetoceros_other": 9,
+  "Chaetoceros_pennate": 6,
+  "Chrysochromulina": 48,
+  "Corethron": 447,
+  "Coscinodiscus": 17,
+  "Cylindrotheca": 2345,
+  "DactFragCerataul": 175,
+  "Dactyliosolen": 532,
+  "Delphineis": 55,
+  "Dictyocha": 61,
+  "Dinobryon": 588,
+  "Dinophysis": 13,
+  "Ditylum": 217,
+  "Ditylum_parasite": 22,
+  "Emiliania_huxleyi": 8,
+  "Ephemera": 23,
+  "Eucampia": 44,
+  "Euglena": 19,
+  "G_delicatula_external_parasite": 9,
+  "G_delicatula_parasite": 57,
+  "Guinardia_delicatula": 949,
+  "Guinardia_flaccida": 43,
+  "Guinardia_striata": 447,
+  "Gyrodinium": 58,
+  "Heterocapsa_triquetra": 67,
+  "Katodinium_or_Torodinium": 31,
+  "Laboea_strobila": 9,
+  "Lauderia": 1,
+  "Leegaardiella_ovalis": 3,
+  "Leptocylindrus": 4246,
+  "Leptocylindrus_mediterraneus": 31,
+  "Licmophora": 14,
+  "Mesodinium_sp": 107,
+  "Odontella": 3,
+  "Paralia": 13,
+  "Phaeocystis": 65,
+  "Pleuronema_sp": 11,
+  "Pleurosigma": 100,
+  "Prorocentrum": 168,
+  "Proterythropsis_sp": 74,
+  "Protoperidinium": 3,
+  "Pseudochattonella_farcimen": 71,
+  "Pseudonitzschia": 577,
+  "Pyramimonas_longicauda": 21,
+  "Rhizosolenia": 2199,
+  "Skeletonema": 342,
+  "Stephanopyxis": 3,
+  "Strobilidium_morphotype1": 8,
+  "Strombidium_conicum": 2,
+  "Strombidium_inclinatum": 6,
+  "Strombidium_morphotype1": 47,
+  "Strombidium_morphotype2": 12,
+  "Strombidium_oculatum": 9,
+  "Thalassionema": 35,
+  "Thalassiosira": 664,
+  "Thalassiosira_dirty": 190,
+  "Tintinnid": 68,
+  "Tontonia_gracillima": 11,
+  "amoeba": 71,
+  "clusterflagellate": 7,
+  "diatom_flagellate": 24,
+  "dino30": 3816,
+  "dino_large1": 5,
+  "flagellate_sp3": 177,
+  "kiteflagellates": 4,
+  "pennate": 330,
+  "pennate_morphotype1": 18,
+  "pennates_on_diatoms": 24,
+  "zooplankton": 5
+ },
+ "scored_by_instrument": {
+  "IFCB5": 16757,
+  "IFCB1": 5631
+ },
+ "models": {
+  "V2": {
+   "D1": 0.287811661230879,
+   "D2": 0.5365620463903379,
+   "D3": 0.1962554256627586,
+   "pooled_macro_f1": 0.4388537140730554,
+   "accuracy": 0.6566464177237806,
+   "bray_curtis_mean_day": 0.2865575197034582,
+   "bray_curtis_pooled": 0.18804716812578168,
+   "per_day_D1": [
+    0.3553031542373402,
+    0.353542882546056,
+    0.2958431539761484,
+    0.26247529921551516,
+    0.2671359615326513,
+    0.3555042966181484,
+    0.311348033548824,
+    0.2808375773769044,
+    0.3897420634920635,
+    0.3293469412144975,
+    0.2383306250413846,
+    0.30963804563523417,
+    0.26497720865232743,
+    0.2857065631099327,
+    0.3380527644581018,
+    0.08374269005847954,
+    0.2596959105920927,
+    0.26666666666666666,
+    0.3118727108335428,
+    0.363381934826588,
+    0.3012645941660426,
+    0.3765894578678984,
+    0.30793932124055734,
+    0.3072861929429655,
+    0.14919801820967124,
+    0.3086040201523086,
+    0.09688876502178757
+   ],
+   "balanced_accuracy": 0.6038874095283682,
+   "ece_15": 0.0396,
+   "brier": 0.4718,
+   "per_class_f1": {
+    "Amphidinium_sp": 0.3017,
+    "Asterionellopsis": 0.7214,
+    "Cerataulina": 0.271,
+    "Cerataulina_flagellate": 0.1013,
+    "Ceratium": 0.7059,
+    "Chaetoceros": 0.7263,
+    "Chaetoceros_didymus": 0.037,
+    "Chaetoceros_didymus_flagellate": 0.0,
+    "Chaetoceros_flagellate": 0.02,
+    "Chaetoceros_other": 0.0168,
+    "Chaetoceros_pennate": 0.0172,
+    "Chrysochromulina": 0.4304,
+    "Corethron": 0.8869,
+    "Coscinodiscus": 0.5312,
+    "Cylindrotheca": 0.9285,
+    "DactFragCerataul": 0.2328,
+    "Dactyliosolen": 0.6541,
+    "Delphineis": 0.6575,
+    "Dictyocha": 0.5962,
+    "Dinobryon": 0.9214,
+    "Dinophysis": 0.3404,
+    "Ditylum": 0.4658,
+    "Ditylum_parasite": 0.1159,
+    "Emiliania_huxleyi": 0.4444,
+    "Ephemera": 0.4783,
+    "Eucampia": 0.236,
+    "Euglena": 0.3385,
+    "G_delicatula_external_parasite": 0.0353,
+    "G_delicatula_parasite": 0.1883,
+    "Guinardia_delicatula": 0.5435,
+    "Guinardia_flaccida": 0.4638,
+    "Guinardia_striata": 0.5874,
+    "Gyrodinium": 0.704,
+    "Heterocapsa_triquetra": 0.2092,
+    "Katodinium_or_Torodinium": 0.4889,
+    "Laboea_strobila": 0.8182,
+    "Lauderia": 0.0,
+    "Leegaardiella_ovalis": 0.4,
+    "Leptocylindrus": 0.7303,
+    "Leptocylindrus_mediterraneus": 0.5789,
+    "Licmophora": 0.375,
+    "Mesodinium_sp": 0.4094,
+    "Odontella": 0.0,
+    "Paralia": 0.2963,
+    "Phaeocystis": 0.7815,
+    "Pleuronema_sp": 0.25,
+    "Pleurosigma": 0.4605,
+    "Prorocentrum": 0.7928,
+    "Proterythropsis_sp": 0.4158,
+    "Protoperidinium": 0.3636,
+    "Pseudochattonella_farcimen": 0.7209,
+    "Pseudonitzschia": 0.458,
+    "Pyramimonas_longicauda": 0.2687,
+    "Rhizosolenia": 0.778,
+    "Skeletonema": 0.4263,
+    "Stephanopyxis": 0.0625,
+    "Strobilidium_morphotype1": 0.625,
+    "Strombidium_conicum": 0.4,
+    "Strombidium_inclinatum": 0.3158,
+    "Strombidium_morphotype1": 0.7356,
+    "Strombidium_morphotype2": 0.5294,
+    "Strombidium_oculatum": 0.4167,
+    "Thalassionema": 0.7059,
+    "Thalassiosira": 0.4396,
+    "Thalassiosira_dirty": 0.7887,
+    "Tintinnid": 0.7333,
+    "Tontonia_gracillima": 0.5294,
+    "amoeba": 0.2955,
+    "clusterflagellate": 0.0571,
+    "diatom_flagellate": 0.0404,
+    "dino30": 0.7721,
+    "dino_large1": 0.5,
+    "flagellate_sp3": 0.626,
+    "kiteflagellates": 0.1875,
+    "pennate": 0.5007,
+    "pennate_morphotype1": 0.8485,
+    "pennates_on_diatoms": 0.0357,
+    "zooplankton": 0.3636
+   },
+   "per_class_recall": {
+    "Amphidinium_sp": 0.4091,
+    "Asterionellopsis": 0.7891,
+    "Cerataulina": 0.2549,
+    "Cerataulina_flagellate": 0.8,
+    "Ceratium": 1.0,
+    "Chaetoceros": 0.6077,
+    "Chaetoceros_didymus": 0.2727,
+    "Chaetoceros_didymus_flagellate": 0.0,
+    "Chaetoceros_flagellate": 0.25,
+    "Chaetoceros_other": 0.1111,
+    "Chaetoceros_pennate": 0.3333,
+    "Chrysochromulina": 0.7083,
+    "Corethron": 0.8949,
+    "Coscinodiscus": 1.0,
+    "Cylindrotheca": 0.9028,
+    "DactFragCerataul": 0.32,
+    "Dactyliosolen": 0.6541,
+    "Delphineis": 0.8727,
+    "Dictyocha": 0.5082,
+    "Dinobryon": 0.9167,
+    "Dinophysis": 0.6154,
+    "Ditylum": 0.424,
+    "Ditylum_parasite": 0.1818,
+    "Emiliania_huxleyi": 1.0,
+    "Ephemera": 0.9565,
+    "Eucampia": 0.4318,
+    "Euglena": 0.5789,
+    "G_delicatula_external_parasite": 0.7778,
+    "G_delicatula_parasite": 0.6491,
+    "Guinardia_delicatula": 0.4679,
+    "Guinardia_flaccida": 0.7442,
+    "Guinardia_striata": 0.4586,
+    "Gyrodinium": 0.7586,
+    "Heterocapsa_triquetra": 0.8507,
+    "Katodinium_or_Torodinium": 0.7097,
+    "Laboea_strobila": 1.0,
+    "Lauderia": 0.0,
+    "Leegaardiella_ovalis": 1.0,
+    "Leptocylindrus": 0.6088,
+    "Leptocylindrus_mediterraneus": 0.7097,
+    "Licmophora": 0.6429,
+    "Mesodinium_sp": 0.486,
+    "Odontella": 0.0,
+    "Paralia": 0.6154,
+    "Phaeocystis": 0.9077,
+    "Pleuronema_sp": 0.2727,
+    "Pleurosigma": 0.35,
+    "Prorocentrum": 0.7857,
+    "Proterythropsis_sp": 0.7838,
+    "Protoperidinium": 0.6667,
+    "Pseudochattonella_farcimen": 0.8732,
+    "Pseudonitzschia": 0.5806,
+    "Pyramimonas_longicauda": 0.8571,
+    "Rhizosolenia": 0.7317,
+    "Skeletonema": 0.6345,
+    "Stephanopyxis": 0.3333,
+    "Strobilidium_morphotype1": 0.625,
+    "Strombidium_conicum": 0.5,
+    "Strombidium_inclinatum": 0.5,
+    "Strombidium_morphotype1": 0.6809,
+    "Strombidium_morphotype2": 0.75,
+    "Strombidium_oculatum": 0.5556,
+    "Thalassionema": 0.6857,
+    "Thalassiosira": 0.4277,
+    "Thalassiosira_dirty": 0.8053,
+    "Tintinnid": 0.6471,
+    "Tontonia_gracillima": 0.8182,
+    "amoeba": 0.5493,
+    "clusterflagellate": 0.4286,
+    "diatom_flagellate": 0.1667,
+    "dino30": 0.6601,
+    "dino_large1": 0.8,
+    "flagellate_sp3": 0.9266,
+    "kiteflagellates": 0.75,
+    "pennate": 0.5152,
+    "pennate_morphotype1": 0.7778,
+    "pennates_on_diatoms": 0.0833,
+    "zooplankton": 0.4
+   },
+   "day_bootstrap_ci": {
+    "D1": [
+     0.2593459596387064,
+     0.3157252059545079
+    ],
+    "D2": [
+     0.4966717318697473,
+     0.5762874814037411
+    ],
+    "D3": [
+     0.16450481953000914,
+     0.22771163402736308
+    ],
+    "pooled_macro_f1": [
+     0.40177843802767943,
+     0.4471819408356963
+    ],
+    "accuracy": [
+     0.6106150510156911,
+     0.6906275358073031
+    ]
+   },
+   "residual_share_mean": 0.06279905996842697,
+   "terms": 53
+  },
+  "V2_G1": {
+   "D1": 0.287631639439595,
+   "D2": 0.5361783058072719,
+   "D3": 0.1961654266012093,
+   "pooled_macro_f1": 0.43901750232479697,
+   "accuracy": 0.6575397534393425,
+   "bray_curtis_mean_day": 0.286405097059864,
+   "bray_curtis_pooled": 0.18545649455065213,
+   "per_day_D1": [
+    0.356144798296682,
+    0.355829211749104,
+    0.295518327020189,
+    0.2629762677809998,
+    0.26646208501664725,
+    0.35559848748890216,
+    0.3121247981553758,
+    0.2808375773769044,
+    0.3851144688644689,
+    0.32878197805868903,
+    0.2383306250413846,
+    0.30963804563523417,
+    0.2633593272890665,
+    0.2847694751827973,
+    0.3391246194502737,
+    0.08374269005847954,
+    0.2596900198505687,
+    0.26666666666666666,
+    0.311614662919678,
+    0.3634547643375362,
+    0.3012645941660426,
+    0.375224936760089,
+    0.308042773975589,
+    0.30669688093348163,
+    0.14919801820967124,
+    0.3089593995627569,
+    0.09688876502178757
+   ],
+   "balanced_accuracy": 0.603689349716931,
+   "ece_15": 0.0397,
+   "brier": 0.4704,
+   "per_class_f1": {
+    "Amphidinium_sp": 0.3017,
+    "Asterionellopsis": 0.7214,
+    "Cerataulina": 0.2713,
+    "Cerataulina_flagellate": 0.1013,
+    "Ceratium": 0.7059,
+    "Chaetoceros": 0.7246,
+    "Chaetoceros_didymus": 0.0366,
+    "Chaetoceros_didymus_flagellate": 0.0,
+    "Chaetoceros_flagellate": 0.02,
+    "Chaetoceros_other": 0.0168,
+    "Chaetoceros_pennate": 0.0172,
+    "Chrysochromulina": 0.4304,
+    "Corethron": 0.8869,
+    "Coscinodiscus": 0.5312,
+    "Cylindrotheca": 0.9283,
+    "DactFragCerataul": 0.2335,
+    "Dactyliosolen": 0.6515,
+    "Delphineis": 0.6575,
+    "Dictyocha": 0.5962,
+    "Dinobryon": 0.9204,
+    "Dinophysis": 0.3404,
+    "Ditylum": 0.4706,
+    "Ditylum_parasite": 0.1159,
+    "Emiliania_huxleyi": 0.4444,
+    "Ephemera": 0.4783,
+    "Eucampia": 0.2452,
+    "Euglena": 0.3385,
+    "G_delicatula_external_parasite": 0.0357,
+    "G_delicatula_parasite": 0.1883,
+    "Guinardia_delicatula": 0.5451,
+    "Guinardia_flaccida": 0.4638,
+    "Guinardia_striata": 0.5874,
+    "Gyrodinium": 0.704,
+    "Heterocapsa_triquetra": 0.2092,
+    "Katodinium_or_Torodinium": 0.4889,
+    "Laboea_strobila": 0.8182,
+    "Lauderia": 0.0,
+    "Leegaardiella_ovalis": 0.4,
+    "Leptocylindrus": 0.7294,
+    "Leptocylindrus_mediterraneus": 0.5789,
+    "Licmophora": 0.375,
+    "Mesodinium_sp": 0.4094,
+    "Odontella": 0.0,
+    "Paralia": 0.2963,
+    "Phaeocystis": 0.7815,
+    "Pleuronema_sp": 0.25,
+    "Pleurosigma": 0.4636,
+    "Prorocentrum": 0.7928,
+    "Proterythropsis_sp": 0.4158,
+    "Protoperidinium": 0.3636,
+    "Pseudochattonella_farcimen": 0.7209,
+    "Pseudonitzschia": 0.4559,
+    "Pyramimonas_longicauda": 0.2707,
+    "Rhizosolenia": 0.7831,
+    "Skeletonema": 0.4267,
+    "Stephanopyxis": 0.0625,
+    "Strobilidium_morphotype1": 0.625,
+    "Strombidium_conicum": 0.4,
+    "Strombidium_inclinatum": 0.3158,
+    "Strombidium_morphotype1": 0.7356,
+    "Strombidium_morphotype2": 0.5294,
+    "Strombidium_oculatum": 0.4167,
+    "Thalassionema": 0.7059,
+    "Thalassiosira": 0.4389,
+    "Thalassiosira_dirty": 0.7887,
+    "Tintinnid": 0.7333,
+    "Tontonia_gracillima": 0.5294,
+    "amoeba": 0.2955,
+    "clusterflagellate": 0.0566,
+    "diatom_flagellate": 0.0419,
+    "dino30": 0.7724,
+    "dino_large1": 0.5,
+    "flagellate_sp3": 0.6212,
+    "kiteflagellates": 0.1875,
+    "pennate": 0.4985,
+    "pennate_morphotype1": 0.8485,
+    "pennates_on_diatoms": 0.036,
+    "zooplankton": 0.3636
+   },
+   "per_class_recall": {
+    "Amphidinium_sp": 0.4091,
+    "Asterionellopsis": 0.7891,
+    "Cerataulina": 0.2549,
+    "Cerataulina_flagellate": 0.8,
+    "Ceratium": 1.0,
+    "Chaetoceros": 0.604,
+    "Chaetoceros_didymus": 0.2727,
+    "Chaetoceros_didymus_flagellate": 0.0,
+    "Chaetoceros_flagellate": 0.25,
+    "Chaetoceros_other": 0.1111,
+    "Chaetoceros_pennate": 0.3333,
+    "Chrysochromulina": 0.7083,
+    "Corethron": 0.8949,
+    "Coscinodiscus": 1.0,
+    "Cylindrotheca": 0.9023,
+    "DactFragCerataul": 0.3143,
+    "Dactyliosolen": 0.6466,
+    "Delphineis": 0.8727,
+    "Dictyocha": 0.5082,
+    "Dinobryon": 0.915,
+    "Dinophysis": 0.6154,
+    "Ditylum": 0.424,
+    "Ditylum_parasite": 0.1818,
+    "Emiliania_huxleyi": 1.0,
+    "Ephemera": 0.9565,
+    "Eucampia": 0.4318,
+    "Euglena": 0.5789,
+    "G_delicatula_external_parasite": 0.7778,
+    "G_delicatula_parasite": 0.6491,
+    "Guinardia_delicatula": 0.4679,
+    "Guinardia_flaccida": 0.7442,
+    "Guinardia_striata": 0.4586,
+    "Gyrodinium": 0.7586,
+    "Heterocapsa_triquetra": 0.8507,
+    "Katodinium_or_Torodinium": 0.7097,
+    "Laboea_strobila": 1.0,
+    "Lauderia": 0.0,
+    "Leegaardiella_ovalis": 1.0,
+    "Leptocylindrus": 0.6057,
+    "Leptocylindrus_mediterraneus": 0.7097,
+    "Licmophora": 0.6429,
+    "Mesodinium_sp": 0.486,
+    "Odontella": 0.0,
+    "Paralia": 0.6154,
+    "Phaeocystis": 0.9077,
+    "Pleuronema_sp": 0.2727,
+    "Pleurosigma": 0.35,
+    "Prorocentrum": 0.7857,
+    "Proterythropsis_sp": 0.7838,
+    "Protoperidinium": 0.6667,
+    "Pseudochattonella_farcimen": 0.8732,
+    "Pseudonitzschia": 0.565,
+    "Pyramimonas_longicauda": 0.8571,
+    "Rhizosolenia": 0.7563,
+    "Skeletonema": 0.6345,
+    "Stephanopyxis": 0.3333,
+    "Strobilidium_morphotype1": 0.625,
+    "Strombidium_conicum": 0.5,
+    "Strombidium_inclinatum": 0.5,
+    "Strombidium_morphotype1": 0.6809,
+    "Strombidium_morphotype2": 0.75,
+    "Strombidium_oculatum": 0.5556,
+    "Thalassionema": 0.6857,
+    "Thalassiosira": 0.4277,
+    "Thalassiosira_dirty": 0.8053,
+    "Tintinnid": 0.6471,
+    "Tontonia_gracillima": 0.8182,
+    "amoeba": 0.5493,
+    "clusterflagellate": 0.4286,
+    "diatom_flagellate": 0.1667,
+    "dino30": 0.6609,
+    "dino_large1": 0.8,
+    "flagellate_sp3": 0.9266,
+    "kiteflagellates": 0.75,
+    "pennate": 0.5121,
+    "pennate_morphotype1": 0.7778,
+    "pennates_on_diatoms": 0.0833,
+    "zooplankton": 0.4
+   },
+   "day_bootstrap_ci": {
+    "D1": [
+     0.25936222824042665,
+     0.3154735841709721
+    ],
+    "D2": [
+     0.4964575180177397,
+     0.5759195028472036
+    ],
+    "D3": [
+     0.1642581911570679,
+     0.22750689278653394
+    ],
+    "pooled_macro_f1": [
+     0.40197522153232246,
+     0.44727295368099906
+    ],
+    "accuracy": [
+     0.6105719495750438,
+     0.6915300915259823
+    ]
+   }
+  },
+  "R4": {
+   "D1": 0.2891329086167248,
+   "D2": 0.5375650739783436,
+   "D3": 0.1962149274915829,
+   "pooled_macro_f1": 0.4346769344495148,
+   "accuracy": 0.6524477398606396,
+   "bray_curtis_mean_day": 0.2909530519954946,
+   "bray_curtis_pooled": 0.1957298552796141,
+   "per_day_D1": [
+    0.35093990216173526,
+    0.3668907535592076,
+    0.2997936449409747,
+    0.2605897511295861,
+    0.2680063725424866,
+    0.3697108086862287,
+    0.33356923799111304,
+    0.3406286217408073,
+    0.40060667316859266,
+    0.3188280584429943,
+    0.2285162900442863,
+    0.3051561433384754,
+    0.26609759989570725,
+    0.280183085626629,
+    0.34108593690641065,
+    0.07291666666666667,
+    0.27478835291552467,
+    0.26666666666666666,
+    0.29127667778514793,
+    0.3195261148244622,
+    0.31935075363755433,
+    0.3714207170065954,
+    0.3176426948751644,
+    0.3099824921423048,
+    0.12107359745517642,
+    0.3154009918076683,
+    0.09593992669340355
+   ],
+   "balanced_accuracy": 0.5988297938623873,
+   "ece_15": 0.0362,
+   "brier": 0.4769,
+   "per_class_f1": {
+    "Amphidinium_sp": 0.2979,
+    "Asterionellopsis": 0.7067,
+    "Cerataulina": 0.2732,
+    "Cerataulina_flagellate": 0.0732,
+    "Ceratium": 0.6667,
+    "Chaetoceros": 0.7258,
+    "Chaetoceros_didymus": 0.0736,
+    "Chaetoceros_didymus_flagellate": 0.0,
+    "Chaetoceros_flagellate": 0.0206,
+    "Chaetoceros_other": 0.0155,
+    "Chaetoceros_pennate": 0.0084,
+    "Chrysochromulina": 0.4533,
+    "Corethron": 0.8825,
+    "Coscinodiscus": 0.5075,
+    "Cylindrotheca": 0.9294,
+    "DactFragCerataul": 0.2147,
+    "Dactyliosolen": 0.6507,
+    "Delphineis": 0.6483,
+    "Dictyocha": 0.6,
+    "Dinobryon": 0.9159,
+    "Dinophysis": 0.3636,
+    "Ditylum": 0.5255,
+    "Ditylum_parasite": 0.0923,
+    "Emiliania_huxleyi": 0.4444,
+    "Ephemera": 0.4731,
+    "Eucampia": 0.2621,
+    "Euglena": 0.2857,
+    "G_delicatula_external_parasite": 0.0335,
+    "G_delicatula_parasite": 0.1895,
+    "Guinardia_delicatula": 0.5359,
+    "Guinardia_flaccida": 0.5038,
+    "Guinardia_striata": 0.6071,
+    "Gyrodinium": 0.752,
+    "Heterocapsa_triquetra": 0.209,
+    "Katodinium_or_Torodinium": 0.4792,
+    "Laboea_strobila": 0.8182,
+    "Lauderia": 0.0,
+    "Leegaardiella_ovalis": 0.3529,
+    "Leptocylindrus": 0.7188,
+    "Leptocylindrus_mediterraneus": 0.5263,
+    "Licmophora": 0.2979,
+    "Mesodinium_sp": 0.438,
+    "Odontella": 0.0,
+    "Paralia": 0.3158,
+    "Phaeocystis": 0.7945,
+    "Pleuronema_sp": 0.1875,
+    "Pleurosigma": 0.4901,
+    "Prorocentrum": 0.7831,
+    "Proterythropsis_sp": 0.4152,
+    "Protoperidinium": 0.3636,
+    "Pseudochattonella_farcimen": 0.6941,
+    "Pseudonitzschia": 0.4361,
+    "Pyramimonas_longicauda": 0.2857,
+    "Rhizosolenia": 0.7824,
+    "Skeletonema": 0.4026,
+    "Stephanopyxis": 0.0909,
+    "Strobilidium_morphotype1": 0.5714,
+    "Strombidium_conicum": 0.2857,
+    "Strombidium_inclinatum": 0.2353,
+    "Strombidium_morphotype1": 0.7416,
+    "Strombidium_morphotype2": 0.5294,
+    "Strombidium_oculatum": 0.2857,
+    "Thalassionema": 0.7941,
+    "Thalassiosira": 0.4323,
+    "Thalassiosira_dirty": 0.7874,
+    "Tintinnid": 0.72,
+    "Tontonia_gracillima": 0.6452,
+    "amoeba": 0.3094,
+    "clusterflagellate": 0.0734,
+    "diatom_flagellate": 0.0447,
+    "dino30": 0.7687,
+    "dino_large1": 0.5714,
+    "flagellate_sp3": 0.6288,
+    "kiteflagellates": 0.1,
+    "pennate": 0.492,
+    "pennate_morphotype1": 0.7568,
+    "pennates_on_diatoms": 0.0171,
+    "zooplankton": 0.5
+   },
+   "per_class_recall": {
+    "Amphidinium_sp": 0.4242,
+    "Asterionellopsis": 0.7812,
+    "Cerataulina": 0.2573,
+    "Cerataulina_flagellate": 0.6,
+    "Ceratium": 1.0,
+    "Chaetoceros": 0.6056,
+    "Chaetoceros_didymus": 0.5455,
+    "Chaetoceros_didymus_flagellate": 0.0,
+    "Chaetoceros_flagellate": 0.25,
+    "Chaetoceros_other": 0.1111,
+    "Chaetoceros_pennate": 0.1667,
+    "Chrysochromulina": 0.7083,
+    "Corethron": 0.8993,
+    "Coscinodiscus": 1.0,
+    "Cylindrotheca": 0.9036,
+    "DactFragCerataul": 0.2914,
+    "Dactyliosolen": 0.6635,
+    "Delphineis": 0.8545,
+    "Dictyocha": 0.4918,
+    "Dinobryon": 0.898,
+    "Dinophysis": 0.6154,
+    "Ditylum": 0.4977,
+    "Ditylum_parasite": 0.1364,
+    "Emiliania_huxleyi": 1.0,
+    "Ephemera": 0.9565,
+    "Eucampia": 0.4318,
+    "Euglena": 0.5263,
+    "G_delicatula_external_parasite": 0.7778,
+    "G_delicatula_parasite": 0.6316,
+    "Guinardia_delicatula": 0.4521,
+    "Guinardia_flaccida": 0.7674,
+    "Guinardia_striata": 0.4787,
+    "Gyrodinium": 0.8103,
+    "Heterocapsa_triquetra": 0.8358,
+    "Katodinium_or_Torodinium": 0.7419,
+    "Laboea_strobila": 1.0,
+    "Lauderia": 0.0,
+    "Leegaardiella_ovalis": 1.0,
+    "Leptocylindrus": 0.5883,
+    "Leptocylindrus_mediterraneus": 0.6452,
+    "Licmophora": 0.5,
+    "Mesodinium_sp": 0.5607,
+    "Odontella": 0.0,
+    "Paralia": 0.6923,
+    "Phaeocystis": 0.8923,
+    "Pleuronema_sp": 0.2727,
+    "Pleurosigma": 0.37,
+    "Prorocentrum": 0.7738,
+    "Proterythropsis_sp": 0.8108,
+    "Protoperidinium": 0.6667,
+    "Pseudochattonella_farcimen": 0.831,
+    "Pseudonitzschia": 0.5702,
+    "Pyramimonas_longicauda": 0.9048,
+    "Rhizosolenia": 0.7417,
+    "Skeletonema": 0.6374,
+    "Stephanopyxis": 0.3333,
+    "Strobilidium_morphotype1": 0.5,
+    "Strombidium_conicum": 0.5,
+    "Strombidium_inclinatum": 0.3333,
+    "Strombidium_morphotype1": 0.7021,
+    "Strombidium_morphotype2": 0.75,
+    "Strombidium_oculatum": 0.3333,
+    "Thalassionema": 0.7714,
+    "Thalassiosira": 0.4157,
+    "Thalassiosira_dirty": 0.7895,
+    "Tintinnid": 0.6618,
+    "Tontonia_gracillima": 0.9091,
+    "amoeba": 0.5775,
+    "clusterflagellate": 0.5714,
+    "diatom_flagellate": 0.1667,
+    "dino30": 0.6544,
+    "dino_large1": 0.8,
+    "flagellate_sp3": 0.9379,
+    "kiteflagellates": 0.5,
+    "pennate": 0.5121,
+    "pennate_morphotype1": 0.7778,
+    "pennates_on_diatoms": 0.0417,
+    "zooplankton": 0.6
+   },
+   "day_bootstrap_ci": {
+    "D1": [
+     0.25912792557941144,
+     0.31811091004859043
+    ],
+    "D2": [
+     0.498631374626561,
+     0.5776135847701609
+    ],
+    "D3": [
+     0.16471163591620855,
+     0.2268491425777854
+    ],
+    "pooled_macro_f1": [
+     0.3980580655136088,
+     0.4433456029520552
+    ],
+    "accuracy": [
+     0.6061039231385351,
+     0.6859996523258732
+    ]
+   },
+   "residual_share_mean": 0.06385733579256715,
+   "terms": 53
+  },
+  "LIB_D": {
+   "D1": 0.23365015446404278,
+   "D2": 0.4701866434634841,
+   "D3": 0.16838049095591123,
+   "pooled_macro_f1": 0.353811975849766,
+   "accuracy": 0.560880829015544,
+   "bray_curtis_mean_day": 0.3618846657387185,
+   "bray_curtis_pooled": 0.27094872252992674,
+   "per_day_D1": [
+    0.28376034389122456,
+    0.27583366223830885,
+    0.2329399469282084,
+    0.1924870794186546,
+    0.2366041075761671,
+    0.2781467648819149,
+    0.2502809924132113,
+    0.27014609377874,
+    0.3446019465356711,
+    0.23928318197426304,
+    0.25300770135920064,
+    0.27824054325830433,
+    0.19065840218550012,
+    0.23276907123231233,
+    0.2345285219901372,
+    0.057484714315833865,
+    0.2374137708501321,
+    0.26666666666666666,
+    0.23074393459780787,
+    0.32229801124464097,
+    0.21283068429589813,
+    0.26771758896981046,
+    0.24206161296460788,
+    0.2431691515341485,
+    0.06246612466124661,
+    0.3124441528723056,
+    0.059969397894239246
+   ],
+   "balanced_accuracy": 0.5488665331536325,
+   "ece_15": 0.0472,
+   "brier": 0.5791,
+   "per_class_f1": {
+    "Amphidinium_sp": 0.2692,
+    "Asterionellopsis": 0.6065,
+    "Cerataulina": 0.2261,
+    "Cerataulina_flagellate": 0.0533,
+    "Ceratium": 0.4,
+    "Chaetoceros": 0.6471,
+    "Chaetoceros_didymus": 0.0364,
+    "Chaetoceros_didymus_flagellate": 0.0,
+    "Chaetoceros_flagellate": 0.0354,
+    "Chaetoceros_other": 0.0303,
+    "Chaetoceros_pennate": 0.0255,
+    "Chrysochromulina": 0.2652,
+    "Corethron": 0.8396,
+    "Coscinodiscus": 0.3269,
+    "Cylindrotheca": 0.893,
+    "DactFragCerataul": 0.1271,
+    "Dactyliosolen": 0.4873,
+    "Delphineis": 0.5062,
+    "Dictyocha": 0.6139,
+    "Dinobryon": 0.8743,
+    "Dinophysis": 0.2692,
+    "Ditylum": 0.3786,
+    "Ditylum_parasite": 0.0278,
+    "Emiliania_huxleyi": 0.2692,
+    "Ephemera": 0.4884,
+    "Eucampia": 0.1898,
+    "Euglena": 0.1935,
+    "G_delicatula_external_parasite": 0.0325,
+    "G_delicatula_parasite": 0.1572,
+    "Guinardia_delicatula": 0.5282,
+    "Guinardia_flaccida": 0.4505,
+    "Guinardia_striata": 0.5642,
+    "Gyrodinium": 0.5241,
+    "Heterocapsa_triquetra": 0.1617,
+    "Katodinium_or_Torodinium": 0.3768,
+    "Laboea_strobila": 0.7273,
+    "Lauderia": 0.0,
+    "Leegaardiella_ovalis": 0.5,
+    "Leptocylindrus": 0.5592,
+    "Leptocylindrus_mediterraneus": 0.2759,
+    "Licmophora": 0.2712,
+    "Mesodinium_sp": 0.3065,
+    "Odontella": 0.0,
+    "Paralia": 0.2778,
+    "Phaeocystis": 0.7917,
+    "Pleuronema_sp": 0.0606,
+    "Pleurosigma": 0.45,
+    "Prorocentrum": 0.7485,
+    "Proterythropsis_sp": 0.2529,
+    "Protoperidinium": 0.08,
+    "Pseudochattonella_farcimen": 0.4976,
+    "Pseudonitzschia": 0.3507,
+    "Pyramimonas_longicauda": 0.3137,
+    "Rhizosolenia": 0.7672,
+    "Skeletonema": 0.3302,
+    "Stephanopyxis": 0.0714,
+    "Strobilidium_morphotype1": 0.5,
+    "Strombidium_conicum": 0.25,
+    "Strombidium_inclinatum": 0.125,
+    "Strombidium_morphotype1": 0.6585,
+    "Strombidium_morphotype2": 0.5714,
+    "Strombidium_oculatum": 0.2609,
+    "Thalassionema": 0.5783,
+    "Thalassiosira": 0.2796,
+    "Thalassiosira_dirty": 0.7819,
+    "Tintinnid": 0.6667,
+    "Tontonia_gracillima": 0.4651,
+    "amoeba": 0.1667,
+    "clusterflagellate": 0.0469,
+    "diatom_flagellate": 0.016,
+    "dino30": 0.6773,
+    "dino_large1": 0.186,
+    "flagellate_sp3": 0.5293,
+    "kiteflagellates": 0.0583,
+    "pennate": 0.3785,
+    "pennate_morphotype1": 0.4118,
+    "pennates_on_diatoms": 0.0201,
+    "zooplankton": 0.4615
+   },
+   "per_class_recall": {
+    "Amphidinium_sp": 0.4242,
+    "Asterionellopsis": 0.6562,
+    "Cerataulina": 0.2184,
+    "Cerataulina_flagellate": 0.4,
+    "Ceratium": 1.0,
+    "Chaetoceros": 0.5013,
+    "Chaetoceros_didymus": 0.2727,
+    "Chaetoceros_didymus_flagellate": 0.0,
+    "Chaetoceros_flagellate": 0.5,
+    "Chaetoceros_other": 0.2222,
+    "Chaetoceros_pennate": 0.5,
+    "Chrysochromulina": 0.5,
+    "Corethron": 0.8546,
+    "Coscinodiscus": 1.0,
+    "Cylindrotheca": 0.8648,
+    "DactFragCerataul": 0.1314,
+    "Dactyliosolen": 0.4154,
+    "Delphineis": 0.7455,
+    "Dictyocha": 0.5082,
+    "Dinobryon": 0.881,
+    "Dinophysis": 0.5385,
+    "Ditylum": 0.3594,
+    "Ditylum_parasite": 0.0455,
+    "Emiliania_huxleyi": 0.875,
+    "Ephemera": 0.913,
+    "Eucampia": 0.2955,
+    "Euglena": 0.4737,
+    "G_delicatula_external_parasite": 0.6667,
+    "G_delicatula_parasite": 0.5614,
+    "Guinardia_delicatula": 0.4394,
+    "Guinardia_flaccida": 0.5814,
+    "Guinardia_striata": 0.4519,
+    "Gyrodinium": 0.6552,
+    "Heterocapsa_triquetra": 0.806,
+    "Katodinium_or_Torodinium": 0.8387,
+    "Laboea_strobila": 0.8889,
+    "Lauderia": 0.0,
+    "Leegaardiella_ovalis": 1.0,
+    "Leptocylindrus": 0.4117,
+    "Leptocylindrus_mediterraneus": 0.3871,
+    "Licmophora": 0.5714,
+    "Mesodinium_sp": 0.3738,
+    "Odontella": 0.0,
+    "Paralia": 0.7692,
+    "Phaeocystis": 0.8769,
+    "Pleuronema_sp": 0.0909,
+    "Pleurosigma": 0.36,
+    "Prorocentrum": 0.7619,
+    "Proterythropsis_sp": 0.7297,
+    "Protoperidinium": 0.3333,
+    "Pseudochattonella_farcimen": 0.7183,
+    "Pseudonitzschia": 0.617,
+    "Pyramimonas_longicauda": 0.7619,
+    "Rhizosolenia": 0.7194,
+    "Skeletonema": 0.6111,
+    "Stephanopyxis": 0.3333,
+    "Strobilidium_morphotype1": 0.625,
+    "Strombidium_conicum": 0.5,
+    "Strombidium_inclinatum": 0.3333,
+    "Strombidium_morphotype1": 0.5745,
+    "Strombidium_morphotype2": 0.8333,
+    "Strombidium_oculatum": 0.3333,
+    "Thalassionema": 0.6857,
+    "Thalassiosira": 0.2274,
+    "Thalassiosira_dirty": 0.7737,
+    "Tintinnid": 0.6618,
+    "Tontonia_gracillima": 0.9091,
+    "amoeba": 0.6197,
+    "clusterflagellate": 0.4286,
+    "diatom_flagellate": 0.0417,
+    "dino30": 0.5414,
+    "dino_large1": 0.8,
+    "flagellate_sp3": 0.8927,
+    "kiteflagellates": 0.75,
+    "pennate": 0.4061,
+    "pennate_morphotype1": 0.7778,
+    "pennates_on_diatoms": 0.0833,
+    "zooplankton": 0.6
+   },
+   "day_bootstrap_ci": {
+    "D1": [
+     0.20650525522359892,
+     0.2581592775931943
+    ],
+    "D2": [
+     0.43174207742336146,
+     0.5128698631897585
+    ],
+    "D3": [
+     0.14144130747864309,
+     0.19462842726199092
+    ],
+    "pooled_macro_f1": [
+     0.32819084539261045,
+     0.3597599592631219
+    ],
+    "accuracy": [
+     0.5208695288621277,
+     0.591636266003106
+    ]
+   },
+   "residual_share_mean": 0.1440973976968594,
+   "terms": 37
+  },
+  "IMG": {
+   "D1": 0.42244497939154896,
+   "D2": 0.670554632978581,
+   "D3": 0.2473732729839083,
+   "pooled_macro_f1": 0.5879926135862052,
+   "accuracy": 0.7605860282294086,
+   "bray_curtis_mean_day": 0.1838753938275168,
+   "bray_curtis_pooled": 0.1499463998570663,
+   "per_day_D1": [
+    0.517149050160489,
+    0.4861891989206447,
+    0.4550361904983432,
+    0.39319108147258147,
+    0.4363092149715152,
+    0.4874120454692156,
+    0.4540909330458492,
+    0.47238331259063004,
+    0.42987188331585335,
+    0.38138862314700644,
+    0.33143553745293086,
+    0.3960364981900047,
+    0.407837144098332,
+    0.48757388143140323,
+    0.5279169910528368,
+    0.1730909090909091,
+    0.5127804540491511,
+    0.45454545454545453,
+    0.4336686518092688,
+    0.4973122240194895,
+    0.44988495548734697,
+    0.47506318832152755,
+    0.5373521223480785,
+    0.4715403437557576,
+    0.1497911445279866,
+    0.4225361528900796,
+    0.1646272569091361
+   ],
+   "balanced_accuracy": 0.7365359165110488,
+   "ece_15": 0.0858,
+   "brier": 0.3563,
+   "per_class_f1": {
+    "Amphidinium_sp": 0.4098,
+    "Asterionellopsis": 0.8625,
+    "Cerataulina": 0.488,
+    "Cerataulina_flagellate": 0.32,
+    "Ceratium": 1.0,
+    "Chaetoceros": 0.8105,
+    "Chaetoceros_didymus": 0.1481,
+    "Chaetoceros_didymus_flagellate": 0.0,
+    "Chaetoceros_flagellate": 0.069,
+    "Chaetoceros_other": 0.0566,
+    "Chaetoceros_pennate": 0.0294,
+    "Chrysochromulina": 0.528,
+    "Corethron": 0.9395,
+    "Coscinodiscus": 0.6296,
+    "Cylindrotheca": 0.9661,
+    "DactFragCerataul": 0.3164,
+    "Dactyliosolen": 0.8902,
+    "Delphineis": 0.7395,
+    "Dictyocha": 0.7222,
+    "Dinobryon": 0.9759,
+    "Dinophysis": 0.6857,
+    "Ditylum": 0.7128,
+    "Ditylum_parasite": 0.25,
+    "Emiliania_huxleyi": 0.6957,
+    "Ephemera": 0.7719,
+    "Eucampia": 0.5032,
+    "Euglena": 0.5263,
+    "G_delicatula_external_parasite": 0.0779,
+    "G_delicatula_parasite": 0.3092,
+    "Guinardia_delicatula": 0.7773,
+    "Guinardia_flaccida": 0.8667,
+    "Guinardia_striata": 0.8453,
+    "Gyrodinium": 0.8029,
+    "Heterocapsa_triquetra": 0.3696,
+    "Katodinium_or_Torodinium": 0.5217,
+    "Laboea_strobila": 1.0,
+    "Lauderia": 0.0741,
+    "Leegaardiella_ovalis": 0.3333,
+    "Leptocylindrus": 0.7383,
+    "Leptocylindrus_mediterraneus": 0.8358,
+    "Licmophora": 0.4138,
+    "Mesodinium_sp": 0.6831,
+    "Odontella": 0.5,
+    "Paralia": 0.6667,
+    "Phaeocystis": 0.8955,
+    "Pleuronema_sp": 0.48,
+    "Pleurosigma": 0.8211,
+    "Prorocentrum": 0.8282,
+    "Proterythropsis_sp": 0.5317,
+    "Protoperidinium": 0.0,
+    "Pseudochattonella_farcimen": 0.9262,
+    "Pseudonitzschia": 0.6005,
+    "Pyramimonas_longicauda": 0.525,
+    "Rhizosolenia": 0.8635,
+    "Skeletonema": 0.3985,
+    "Stephanopyxis": 0.5,
+    "Strobilidium_morphotype1": 0.3333,
+    "Strombidium_conicum": 0.6667,
+    "Strombidium_inclinatum": 0.4444,
+    "Strombidium_morphotype1": 0.7609,
+    "Strombidium_morphotype2": 0.7097,
+    "Strombidium_oculatum": 0.4286,
+    "Thalassionema": 0.8,
+    "Thalassiosira": 0.632,
+    "Thalassiosira_dirty": 0.8288,
+    "Tintinnid": 0.8529,
+    "Tontonia_gracillima": 0.8,
+    "amoeba": 0.5229,
+    "clusterflagellate": 0.4286,
+    "diatom_flagellate": 0.1031,
+    "dino30": 0.8572,
+    "dino_large1": 1.0,
+    "flagellate_sp3": 0.8486,
+    "kiteflagellates": 0.1579,
+    "pennate": 0.5951,
+    "pennate_morphotype1": 0.875,
+    "pennates_on_diatoms": 0.0956,
+    "zooplankton": 0.8889
+   },
+   "per_class_recall": {
+    "Amphidinium_sp": 0.3788,
+    "Asterionellopsis": 0.9062,
+    "Cerataulina": 0.4951,
+    "Cerataulina_flagellate": 0.8,
+    "Ceratium": 1.0,
+    "Chaetoceros": 0.7237,
+    "Chaetoceros_didymus": 0.7273,
+    "Chaetoceros_didymus_flagellate": 0.0,
+    "Chaetoceros_flagellate": 0.5,
+    "Chaetoceros_other": 0.3333,
+    "Chaetoceros_pennate": 0.5,
+    "Chrysochromulina": 0.6875,
+    "Corethron": 0.9553,
+    "Coscinodiscus": 1.0,
+    "Cylindrotheca": 0.9471,
+    "DactFragCerataul": 0.4457,
+    "Dactyliosolen": 0.8759,
+    "Delphineis": 0.8,
+    "Dictyocha": 0.6393,
+    "Dinobryon": 0.9643,
+    "Dinophysis": 0.9231,
+    "Ditylum": 0.6406,
+    "Ditylum_parasite": 0.4091,
+    "Emiliania_huxleyi": 1.0,
+    "Ephemera": 0.9565,
+    "Eucampia": 0.8864,
+    "Euglena": 0.7895,
+    "G_delicatula_external_parasite": 0.3333,
+    "G_delicatula_parasite": 0.8246,
+    "Guinardia_delicatula": 0.7229,
+    "Guinardia_flaccida": 0.907,
+    "Guinardia_striata": 0.8434,
+    "Gyrodinium": 0.9483,
+    "Heterocapsa_triquetra": 0.8358,
+    "Katodinium_or_Torodinium": 0.7742,
+    "Laboea_strobila": 1.0,
+    "Lauderia": 1.0,
+    "Leegaardiella_ovalis": 0.6667,
+    "Leptocylindrus": 0.6043,
+    "Leptocylindrus_mediterraneus": 0.9032,
+    "Licmophora": 0.4286,
+    "Mesodinium_sp": 0.7757,
+    "Odontella": 0.6667,
+    "Paralia": 0.8462,
+    "Phaeocystis": 0.9231,
+    "Pleuronema_sp": 0.5455,
+    "Pleurosigma": 0.78,
+    "Prorocentrum": 0.8036,
+    "Proterythropsis_sp": 0.9054,
+    "Protoperidinium": 0.0,
+    "Pseudochattonella_farcimen": 0.9718,
+    "Pseudonitzschia": 0.792,
+    "Pyramimonas_longicauda": 1.0,
+    "Rhizosolenia": 0.7954,
+    "Skeletonema": 0.7749,
+    "Stephanopyxis": 0.6667,
+    "Strobilidium_morphotype1": 0.5,
+    "Strombidium_conicum": 0.5,
+    "Strombidium_inclinatum": 0.6667,
+    "Strombidium_morphotype1": 0.7447,
+    "Strombidium_morphotype2": 0.9167,
+    "Strombidium_oculatum": 0.3333,
+    "Thalassionema": 0.7429,
+    "Thalassiosira": 0.6596,
+    "Thalassiosira_dirty": 0.8789,
+    "Tintinnid": 0.8529,
+    "Tontonia_gracillima": 0.9091,
+    "amoeba": 0.8028,
+    "clusterflagellate": 0.8571,
+    "diatom_flagellate": 0.4167,
+    "dino30": 0.778,
+    "dino_large1": 1.0,
+    "flagellate_sp3": 0.9661,
+    "kiteflagellates": 0.75,
+    "pennate": 0.7727,
+    "pennate_morphotype1": 0.7778,
+    "pennates_on_diatoms": 0.5,
+    "zooplankton": 0.8
+   },
+   "day_bootstrap_ci": {
+    "D1": [
+     0.38344061323159845,
+     0.45944783563429653
+    ],
+    "D2": [
+     0.634360508884094,
+     0.7059046566023537
+    ],
+    "D3": [
+     0.20619121079207955,
+     0.28826442610659525
+    ],
+    "pooled_macro_f1": [
+     0.5279183660996958,
+     0.5979881351114211
+    ],
+    "accuracy": [
+     0.734902262742535,
+     0.7856356345686031
+    ]
+   }
+  }
+ },
+ "comparisons": {
+  "V2_minus_IMG": {
+   "point": {
+    "D1": -0.13463331816066998,
+    "D2": -0.1339925865882431,
+    "D3": -0.051117847321149684,
+    "pooled_macro_f1": -0.14913889951314985,
+    "accuracy": -0.10393961050562794
+   },
+   "day_bootstrap_ci": {
+    "D1": [
+     -0.15599731826420518,
+     -0.1139212901430469
+    ],
+    "D2": [
+     -0.15344181729373357,
+     -0.1154689317903786
+    ],
+    "D3": [
+     -0.06457560712552084,
+     -0.03903725300172976
+    ],
+    "pooled_macro_f1": [
+     -0.17156591835449034,
+     -0.11015050310130765
+    ],
+    "accuracy": [
+     -0.1349912510817653,
+     -0.07581157074355502
+    ]
+   },
+   "bin_bootstrap_ci": {
+    "D1": [
+     -0.17444706818946581,
+     -0.11726235976563852
+    ],
+    "D2": [
+     -0.16243893282103997,
+     -0.11471810782350945
+    ],
+    "D3": [
+     -0.059277619991146446,
+     -0.03488508364538599
+    ],
+    "pooled_macro_f1": [
+     -0.17359157191156793,
+     -0.1060667163679037
+    ]
+   },
+   "same_sign_D1_D2": true
+  },
+  "V2_minus_R4": {
+   "point": {
+    "D1": -0.0013212473858458251,
+    "D2": -0.0010030275880057449,
+    "D3": 4.0498171175712416e-05,
+    "pooled_macro_f1": 0.004176779623540627,
+    "accuracy": 0.004198677863140987
+   },
+   "day_bootstrap_ci": {
+    "D1": [
+     -0.008360693432932496,
+     0.005313675049511162
+    ],
+    "D2": [
+     -0.011836425083888064,
+     0.00800023395104391
+    ],
+    "D3": [
+     -0.0039026066286345766,
+     0.003598401508889425
+    ],
+    "pooled_macro_f1": [
+     -0.004965099457176224,
+     0.011465196517142753
+    ],
+    "accuracy": [
+     0.00025955197828738676,
+     0.00813095519925357
+    ]
+   },
+   "bin_bootstrap_ci": {
+    "D1": [
+     -0.010991885015830724,
+     0.005889431408742335
+    ],
+    "D2": [
+     -0.013067812344335886,
+     0.008972192485792797
+    ],
+    "D3": [
+     -0.003687022028453336,
+     0.00332193057742568
+    ],
+    "pooled_macro_f1": [
+     -0.00840617472752453,
+     0.014744462720471791
+    ]
+   },
+   "same_sign_D1_D2": true
+  },
+  "V2_G1_minus_V2": {
+   "point": {
+    "D1": -0.00018002179128395746,
+    "D2": -0.00038374058306600567,
+    "D3": -8.999906154930071e-05,
+    "pooled_macro_f1": 0.00016378825174157008,
+    "accuracy": 0.0008933357155618271
+   },
+   "day_bootstrap_ci": {
+    "D1": [
+     -0.0006742987131088021,
+     0.00021682695863155927
+    ],
+    "D2": [
+     -0.0012416886880922766,
+     0.00028701195365196316
+    ],
+    "D3": [
+     -0.00037199264248867286,
+     0.00017812143235423753
+    ],
+    "pooled_macro_f1": [
+     -0.00019894955625241462,
+     0.0007272424590069339
+    ],
+    "accuracy": [
+     -0.0009076162708007568,
+     0.0027173346703021173
+    ]
+   },
+   "bin_bootstrap_ci": {
+    "D1": [
+     -0.0012687733352888155,
+     0.0005649030366935326
+    ],
+    "D2": [
+     -0.0014057773918257743,
+     0.0006704975023234693
+    ],
+    "D3": [
+     -0.00039591373870915685,
+     0.00022373869869908494
+    ],
+    "pooled_macro_f1": [
+     -0.00027219393696435165,
+     0.0009048844092461412
+    ]
+   },
+   "same_sign_D1_D2": true
+  },
+  "R4_minus_IMG": {
+   "point": {
+    "D1": -0.13331207077482415,
+    "D2": -0.13298955900023735,
+    "D3": -0.0511583454923254,
+    "pooled_macro_f1": -0.15331567913669047,
+    "accuracy": -0.10813828836876893
+   },
+   "day_bootstrap_ci": {
+    "D1": [
+     -0.1528346904319063,
+     -0.11412694522214457
+    ],
+    "D2": [
+     -0.15048893330206584,
+     -0.11705129368526353
+    ],
+    "D3": [
+     -0.06466123403078174,
+     -0.039298850525254364
+    ],
+    "pooled_macro_f1": [
+     -0.1756700136830555,
+     -0.11226043249568818
+    ],
+    "accuracy": [
+     -0.13880464869737513,
+     -0.08239602192170609
+    ]
+   },
+   "bin_bootstrap_ci": {
+    "D1": [
+     -0.1708708655948625,
+     -0.11535769330638844
+    ],
+    "D2": [
+     -0.159091898539116,
+     -0.11429286949305885
+    ],
+    "D3": [
+     -0.0591412182194299,
+     -0.0352187333570929
+    ],
+    "pooled_macro_f1": [
+     -0.1777305522445116,
+     -0.10604104823579368
+    ]
+   },
+   "same_sign_D1_D2": true
+  },
+  "LIB_D_minus_IMG": {
+   "point": {
+    "D1": -0.18879482492750618,
+    "D2": -0.20036798951509688,
+    "D3": -0.07899278202799706,
+    "pooled_macro_f1": -0.23418063773643927,
+    "accuracy": -0.19970519921386454
+   },
+   "day_bootstrap_ci": {
+    "D1": [
+     -0.21288704667124,
+     -0.16688372818318392
+    ],
+    "D2": [
+     -0.22395530195713015,
+     -0.17755811568265556
+    ],
+    "D3": [
+     -0.09640370734223111,
+     -0.06251388527519884
+    ],
+    "pooled_macro_f1": [
+     -0.2546595432979311,
+     -0.18403747928903355
+    ],
+    "accuracy": [
+     -0.22251695604178612,
+     -0.18102422028942
+    ]
+   },
+   "bin_bootstrap_ci": {
+    "D1": [
+     -0.22902692227965332,
+     -0.16995295747176029
+    ],
+    "D2": [
+     -0.22748895849248543,
+     -0.1741851920881032
+    ],
+    "D3": [
+     -0.08713252631082069,
+     -0.054470698669121874
+    ],
+    "pooled_macro_f1": [
+     -0.2550466216689064,
+     -0.1780378267722247
+    ]
+   },
+   "same_sign_D1_D2": true
+  },
+  "V2_minus_LIB_D": {
+   "point": {
+    "D1": 0.054161506766836204,
+    "D2": 0.06637540292685379,
+    "D3": 0.027874934706847376,
+    "pooled_macro_f1": 0.08504173822328942,
+    "accuracy": 0.0957655887082366
+   },
+   "day_bootstrap_ci": {
+    "D1": [
+     0.04209742516410043,
+     0.06611149913810789
+    ],
+    "D2": [
+     0.04802742481845686,
+     0.08560618829949994
+    ],
+    "D3": [
+     0.020067992776400978,
+     0.03638074134635845
+    ],
+    "pooled_macro_f1": [
+     0.06434724900123955,
+     0.09536078458999639
+    ],
+    "accuracy": [
+     0.07836884909230912,
+     0.11287784567215858
+    ]
+   },
+   "bin_bootstrap_ci": {
+    "D1": [
+     0.04170745281544497,
+     0.06874083736866647
+    ],
+    "D2": [
+     0.04523229535062311,
+     0.08247680535867902
+    ],
+    "D3": [
+     0.01670251658874941,
+     0.03148463932853712
+    ],
+    "pooled_macro_f1": [
+     0.06000993876793684,
+     0.09709851737250574
+    ]
+   },
+   "same_sign_D1_D2": true
+  }
+ },
+ "published_context": {
+  "RF_229": {
+   "accuracy": 90.8,
+   "daily_f1": 0.27
+  },
+  "CNN_P": {
+   "accuracy": 92.8,
+   "daily_f1": 0.36
+  },
+  "CNN_FT": {
+   "accuracy": 93.8,
+   "daily_f1": 0.42
+  }
+ },
+ "instrument_sensitivity": {
+  "IFCB1": {
+   "days": 8,
+   "n": 5631,
+   "models": {
+    "V2": {
+     "D1": 0.29818484087953545,
+     "D2": 0.6055601088017397,
+     "D3": 0.19325247407919605,
+     "pooled_macro_f1": 0.37637143924072414,
+     "accuracy": 0.6620493695613567,
+     "bray_curtis_mean_day": 0.302887368064493,
+     "bray_curtis_pooled": 0.24453915823122002
+    },
+    "V2_G1": {
+     "D1": 0.29788883301428726,
+     "D2": 0.6049573751482604,
+     "D3": 0.19302994963591982,
+     "pooled_macro_f1": 0.37604800658097776,
+     "accuracy": 0.6604510744095188,
+     "bray_curtis_mean_day": 0.30420668213965885,
+     "bray_curtis_pooled": 0.24684780678387497
+    },
+    "R4": {
+     "D1": 0.2894272880794118,
+     "D2": 0.5963657162988001,
+     "D3": 0.1891186990858409,
+     "pooled_macro_f1": 0.3720508095424211,
+     "accuracy": 0.6563665423548215,
+     "bray_curtis_mean_day": 0.30841433054684786,
+     "bray_curtis_pooled": 0.25146510388918486
+    },
+    "LIB_D": {
+     "D1": 0.24921614069778525,
+     "D2": 0.5378328894281986,
+     "D3": 0.16513928362811828,
+     "pooled_macro_f1": 0.30971325603457933,
+     "accuracy": 0.5645533652992364,
+     "bray_curtis_mean_day": 0.37002332769319396,
+     "bray_curtis_pooled": 0.32676256437577694
+    },
+    "IMG": {
+     "D1": 0.4190136360937292,
+     "D2": 0.7053840467321527,
+     "D3": 0.22707326235401343,
+     "pooled_macro_f1": 0.4794283390350365,
+     "accuracy": 0.7755283253418576,
+     "bray_curtis_mean_day": 0.19393559960915455,
+     "bray_curtis_pooled": 0.14704315396909962
+    }
+   },
+   "V2_minus_IMG_day_bootstrap_ci": {
+    "D1": [
+     -0.14814529100814508,
+     -0.0927570562267664
+    ],
+    "D2": [
+     -0.11970087927123013,
+     -0.07850895883357499
+    ],
+    "D3": [
+     -0.04743076557713214,
+     -0.02021013218321199
+    ],
+    "pooled_macro_f1": [
+     -0.12032989356620791,
+     -0.048907540704670766
+    ],
+    "accuracy": [
+     -0.13271523178807942,
+     -0.09533154486927721
+    ]
+   }
+  },
+  "IFCB5": {
+   "days": 19,
+   "n": 16757,
+   "models": {
+    "V2": {
+     "D1": 0.28344400664197095,
+     "D2": 0.5075102306381687,
+     "D3": 0.19751982632952184,
+     "pooled_macro_f1": 0.41740085127147036,
+     "accuracy": 0.6548308169720117,
+     "bray_curtis_mean_day": 0.27968179407775934,
+     "bray_curtis_pooled": 0.18177478068866743
+    },
+    "V2_G1": {
+     "D1": 0.28331282109235617,
+     "D2": 0.5072186976636978,
+     "D3": 0.19748562742869966,
+     "pooled_macro_f1": 0.41762775921096235,
+     "accuracy": 0.6565614370113982,
+     "bray_curtis_mean_day": 0.2789096928157398,
+     "bray_curtis_pooled": 0.17837321716297666
+    },
+    "R4": {
+     "D1": 0.2890089593692776,
+     "D2": 0.512806908790783,
+     "D3": 0.19920281313610577,
+     "pooled_macro_f1": 0.41633291920697185,
+     "accuracy": 0.6511308706809095,
+     "bray_curtis_mean_day": 0.28360093471071424,
+     "bray_curtis_pooled": 0.18839887808080205
+    },
+    "LIB_D": {
+     "D1": 0.22709605499720392,
+     "D2": 0.44170401358360434,
+     "D3": 0.16974520983077132,
+     "pooled_macro_f1": 0.33419734500418696,
+     "accuracy": 0.5596467148057528,
+     "bray_curtis_mean_day": 0.35845786070525526,
+     "bray_curtis_pooled": 0.2687235185295697
+    },
+    "IMG": {
+     "D1": 0.4238897555169467,
+     "D2": 0.6558896166612873,
+     "D3": 0.2559206458807061,
+     "pooled_macro_f1": 0.5736325303916068,
+     "accuracy": 0.755564838574924,
+     "bray_curtis_mean_day": 0.17963951770893247,
+     "bray_curtis_pooled": 0.15474130214238827
+    }
+   },
+   "V2_minus_IMG_day_bootstrap_ci": {
+    "D1": [
+     -0.16808600787150335,
+     -0.11408798720744821
+    ],
+    "D2": [
+     -0.17200089910612723,
+     -0.12698694295341556
+    ],
+    "D3": [
+     -0.07518944773820449,
+     -0.04275726011401542
+    ],
+    "pooled_macro_f1": [
+     -0.18087138201625141,
+     -0.09794799546580044
+    ],
+    "accuracy": [
+     -0.1458786894954463,
+     -0.06603657419666402
+    ]
+   }
+  }
+ },
+ "unseen_folders_n": {
+  "mix_elongated": 3528,
+  "Ciliate_mix": 1074,
+  "other_interaction": 211,
+  "Parvicorbicula_socialis": 58,
+  "spore": 22,
+  "bead": 17,
+  "bad": 10,
+  "Didinium_sp": 7,
+  "Cochlodinium": 4,
+  "pollen": 4,
+  "Euplotes_sp": 3,
+  "Akashiwo": 1,
+  "G_delicatula_detritus": 1,
+  "Strombidium_capitatum": 1
+ },
+ "unseen_folders_top5_predictions": {
+  "V2": {
+   "Akashiwo": {
+    "Tintinnid": 1
+   },
+   "Ciliate_mix": {
+    "Mesodinium_sp": 194,
+    "Strombidium_oculatum": 115,
+    "Strombidium_morphotype2": 88,
+    "Leegaardiella_ovalis": 85,
+    "Tontonia_gracillima": 84
+   },
+   "Cochlodinium": {
+    "Gyrodinium": 3,
+    "Pleuronema_sp": 1
+   },
+   "Didinium_sp": {
+    "Strobilidium_morphotype1": 4,
+    "Laboea_strobila": 2,
+    "Mesodinium_sp": 1
+   },
+   "Euplotes_sp": {
+    "Pleurosigma": 1,
+    "Strombidium_oculatum": 1,
+    "Tontonia_gracillima": 1
+   },
+   "G_delicatula_detritus": {
+    "Licmophora": 1
+   },
+   "Parvicorbicula_socialis": {
+    "Phaeocystis": 52,
+    "Leptocylindrus_mediterraneus": 2,
+    "Cerataulina_flagellate": 2,
+    "Asterionellopsis": 1,
+    "Chaetoceros_flagellate": 1
+   },
+   "Strombidium_capitatum": {
+    "Strobilidium_morphotype1": 1
+   },
+   "bad": {
+    "Leptocylindrus": 5,
+    "Skeletonema": 3,
+    "Thalassiosira": 1,
+    "Pseudonitzschia": 1
+   },
+   "bead": {
+    "dino30": 13,
+    "Thalassiosira": 1,
+    "Tintinnid": 1,
+    "Mesodinium_sp": 1,
+    "clusterflagellate": 1
+   },
+   "mix_elongated": {
+    "flagellate_sp3": 733,
+    "Leptocylindrus": 658,
+    "Cylindrotheca": 551,
+    "pennate": 433,
+    "Cerataulina": 247
+   },
+   "other_interaction": {
+    "Ditylum_parasite": 16,
+    "diatom_flagellate": 14,
+    "pennates_on_diatoms": 14,
+    "Skeletonema": 13,
+    "Dinobryon": 11
+   },
+   "pollen": {
+    "Coscinodiscus": 1,
+    "Dinophysis": 1,
+    "Odontella": 1,
+    "Delphineis": 1
+   },
+   "spore": {
+    "Asterionellopsis": 3,
+    "dino30": 2,
+    "Chaetoceros": 2,
+    "Pseudonitzschia": 2,
+    "Guinardia_striata": 2
+   }
+  },
+  "IMG": {
+   "Akashiwo": {
+    "Dinophysis": 1
+   },
+   "Ciliate_mix": {
+    "Mesodinium_sp": 197,
+    "Strombidium_morphotype2": 136,
+    "Leegaardiella_ovalis": 118,
+    "Tontonia_gracillima": 118,
+    "Strobilidium_morphotype1": 100
+   },
+   "Cochlodinium": {
+    "Proterythropsis_sp": 2,
+    "Gyrodinium": 1,
+    "Tintinnid": 1
+   },
+   "Didinium_sp": {
+    "Strombidium_morphotype1": 2,
+    "Strobilidium_morphotype1": 2,
+    "Tintinnid": 1,
+    "Laboea_strobila": 1,
+    "Mesodinium_sp": 1
+   },
+   "Euplotes_sp": {
+    "Strombidium_morphotype1": 2,
+    "Tontonia_gracillima": 1
+   },
+   "G_delicatula_detritus": {
+    "Cerataulina_flagellate": 1
+   },
+   "Parvicorbicula_socialis": {
+    "Phaeocystis": 53,
+    "Chaetoceros_flagellate": 2,
+    "Cerataulina_flagellate": 2,
+    "diatom_flagellate": 1
+   },
+   "Strombidium_capitatum": {
+    "Strombidium_morphotype1": 1
+   },
+   "bad": {
+    "Leptocylindrus": 4,
+    "Cerataulina": 2,
+    "pennate": 1,
+    "Phaeocystis": 1,
+    "Pseudonitzschia": 1
+   },
+   "bead": {
+    "dino30": 16,
+    "Delphineis": 1
+   },
+   "mix_elongated": {
+    "Leptocylindrus": 899,
+    "pennate": 794,
+    "flagellate_sp3": 292,
+    "DactFragCerataul": 268,
+    "Skeletonema": 247
+   },
+   "other_interaction": {
+    "pennates_on_diatoms": 26,
+    "diatom_flagellate": 21,
+    "Skeletonema": 16,
+    "Pseudonitzschia": 15,
+    "Dactyliosolen": 11
+   },
+   "pollen": {
+    "Thalassiosira_dirty": 2,
+    "Thalassiosira": 1,
+    "Odontella": 1
+   },
+   "spore": {
+    "pennates_on_diatoms": 6,
+    "Skeletonema": 5,
+    "pennate": 2,
+    "Asterionellopsis": 2,
+    "kiteflagellates": 1
+   }
+  }
+ },
+ "g1_variant_pairs_applied": [
+  [
+   "skel_end_pts",
+   "Chaetoceros",
+   1
+  ],
+  [
+   "Solidity",
+   "Chaetoceros",
+   -1
+  ],
+  [
+   "Eccentricity",
+   "Leptocylindrus",
+   1
+  ],
+  [
+   "Eccentricity",
+   "Rhizosolenia",
+   1
+  ],
+  [
+   "FeretDiameter",
+   "Pyramimonas_longicauda",
+   -1
+  ]
+ ],
+ "library_nan_rate_test": 0.0,
+ "noise_gated_share_test": 0.0,
+ "day_numbers": [
+  2,
+  16,
+  38,
+  57,
+  60,
+  78,
+  92,
+  108,
+  134,
+  150,
+  156,
+  176,
+  188,
+  238,
+  248,
+  254,
+  259,
+  265,
+  270,
+  277,
+  304,
+  315,
+  328,
+  341,
+  347,
+  353,
+  360
+ ]
+}

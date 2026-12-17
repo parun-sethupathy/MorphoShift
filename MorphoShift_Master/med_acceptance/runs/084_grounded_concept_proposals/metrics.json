@@ -1,0 +1,850 @@
+{
+  "comparison": {
+    "slic": {
+      "gain": {
+        "clean": 0.13407113403045334,
+        "defocus": 0.1484065362815472,
+        "motion": 0.15779241583010756
+      },
+      "paired_clean_95": [
+        0.10082631440349826,
+        0.1741679308136082
+      ],
+      "unmatched_delta": -5.86,
+      "pass": true
+    },
+    "contrast": {
+      "gain": {
+        "clean": -0.03931106972892123,
+        "defocus": -0.03179819520333904,
+        "motion": -0.020901552276201718
+      },
+      "paired_clean_95": [
+        -0.07500224142328453,
+        -0.0040757299350662555
+      ],
+      "unmatched_delta": -5.5075,
+      "pass": false
+    }
+  },
+  "pass": false,
+  "records": [
+    {
+      "mode": "clean",
+      "method": "contrast",
+      "budget": 2,
+      "iou": 0.3,
+      "macro_genus_recall": 0.1989664169762262,
+      "recall_by_genus": {
+        "chaetoceros": 0.15100671140939598,
+        "pseudo-nitzschia": 0.2813852813852814,
+        "skeletonema": 0.09767441860465116,
+        "thalassiosira": 0.26579925650557623
+      },
+      "recall_by_count": {
+        "1-2": 0.36585365853658536,
+        "3-5": 0.27784290738569756,
+        "6-8": 0.11301369863013698,
+        "9+": 0.0205761316872428
+      },
+      "unmatched_per_crop": 1.15,
+      "proposals_per_crop": 2.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "clean",
+      "method": "contrast",
+      "budget": 2,
+      "iou": 0.5,
+      "macro_genus_recall": 0.02801279330979653,
+      "recall_by_genus": {
+        "chaetoceros": 0.03355704697986577,
+        "pseudo-nitzschia": 0.025974025974025976,
+        "skeletonema": 0.011627906976744186,
+        "thalassiosira": 0.040892193308550186
+      },
+      "recall_by_count": {
+        "1-2": 0.018292682926829267,
+        "3-5": 0.05744431418522861,
+        "6-8": 0.003424657534246575,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 1.8675,
+      "proposals_per_crop": 2.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "clean",
+      "method": "contrast",
+      "budget": 8,
+      "iou": 0.3,
+      "macro_genus_recall": 0.3242023383909538,
+      "recall_by_genus": {
+        "chaetoceros": 0.18959731543624161,
+        "pseudo-nitzschia": 0.47186147186147187,
+        "skeletonema": 0.1372093023255814,
+        "thalassiosira": 0.49814126394052044
+      },
+      "recall_by_count": {
+        "1-2": 0.4268292682926829,
+        "3-5": 0.4783118405627198,
+        "6-8": 0.20205479452054795,
+        "9+": 0.024691358024691357
+      },
+      "unmatched_per_crop": 6.6275,
+      "proposals_per_crop": 8.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "clean",
+      "method": "contrast",
+      "budget": 8,
+      "iou": 0.5,
+      "macro_genus_recall": 0.03334265607488639,
+      "recall_by_genus": {
+        "chaetoceros": 0.03523489932885906,
+        "pseudo-nitzschia": 0.04329004329004329,
+        "skeletonema": 0.013953488372093023,
+        "thalassiosira": 0.040892193308550186
+      },
+      "recall_by_count": {
+        "1-2": 0.018292682926829267,
+        "3-5": 0.06330597889800703,
+        "6-8": 0.00684931506849315,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 7.8525,
+      "proposals_per_crop": 8.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "clean",
+      "method": "dino",
+      "budget": 2,
+      "iou": 0.3,
+      "macro_genus_recall": 0.16506993437327971,
+      "recall_by_genus": {
+        "chaetoceros": 0.04194630872483222,
+        "pseudo-nitzschia": 0.2683982683982684,
+        "skeletonema": 0.030232558139534883,
+        "thalassiosira": 0.31970260223048325
+      },
+      "recall_by_count": {
+        "1-2": 0.4634146341463415,
+        "3-5": 0.20398593200468934,
+        "6-8": 0.04794520547945205,
+        "9+": 0.01646090534979424
+      },
+      "unmatched_per_crop": 0.97,
+      "proposals_per_crop": 1.65,
+      "empty_crops": 0
+    },
+    {
+      "mode": "clean",
+      "method": "dino",
+      "budget": 2,
+      "iou": 0.5,
+      "macro_genus_recall": 0.0930199089343827,
+      "recall_by_genus": {
+        "chaetoceros": 0.016778523489932886,
+        "pseudo-nitzschia": 0.021645021645021644,
+        "skeletonema": 0.013953488372093023,
+        "thalassiosira": 0.31970260223048325
+      },
+      "recall_by_count": {
+        "1-2": 0.0975609756097561,
+        "3-5": 0.182883939038687,
+        "6-8": 0.04452054794520548,
+        "9+": 0.01646090534979424
+      },
+      "unmatched_per_crop": 1.1675,
+      "proposals_per_crop": 1.65,
+      "empty_crops": 0
+    },
+    {
+      "mode": "clean",
+      "method": "dino",
+      "budget": 8,
+      "iou": 0.3,
+      "macro_genus_recall": 0.28489126866203257,
+      "recall_by_genus": {
+        "chaetoceros": 0.05201342281879195,
+        "pseudo-nitzschia": 0.27705627705627706,
+        "skeletonema": 0.09302325581395349,
+        "thalassiosira": 0.7174721189591078
+      },
+      "recall_by_count": {
+        "1-2": 0.5304878048780488,
+        "3-5": 0.406799531066823,
+        "6-8": 0.136986301369863,
+        "9+": 0.09670781893004116
+      },
+      "unmatched_per_crop": 1.12,
+      "proposals_per_crop": 2.4225,
+      "empty_crops": 0
+    },
+    {
+      "mode": "clean",
+      "method": "dino",
+      "budget": 8,
+      "iou": 0.5,
+      "macro_genus_recall": 0.21600660382372328,
+      "recall_by_genus": {
+        "chaetoceros": 0.028523489932885907,
+        "pseudo-nitzschia": 0.03896103896103896,
+        "skeletonema": 0.07906976744186046,
+        "thalassiosira": 0.7174721189591078
+      },
+      "recall_by_count": {
+        "1-2": 0.1951219512195122,
+        "3-5": 0.38452520515826494,
+        "6-8": 0.13356164383561644,
+        "9+": 0.09670781893004116
+      },
+      "unmatched_per_crop": 1.3075,
+      "proposals_per_crop": 2.4225,
+      "empty_crops": 0
+    },
+    {
+      "mode": "clean",
+      "method": "slic",
+      "budget": 2,
+      "iou": 0.3,
+      "macro_genus_recall": 0.07376450366704694,
+      "recall_by_genus": {
+        "chaetoceros": 0.016778523489932886,
+        "pseudo-nitzschia": 0.20346320346320346,
+        "skeletonema": 0.002325581395348837,
+        "thalassiosira": 0.0724907063197026
+      },
+      "recall_by_count": {
+        "1-2": 0.25,
+        "3-5": 0.06565064478311841,
+        "6-8": 0.0,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 1.7575,
+      "proposals_per_crop": 2.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "clean",
+      "method": "slic",
+      "budget": 2,
+      "iou": 0.5,
+      "macro_genus_recall": 0.006522796477825044,
+      "recall_by_genus": {
+        "chaetoceros": 0.0050335570469798654,
+        "pseudo-nitzschia": 0.004329004329004329,
+        "skeletonema": 0.0,
+        "thalassiosira": 0.016728624535315983
+      },
+      "recall_by_count": {
+        "1-2": 0.036585365853658534,
+        "3-5": 0.008206330597889801,
+        "6-8": 0.0,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 1.9675,
+      "proposals_per_crop": 2.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "clean",
+      "method": "slic",
+      "budget": 8,
+      "iou": 0.3,
+      "macro_genus_recall": 0.15082013463157923,
+      "recall_by_genus": {
+        "chaetoceros": 0.03691275167785235,
+        "pseudo-nitzschia": 0.38095238095238093,
+        "skeletonema": 0.0069767441860465115,
+        "thalassiosira": 0.17843866171003717
+      },
+      "recall_by_count": {
+        "1-2": 0.2926829268292683,
+        "3-5": 0.1817116060961313,
+        "6-8": 0.02054794520547945,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 6.98,
+      "proposals_per_crop": 7.5025,
+      "empty_crops": 0
+    },
+    {
+      "mode": "clean",
+      "method": "slic",
+      "budget": 8,
+      "iou": 0.5,
+      "macro_genus_recall": 0.012092969798927735,
+      "recall_by_genus": {
+        "chaetoceros": 0.0050335570469798654,
+        "pseudo-nitzschia": 0.017316017316017316,
+        "skeletonema": 0.0,
+        "thalassiosira": 0.026022304832713755
+      },
+      "recall_by_count": {
+        "1-2": 0.042682926829268296,
+        "3-5": 0.015240328253223915,
+        "6-8": 0.003424657534246575,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 7.45,
+      "proposals_per_crop": 7.5025,
+      "empty_crops": 0
+    },
+    {
+      "mode": "defocus",
+      "method": "contrast",
+      "budget": 2,
+      "iou": 0.3,
+      "macro_genus_recall": 0.20004866805847726,
+      "recall_by_genus": {
+        "chaetoceros": 0.15100671140939598,
+        "pseudo-nitzschia": 0.2857142857142857,
+        "skeletonema": 0.09767441860465116,
+        "thalassiosira": 0.26579925650557623
+      },
+      "recall_by_count": {
+        "1-2": 0.3719512195121951,
+        "3-5": 0.27784290738569756,
+        "6-8": 0.11301369863013698,
+        "9+": 0.0205761316872428
+      },
+      "unmatched_per_crop": 1.1475,
+      "proposals_per_crop": 2.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "defocus",
+      "method": "contrast",
+      "budget": 2,
+      "iou": 0.5,
+      "macro_genus_recall": 0.02801279330979653,
+      "recall_by_genus": {
+        "chaetoceros": 0.03355704697986577,
+        "pseudo-nitzschia": 0.025974025974025976,
+        "skeletonema": 0.011627906976744186,
+        "thalassiosira": 0.040892193308550186
+      },
+      "recall_by_count": {
+        "1-2": 0.018292682926829267,
+        "3-5": 0.05744431418522861,
+        "6-8": 0.003424657534246575,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 1.8675,
+      "proposals_per_crop": 2.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "defocus",
+      "method": "contrast",
+      "budget": 8,
+      "iou": 0.3,
+      "macro_genus_recall": 0.3258659848220421,
+      "recall_by_genus": {
+        "chaetoceros": 0.18959731543624161,
+        "pseudo-nitzschia": 0.47619047619047616,
+        "skeletonema": 0.13953488372093023,
+        "thalassiosira": 0.49814126394052044
+      },
+      "recall_by_count": {
+        "1-2": 0.4268292682926829,
+        "3-5": 0.4794841735052755,
+        "6-8": 0.2054794520547945,
+        "9+": 0.024691358024691357
+      },
+      "unmatched_per_crop": 6.6225,
+      "proposals_per_crop": 8.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "defocus",
+      "method": "contrast",
+      "budget": 8,
+      "iou": 0.5,
+      "macro_genus_recall": 0.034424907157137474,
+      "recall_by_genus": {
+        "chaetoceros": 0.03523489932885906,
+        "pseudo-nitzschia": 0.047619047619047616,
+        "skeletonema": 0.013953488372093023,
+        "thalassiosira": 0.040892193308550186
+      },
+      "recall_by_count": {
+        "1-2": 0.018292682926829267,
+        "3-5": 0.06330597889800703,
+        "6-8": 0.010273972602739725,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 7.85,
+      "proposals_per_crop": 8.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "defocus",
+      "method": "dino",
+      "budget": 2,
+      "iou": 0.3,
+      "macro_genus_recall": 0.17549837959261058,
+      "recall_by_genus": {
+        "chaetoceros": 0.05536912751677853,
+        "pseudo-nitzschia": 0.2943722943722944,
+        "skeletonema": 0.023255813953488372,
+        "thalassiosira": 0.32899628252788105
+      },
+      "recall_by_count": {
+        "1-2": 0.49390243902439024,
+        "3-5": 0.21453692848769051,
+        "6-8": 0.05821917808219178,
+        "9+": 0.01440329218106996
+      },
+      "unmatched_per_crop": 1.0275,
+      "proposals_per_crop": 1.7475,
+      "empty_crops": 0
+    },
+    {
+      "mode": "defocus",
+      "method": "dino",
+      "budget": 2,
+      "iou": 0.5,
+      "macro_genus_recall": 0.09970074517354648,
+      "recall_by_genus": {
+        "chaetoceros": 0.030201342281879196,
+        "pseudo-nitzschia": 0.030303030303030304,
+        "skeletonema": 0.009302325581395349,
+        "thalassiosira": 0.32899628252788105
+      },
+      "recall_by_count": {
+        "1-2": 0.12195121951219512,
+        "3-5": 0.19226260257913247,
+        "6-8": 0.05136986301369863,
+        "9+": 0.01440329218106996
+      },
+      "unmatched_per_crop": 1.2325,
+      "proposals_per_crop": 1.7475,
+      "empty_crops": 0
+    },
+    {
+      "mode": "defocus",
+      "method": "dino",
+      "budget": 8,
+      "iou": 0.3,
+      "macro_genus_recall": 0.29406778961870306,
+      "recall_by_genus": {
+        "chaetoceros": 0.07046979865771812,
+        "pseudo-nitzschia": 0.2943722943722944,
+        "skeletonema": 0.09767441860465116,
+        "thalassiosira": 0.7137546468401487
+      },
+      "recall_by_count": {
+        "1-2": 0.5548780487804879,
+        "3-5": 0.4232121922626026,
+        "6-8": 0.15753424657534246,
+        "9+": 0.07818930041152264
+      },
+      "unmatched_per_crop": 1.16,
+      "proposals_per_crop": 2.5,
+      "empty_crops": 0
+    },
+    {
+      "mode": "defocus",
+      "method": "dino",
+      "budget": 8,
+      "iou": 0.5,
+      "macro_genus_recall": 0.21843208746122786,
+      "recall_by_genus": {
+        "chaetoceros": 0.0436241610738255,
+        "pseudo-nitzschia": 0.030303030303030304,
+        "skeletonema": 0.08604651162790698,
+        "thalassiosira": 0.7137546468401487
+      },
+      "recall_by_count": {
+        "1-2": 0.1951219512195122,
+        "3-5": 0.39976553341148885,
+        "6-8": 0.1506849315068493,
+        "9+": 0.07613168724279835
+      },
+      "unmatched_per_crop": 1.365,
+      "proposals_per_crop": 2.5,
+      "empty_crops": 0
+    },
+    {
+      "mode": "defocus",
+      "method": "slic",
+      "budget": 2,
+      "iou": 0.3,
+      "macro_genus_recall": 0.072772694440039,
+      "recall_by_genus": {
+        "chaetoceros": 0.013422818791946308,
+        "pseudo-nitzschia": 0.19913419913419914,
+        "skeletonema": 0.002325581395348837,
+        "thalassiosira": 0.0762081784386617
+      },
+      "recall_by_count": {
+        "1-2": 0.24390243902439024,
+        "3-5": 0.06565064478311841,
+        "6-8": 0.0,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 1.76,
+      "proposals_per_crop": 2.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "defocus",
+      "method": "slic",
+      "budget": 2,
+      "iou": 0.5,
+      "macro_genus_recall": 0.007757930612587433,
+      "recall_by_genus": {
+        "chaetoceros": 0.0050335570469798654,
+        "pseudo-nitzschia": 0.012987012987012988,
+        "skeletonema": 0.0,
+        "thalassiosira": 0.013011152416356878
+      },
+      "recall_by_count": {
+        "1-2": 0.036585365853658534,
+        "3-5": 0.008206330597889801,
+        "6-8": 0.0,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 1.9675,
+      "proposals_per_crop": 2.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "defocus",
+      "method": "slic",
+      "budget": 8,
+      "iou": 0.3,
+      "macro_genus_recall": 0.14566125333715585,
+      "recall_by_genus": {
+        "chaetoceros": 0.031879194630872486,
+        "pseudo-nitzschia": 0.3593073593073593,
+        "skeletonema": 0.009302325581395349,
+        "thalassiosira": 0.1821561338289963
+      },
+      "recall_by_count": {
+        "1-2": 0.2682926829268293,
+        "3-5": 0.18053927315357562,
+        "6-8": 0.02054794520547945,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 6.99,
+      "proposals_per_crop": 7.5,
+      "empty_crops": 0
+    },
+    {
+      "mode": "defocus",
+      "method": "slic",
+      "budget": 8,
+      "iou": 0.5,
+      "macro_genus_recall": 0.01379278794856001,
+      "recall_by_genus": {
+        "chaetoceros": 0.0050335570469798654,
+        "pseudo-nitzschia": 0.025974025974025976,
+        "skeletonema": 0.0,
+        "thalassiosira": 0.024163568773234202
+      },
+      "recall_by_count": {
+        "1-2": 0.042682926829268296,
+        "3-5": 0.017584994138335287,
+        "6-8": 0.0,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 7.445,
+      "proposals_per_crop": 7.5,
+      "empty_crops": 0
+    },
+    {
+      "mode": "motion",
+      "method": "contrast",
+      "budget": 2,
+      "iou": 0.3,
+      "macro_genus_recall": 0.1989664169762262,
+      "recall_by_genus": {
+        "chaetoceros": 0.15100671140939598,
+        "pseudo-nitzschia": 0.2813852813852814,
+        "skeletonema": 0.09767441860465116,
+        "thalassiosira": 0.26579925650557623
+      },
+      "recall_by_count": {
+        "1-2": 0.3719512195121951,
+        "3-5": 0.27667057444314186,
+        "6-8": 0.11301369863013698,
+        "9+": 0.0205761316872428
+      },
+      "unmatched_per_crop": 1.15,
+      "proposals_per_crop": 2.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "motion",
+      "method": "contrast",
+      "budget": 2,
+      "iou": 0.5,
+      "macro_genus_recall": 0.02801279330979653,
+      "recall_by_genus": {
+        "chaetoceros": 0.03355704697986577,
+        "pseudo-nitzschia": 0.025974025974025976,
+        "skeletonema": 0.011627906976744186,
+        "thalassiosira": 0.040892193308550186
+      },
+      "recall_by_count": {
+        "1-2": 0.018292682926829267,
+        "3-5": 0.05744431418522861,
+        "6-8": 0.003424657534246575,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 1.8675,
+      "proposals_per_crop": 2.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "motion",
+      "method": "contrast",
+      "budget": 8,
+      "iou": 0.3,
+      "macro_genus_recall": 0.3252845894732049,
+      "recall_by_genus": {
+        "chaetoceros": 0.18959731543624161,
+        "pseudo-nitzschia": 0.47619047619047616,
+        "skeletonema": 0.1372093023255814,
+        "thalassiosira": 0.49814126394052044
+      },
+      "recall_by_count": {
+        "1-2": 0.4268292682926829,
+        "3-5": 0.4783118405627198,
+        "6-8": 0.2054794520547945,
+        "9+": 0.024691358024691357
+      },
+      "unmatched_per_crop": 6.625,
+      "proposals_per_crop": 8.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "motion",
+      "method": "contrast",
+      "budget": 8,
+      "iou": 0.5,
+      "macro_genus_recall": 0.034424907157137474,
+      "recall_by_genus": {
+        "chaetoceros": 0.03523489932885906,
+        "pseudo-nitzschia": 0.047619047619047616,
+        "skeletonema": 0.013953488372093023,
+        "thalassiosira": 0.040892193308550186
+      },
+      "recall_by_count": {
+        "1-2": 0.018292682926829267,
+        "3-5": 0.06330597889800703,
+        "6-8": 0.010273972602739725,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 7.85,
+      "proposals_per_crop": 8.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "motion",
+      "method": "dino",
+      "budget": 2,
+      "iou": 0.3,
+      "macro_genus_recall": 0.1806805600956965,
+      "recall_by_genus": {
+        "chaetoceros": 0.04865771812080537,
+        "pseudo-nitzschia": 0.2943722943722944,
+        "skeletonema": 0.04883720930232558,
+        "thalassiosira": 0.3308550185873606
+      },
+      "recall_by_count": {
+        "1-2": 0.5,
+        "3-5": 0.22039859320046892,
+        "6-8": 0.0547945205479452,
+        "9+": 0.0205761316872428
+      },
+      "unmatched_per_crop": 0.9175,
+      "proposals_per_crop": 1.6575,
+      "empty_crops": 0
+    },
+    {
+      "mode": "motion",
+      "method": "dino",
+      "budget": 2,
+      "iou": 0.5,
+      "macro_genus_recall": 0.10871107427222283,
+      "recall_by_genus": {
+        "chaetoceros": 0.02348993288590604,
+        "pseudo-nitzschia": 0.04329004329004329,
+        "skeletonema": 0.037209302325581395,
+        "thalassiosira": 0.3308550185873606
+      },
+      "recall_by_count": {
+        "1-2": 0.13414634146341464,
+        "3-5": 0.20164126611957797,
+        "6-8": 0.05136986301369863,
+        "9+": 0.018518518518518517
+      },
+      "unmatched_per_crop": 1.1125,
+      "proposals_per_crop": 1.6575,
+      "empty_crops": 0
+    },
+    {
+      "mode": "motion",
+      "method": "dino",
+      "budget": 8,
+      "iou": 0.3,
+      "macro_genus_recall": 0.30438303719700316,
+      "recall_by_genus": {
+        "chaetoceros": 0.06879194630872483,
+        "pseudo-nitzschia": 0.2987012987012987,
+        "skeletonema": 0.14186046511627906,
+        "thalassiosira": 0.70817843866171
+      },
+      "recall_by_count": {
+        "1-2": 0.573170731707317,
+        "3-5": 0.4384525205158265,
+        "6-8": 0.1643835616438356,
+        "9+": 0.07407407407407407
+      },
+      "unmatched_per_crop": 1.065,
+      "proposals_per_crop": 2.445,
+      "empty_crops": 0
+    },
+    {
+      "mode": "motion",
+      "method": "dino",
+      "budget": 8,
+      "iou": 0.5,
+      "macro_genus_recall": 0.23532138114845777,
+      "recall_by_genus": {
+        "chaetoceros": 0.04194630872483222,
+        "pseudo-nitzschia": 0.05627705627705628,
+        "skeletonema": 0.13488372093023257,
+        "thalassiosira": 0.70817843866171
+      },
+      "recall_by_count": {
+        "1-2": 0.24390243902439024,
+        "3-5": 0.41735052754982416,
+        "6-8": 0.15753424657534246,
+        "9+": 0.0720164609053498
+      },
+      "unmatched_per_crop": 1.2525,
+      "proposals_per_crop": 2.445,
+      "empty_crops": 0
+    },
+    {
+      "mode": "motion",
+      "method": "slic",
+      "budget": 2,
+      "iou": 0.3,
+      "macro_genus_recall": 0.06839846918341311,
+      "recall_by_genus": {
+        "chaetoceros": 0.015100671140939598,
+        "pseudo-nitzschia": 0.18181818181818182,
+        "skeletonema": 0.002325581395348837,
+        "thalassiosira": 0.07434944237918216
+      },
+      "recall_by_count": {
+        "1-2": 0.23170731707317074,
+        "3-5": 0.06330597889800703,
+        "6-8": 0.0,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 1.77,
+      "proposals_per_crop": 2.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "motion",
+      "method": "slic",
+      "budget": 2,
+      "iou": 0.5,
+      "macro_genus_recall": 0.006058112462955156,
+      "recall_by_genus": {
+        "chaetoceros": 0.0050335570469798654,
+        "pseudo-nitzschia": 0.004329004329004329,
+        "skeletonema": 0.0,
+        "thalassiosira": 0.01486988847583643
+      },
+      "recall_by_count": {
+        "1-2": 0.042682926829268296,
+        "3-5": 0.005861664712778429,
+        "6-8": 0.0,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 1.97,
+      "proposals_per_crop": 2.0,
+      "empty_crops": 0
+    },
+    {
+      "mode": "motion",
+      "method": "slic",
+      "budget": 8,
+      "iou": 0.3,
+      "macro_genus_recall": 0.1465906213668956,
+      "recall_by_genus": {
+        "chaetoceros": 0.031879194630872486,
+        "pseudo-nitzschia": 0.3593073593073593,
+        "skeletonema": 0.009302325581395349,
+        "thalassiosira": 0.18587360594795538
+      },
+      "recall_by_count": {
+        "1-2": 0.2682926829268293,
+        "3-5": 0.18405627198124266,
+        "6-8": 0.017123287671232876,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 6.9975,
+      "proposals_per_crop": 7.5125,
+      "empty_crops": 0
+    },
+    {
+      "mode": "motion",
+      "method": "slic",
+      "budget": 8,
+      "iou": 0.5,
+      "macro_genus_recall": 0.012710536866308929,
+      "recall_by_genus": {
+        "chaetoceros": 0.0050335570469798654,
+        "pseudo-nitzschia": 0.021645021645021644,
+        "skeletonema": 0.0,
+        "thalassiosira": 0.024163568773234202
+      },
+      "recall_by_count": {
+        "1-2": 0.04878048780487805,
+        "3-5": 0.015240328253223915,
+        "6-8": 0.0,
+        "9+": 0.0
+      },
+      "unmatched_per_crop": 7.46,
+      "proposals_per_crop": 7.5125,
+      "empty_crops": 0
+    }
+  ],
+  "support": {
+    "chaetoceros": {
+      "days": 83,
+      "effective_days": 74.6268656716418,
+      "top8_recall_ceiling": 0.8305369127516778
+    },
+    "pseudo-nitzschia": {
+      "days": 45,
+      "effective_days": 40.98360655737705,
+      "top8_recall_ceiling": 1.0
+    },
+    "skeletonema": {
+      "days": 21,
+      "effective_days": 14.970059880239521,
+      "top8_recall_ceiling": 0.9558139534883721
+    },
+    "thalassiosira": {
+      "days": 100,
+      "effective_days": 100.0,
+      "top8_recall_ceiling": 0.8698884758364313
+    }
+  },
+  "crops": 400,
+  "shared_days": 168,
+  "runtime_seconds": 448.6328078000224
+}

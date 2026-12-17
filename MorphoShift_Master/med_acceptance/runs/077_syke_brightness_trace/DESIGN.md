@@ -1,0 +1,5 @@
+# Brightness sensitivity on the verified Finnish crops
+
+Run 074's strongest positive single-Chaetoceros score term used predicted average gray level. Test whether the mixed head retains its advantage under controlled exposure changes. Reuse the 892 released crops, cached clean concept and image features, and frozen Med-only and mixed heads. Use two fixed monotone grayscale maps with the same contrast compression, `round(x*0.92)` and `round(x*0.92+20)` on 0–255 pixels. The pixel grid and taxon labels stay fixed. These perturbations do not model blur or reproduce an actual instrument shift.
+
+Measure macro-F1 and recall for both heads and their image-feature controls. For each perturbation, repeat scoring after restoring the clean value for estimated `texture_average_gray_level` only. Check that every other concept value stays bit-identical and compare fixed, broken and paired day intervals. The clean estimate is an artificial reference available in this paired diagnostic. Retain all data and state which effects replicate under both exposure changes. This is a sensitivity diagnosis on an inspected cohort.

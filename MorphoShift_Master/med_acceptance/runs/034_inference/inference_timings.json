@@ -1,0 +1,12 @@
+{
+  "one_measurement": {
+    "p50_ms": 42.16980002820492,
+    "p95_ms": 66.0780600272119
+  },
+  "duplicate_measurement": {
+    "p50_ms": 47.067149891518056,
+    "p95_ms": 77.07583488663658
+  },
+  "n": 48,
+  "identical_outputs": true
+}

@@ -1,0 +1,207 @@
+{
+ "checks": [
+  {
+   "head": "A0",
+   "seed": 42,
+   "fold": 0,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 8280
+  },
+  {
+   "head": "A0",
+   "seed": 42,
+   "fold": 1,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 6186
+  },
+  {
+   "head": "A0",
+   "seed": 42,
+   "fold": 2,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 8147
+  },
+  {
+   "head": "A0",
+   "seed": 42,
+   "fold": 3,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 7132
+  },
+  {
+   "head": "A0",
+   "seed": 42,
+   "fold": 4,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 7238
+  },
+  {
+   "head": "A0",
+   "seed": 44,
+   "fold": 0,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 7121
+  },
+  {
+   "head": "A0",
+   "seed": 44,
+   "fold": 1,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 8065
+  },
+  {
+   "head": "A0",
+   "seed": 44,
+   "fold": 2,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 6710
+  },
+  {
+   "head": "A0",
+   "seed": 44,
+   "fold": 3,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 8096
+  },
+  {
+   "head": "A0",
+   "seed": 44,
+   "fold": 4,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 6991
+  },
+  {
+   "head": "IMG090",
+   "seed": 42,
+   "fold": 0,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 8280
+  },
+  {
+   "head": "IMG090",
+   "seed": 42,
+   "fold": 1,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 6186
+  },
+  {
+   "head": "IMG090",
+   "seed": 42,
+   "fold": 2,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 8147
+  },
+  {
+   "head": "IMG090",
+   "seed": 42,
+   "fold": 3,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 7132
+  },
+  {
+   "head": "IMG090",
+   "seed": 42,
+   "fold": 4,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 7238
+  },
+  {
+   "head": "IMG092",
+   "seed": 42,
+   "fold": 0,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 8280
+  },
+  {
+   "head": "IMG092",
+   "seed": 42,
+   "fold": 1,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 6186
+  },
+  {
+   "head": "IMG092",
+   "seed": 42,
+   "fold": 2,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 8147
+  },
+  {
+   "head": "IMG092",
+   "seed": 42,
+   "fold": 3,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 7132
+  },
+  {
+   "head": "IMG092",
+   "seed": 42,
+   "fold": 4,
+   "rows_equal": true,
+   "clean_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "n_rows": 7238
+  }
+ ],
+ "all_passed": true,
+ "total_clean_differences": 0,
+ "n_checks": 20
+}

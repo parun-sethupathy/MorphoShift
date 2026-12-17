@@ -1,0 +1,97 @@
+{
+  "winner": null,
+  "pooled_source": {
+    "base": {
+      "predicted_macro_f1": 0.8677473561314275,
+      "measured_macro_f1": 0.8751118274708475,
+      "corrected": 1347,
+      "broken": 1237,
+      "replacement_net": 110
+    },
+    "rounds600": {
+      "predicted_macro_f1": 0.8713859395130281,
+      "measured_macro_f1": 0.8790657729643965,
+      "corrected": 1360,
+      "broken": 1246,
+      "replacement_net": 114
+    },
+    "weight075": {
+      "predicted_macro_f1": 0.8717318321012498,
+      "measured_macro_f1": 0.8807683634527325,
+      "corrected": 1324,
+      "broken": 1153,
+      "replacement_net": 171
+    }
+  },
+  "folds": {
+    "0": {
+      "base": {
+        "predicted_macro_f1": 0.8566896000319076,
+        "measured_macro_f1": 0.8671327212400702,
+        "corrected": 406,
+        "broken": 464,
+        "replacement_net": -58
+      },
+      "rounds600": {
+        "predicted_macro_f1": 0.85863407271479,
+        "measured_macro_f1": 0.8740512379199833,
+        "corrected": 430,
+        "broken": 466,
+        "replacement_net": -36
+      },
+      "weight075": {
+        "predicted_macro_f1": 0.8557194302964385,
+        "measured_macro_f1": 0.8694371645074769,
+        "corrected": 405,
+        "broken": 417,
+        "replacement_net": -12
+      }
+    },
+    "1": {
+      "base": {
+        "predicted_macro_f1": 0.8193916550864715,
+        "measured_macro_f1": 0.8332850512246496,
+        "corrected": 467,
+        "broken": 371,
+        "replacement_net": 96
+      },
+      "rounds600": {
+        "predicted_macro_f1": 0.8263788861712462,
+        "measured_macro_f1": 0.8383105821887604,
+        "corrected": 455,
+        "broken": 385,
+        "replacement_net": 70
+      },
+      "weight075": {
+        "predicted_macro_f1": 0.8282085953446315,
+        "measured_macro_f1": 0.8412034584033636,
+        "corrected": 438,
+        "broken": 363,
+        "replacement_net": 75
+      }
+    },
+    "2": {
+      "base": {
+        "predicted_macro_f1": 0.8624046920584248,
+        "measured_macro_f1": 0.8697052711785854,
+        "corrected": 474,
+        "broken": 402,
+        "replacement_net": 72
+      },
+      "rounds600": {
+        "predicted_macro_f1": 0.8646121236784637,
+        "measured_macro_f1": 0.8748559757356807,
+        "corrected": 475,
+        "broken": 395,
+        "replacement_net": 80
+      },
+      "weight075": {
+        "predicted_macro_f1": 0.8671627935729902,
+        "measured_macro_f1": 0.8779646213685719,
+        "corrected": 481,
+        "broken": 373,
+        "replacement_net": 108
+      }
+    }
+  }
+}

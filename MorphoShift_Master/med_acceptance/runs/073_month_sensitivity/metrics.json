@@ -1,0 +1,53 @@
+{
+  "whoi": {
+    "months": 76,
+    "arms": {
+      "concept": {
+        "min": -0.014596715730781584,
+        "max": -0.006793619166837739,
+        "incomplete": 0,
+        "positive": 0
+      },
+      "image": {
+        "min": -0.02365736425418863,
+        "max": -0.015445716288835842,
+        "incomplete": 0,
+        "positive": 0
+      }
+    }
+  },
+  "smhi": {
+    "months": 27,
+    "arms": {
+      "concept": {
+        "min": 0.03021890789802817,
+        "max": 0.05396373725179937,
+        "incomplete": 0,
+        "positive": 27
+      },
+      "image": {
+        "min": 0.040727013008332036,
+        "max": 0.06813621603001552,
+        "incomplete": 0,
+        "positive": 27
+      }
+    }
+  },
+  "redsea": {
+    "months": 15,
+    "arms": {
+      "concept": {
+        "min": -0.003782761265980872,
+        "max": 0.04426139017855202,
+        "incomplete": 0,
+        "positive": 14
+      },
+      "image": {
+        "min": 0.0022310292424432276,
+        "max": 0.03656493041260378,
+        "incomplete": 0,
+        "positive": 15
+      }
+    }
+  }
+}

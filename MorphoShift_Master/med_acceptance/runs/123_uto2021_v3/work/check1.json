@@ -1,0 +1,46 @@
+{
+ "img092_reproduction": {
+  "n": 36922,
+  "agreement_pct_fresh_x": 99.9296,
+  "differences_fresh_x": 26,
+  "differences_run099_cached_x": 0,
+  "max_abs_diff_fresh_x_vs_cached_x": 0.03125,
+  "min_cosine_fresh_x_vs_cached_x": 0.9999994914316532,
+  "calibration_code_on_cached_x": {
+   "ece_15": 0.3474,
+   "brier": 0.7895
+  },
+  "run099_IMG092_calibration": {
+   "ece_15": 0.3474,
+   "brier": 0.7895
+  },
+  "passed": true
+ },
+ "run117_smoke_parity": {
+  "n": 20,
+  "library_max_abs_diff": 0.0,
+  "library_nan_pattern_equal": true,
+  "direct_max_abs_diff": 0.0,
+  "gate_equal": true,
+  "x_max_abs_diff_gpu_vs_smoke_cpu": 0.03125,
+  "x_min_cosine": 0.9999959139903509,
+  "v2_input_matrix_max_abs_diff": 0.28618799775838966,
+  "v2_prediction_differences": 0,
+  "v2_counts_from_smoke_features": {
+   "Leptocylindrus_spp": 7,
+   "Pyramimonas_spp": 5,
+   "Centric_diatoms": 3,
+   "Cryptophyceae": 3,
+   "Chaetoceros_spp": 2
+  },
+  "v2_counts_in_smoke_report": {
+   "Leptocylindrus_spp": 7,
+   "Pyramimonas_spp": 5,
+   "Centric_diatoms": 3,
+   "Cryptophyceae": 3,
+   "Chaetoceros_spp": 2
+  },
+  "passed": true
+ },
+ "passed": true
+}

@@ -1,0 +1,8 @@
+{
+  "posthoc_arch5.py": "e87bbdae24921459288bfa72d051903f875ce7930e628c145aa28c7d8ddfc936",
+  "pcbm_h_arch5.py": "3904bf71303df3f96b9bcba521f9f4943186446044e5c89d6e25cde267bb52f8",
+  "analyze_posthoc_arch5.py": "7662331334848f6df1745b062581c308ae813ba6ae1fd9e37f6c5686834c2c8b",
+  "tests\\test_posthoc_arch5.py": "70a42a5c8bd1e88209fce8ca0a4ad604b90b3833ae74eb860359f35f85bd12c1",
+  "spatial_arch1.py": "5b0de50fbc25907359001ead47e0503e474cc14c15ff02b768d75476c074660c",
+  "runs\\019_posthoc_arch5_seed42\\environment.txt": "c7b9d5152eae7e60ba8d8def6d61110a2e00dae23d4559e2071b8edbdec3fbce"
+}

@@ -1,0 +1,32 @@
+{
+  "release": "27bae108cff829cf0ee26e93a8d063d04d1ceb17",
+  "license": "MIT",
+  "candidate_pngs": 302,
+  "candidate_polygon_files": 301,
+  "scored": 301,
+  "dates": 45,
+  "excluded": 1,
+  "device_support": {
+    "IFCB104": {
+      "images": 89,
+      "dates": 24,
+      "min_count": 1,
+      "max_count": 5
+    },
+    "IFCB113": {
+      "images": 3,
+      "dates": 2,
+      "min_count": 1,
+      "max_count": 2
+    },
+    "IFCB161": {
+      "images": 209,
+      "dates": 19,
+      "min_count": 1,
+      "max_count": 8
+    }
+  },
+  "manifest_sha256": "338b5c355fbfd41395bcf798effa202b5813516bc6654117a185e0b28a6dd2d1",
+  "coco_sha256": "5b94a7ab1e151a7bfa976424b6a1cd30950e524f38dc72461a5c2b31d3b59598",
+  "passes": true
+}

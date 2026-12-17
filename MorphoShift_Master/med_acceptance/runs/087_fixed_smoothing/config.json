@@ -1,0 +1,15 @@
+{
+  "code_sha256": "2d58381116f1f6434d1508dc658a923fcff9e62fd793b45bc2cea875270bdaf3",
+  "smoothing_radius_px": 0.6,
+  "inputs_sha256": {
+    "config.json": "aa55e02979a01bde95c556a32747748d915bb052128770bf2a8171f8b3931dfa",
+    "no_gray_ebm.joblib": "a3db0835366829f9dad1df67afbb563c644cf734504f430a8aed4a8263a7f9e5",
+    "clean_predictions.csv": "4e315a99cfe7af0f4b136a75157463020673ce6948f367fe1d0e6984359b7ccf",
+    "noise03_predictions.csv": "03d9418bd6b6b3be911665abb367d2bc074d40265baadbb87a0861ef38cc61f3",
+    "defocus_predictions.csv": "0dff58515657517f09a0a0cd2f863cdbe6f5c633a9064face17637cf7cc00756",
+    "motion_predictions.csv": "5cc7cae21ff6da63886c657491752a52f51f804ba361e3d9fe839d67527ee1cf"
+  },
+  "scoring_rows": 7790,
+  "tolerance": 0.005,
+  "sealed_tests_accessed": false
+}

@@ -1,0 +1,67 @@
+{
+ "zip": "external_data\\WHOI_Kaggle_2014\\whoi_plankton_2014_kaggle.zip",
+ "zip_sha256": "4c7b540d91213a54ee3ce915d89187b00fd47d3c9b1959047e971aae8ec85f39",
+ "run_py_sha256": "c80a42cd3621b332dc5f7df5d51e0076c76f9fcae663c0b6e84413fd20f60185",
+ "libworker_py_sha256": "d076299587aeca79daa6afdf8b3f7723800ebdd56a97695fe11122002e273746",
+ "amendment_sha256": "e22b79c8a2dea78c661fb6db7118be872023a619e1c23b9a887e4172c0a70672",
+ "frozen_json_sha256": "6350e30bcf8e96a230df4194e5d63320a3ffebd5da26a2a54f0ea727967302d1",
+ "evaluate_py_sha256": "ed22580f99ee8876fcd4d3d1c34f5571005dee74b1a29d58dd0a70b81b6a8aa4",
+ "library_py_sha256": "56867d331c1454a4d95ac9cd0e411ccceb16e9413ef1d13db011f3ad61242d2c",
+ "mapping": {
+  "Asterionellopsis": "Asterionellopsis_cf._glacialis",
+  "Chaetoceros": "Chaetoceros_spp",
+  "Leptocylindrus": "Leptocylindrus_spp",
+  "Thalassionema": "Thalassionema_spp",
+  "Rhizosolenia": "Proboscia_spp._Rhizosolenia_spp",
+  "Prorocentrum": "Prorocentrum_redfieldii",
+  "Pyramimonas_longicauda": "Pyramimonas_spp"
+ },
+ "judgment_call_classes_S1": [
+  "Asterionellopsis_cf._glacialis",
+  "Prorocentrum_redfieldii"
+ ],
+ "year": "2014",
+ "min_crops": 30,
+ "cap_per_class": 6000,
+ "cap_seed": 42,
+ "fallback_below": 5000,
+ "fallback_triggered": false,
+ "bootstrap": {
+  "draws": 2000,
+  "seed": 42,
+  "group": "ifcb_bin (IFCBn_YYYY_DDD_HHMMSS)"
+ },
+ "cohort_cleaning": {
+  "archive_images": 329832,
+  "mapped_images": 8668,
+  "bad_bin_names": 0,
+  "mapped_not_2014": 0,
+  "mapped_by_instrument": {
+   "IFCB5": 6907,
+   "IFCB1": 1761
+  },
+  "duplicate_groups_touching_mapped": 0,
+  "same_label_groups": 0,
+  "conflicting_label_groups": 0,
+  "mapped_dropped_as_duplicates": 0,
+  "dropped_duplicate_members": [],
+  "capped_classes_original_size": {},
+  "cleaned_counts": {
+   "Leptocylindrus_spp": 4246,
+   "Proboscia_spp._Rhizosolenia_spp": 2199,
+   "Chaetoceros_spp": 1871,
+   "Prorocentrum_redfieldii": 168,
+   "Asterionellopsis_cf._glacialis": 128,
+   "Thalassionema_spp": 35,
+   "Pyramimonas_spp": 21
+  },
+  "classes_below_min_crops_removed": {
+   "Pyramimonas_spp": 21
+  },
+  "eligible_cohort_before_load_check": 8647
+ },
+ "dropped_unreadable": [],
+ "noise_threshold": 0.011628247797489166,
+ "frozen_files_checked": 23,
+ "frozen_hashes_matched": true
+}

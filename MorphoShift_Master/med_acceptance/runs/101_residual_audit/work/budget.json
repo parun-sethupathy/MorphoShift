@@ -1,0 +1,56 @@
+{
+ "dropped_points": [],
+ "folds": "GroupKFold(5) over the 42 training days; ridge+PCA refitted per fold; head on recorded inputs, assessed on run 094 out-of-fold estimates",
+ "curve": {
+  "k0": {
+   "k": 0,
+   "cv_macro_f1": 90.5,
+   "accuracy": 90.74,
+   "mean_residual_share": 0.0
+  },
+  "k1": {
+   "k": 1,
+   "cv_macro_f1": 90.73,
+   "accuracy": 91.16,
+   "mean_residual_share": 0.0242
+  },
+  "k2": {
+   "k": 2,
+   "cv_macro_f1": 90.82,
+   "accuracy": 91.25,
+   "mean_residual_share": 0.0358
+  },
+  "k4": {
+   "k": 4,
+   "cv_macro_f1": 91.44,
+   "accuracy": 91.96,
+   "mean_residual_share": 0.0731
+  },
+  "k6": {
+   "k": 6,
+   "cv_macro_f1": 91.68,
+   "accuracy": 92.23,
+   "mean_residual_share": 0.0961
+  },
+  "k8": {
+   "k": 8,
+   "cv_macro_f1": 91.89,
+   "accuracy": 92.52,
+   "mean_residual_share": 0.1247
+  },
+  "k4_shuffled_pcs": {
+   "k": 4,
+   "cv_macro_f1": 90.44,
+   "accuracy": 90.73,
+   "mean_residual_share": 0.0103
+  }
+ },
+ "sufficiency_cv_k4_vs_shuffled": {
+  "diff_pp": 1.0,
+  "lo_pp": 0.37,
+  "hi_pp": 1.47,
+  "fixes": 680,
+  "breaks": 344,
+  "passes": true
+ }
+}

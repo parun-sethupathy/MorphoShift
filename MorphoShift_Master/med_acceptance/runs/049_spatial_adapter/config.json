@@ -1,0 +1,24 @@
+{
+  "run_sha256": "8808cbd3979ba77a67facf4975fd150f8595dac3a05fd2b93a4b487c190f4c15",
+  "input_sha256": {
+    "manifest.csv": "fdf74e01d4bd97ae284a71d005a9b4294d8e29d4603e46da5a85e9c3dd70e797",
+    "config.json": "27bffb93098b5a29766fd34a782712872ef910d97d61e2ef109552e1233b6c3c",
+    "matched_ebm.joblib": "c475233e23ccb7638680764b13cc1d95d11f69d8900dec98b4587177b457e646",
+    "clean_scoring.npz": "8fb69b018100cba1865799ceef33a8a318d77f18266a4734a2cefe04c9c6e2c3",
+    "noise03_scoring.npz": "b833dd657def3ada0816dd25f918a76764b01746511aa5054a31a4cd9ad2d1b0",
+    "training_noise_augmentation.npz": "54e8fe245f537b5a2ddf4f72e4e7dbaa8765e571d997124f0f16d9de827678b2",
+    "noise_seed42.pt": "ade3c6b0294eda6ebc81556f044e81c4b201f57be14a270e6820485b10fc63d0",
+    "noise_seed43.pt": "b5fd647f17a247e1bd6d7758a34575c97dd72889446da229e1ebd47611707d68",
+    "noise_seed44.pt": "8f3309c0c1c4a910b04a712777172a90c246f61ab19effe2d07a71b37186fec2"
+  },
+  "fit": 16852,
+  "scoring": 7790,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "defocus_radius_px": 1,
+  "motion_kernel_px": 5,
+  "basis": "4x4 Swin regions"
+}

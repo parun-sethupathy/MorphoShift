@@ -1,0 +1,92 @@
+{
+  "concept_knn": {
+    "known_acceptance": 0.9519807923169268,
+    "known_correct_and_accepted": 0.7302921168467387,
+    "unknown_acceptance": 0.7225519287833828,
+    "by_panel": {
+      "neighbor": 0.68125,
+      "nuisance": 0.7598870056497176
+    },
+    "auroc": 0.7415396425632568,
+    "passes": false,
+    "unknown_at_empirical_90_known": {
+      "neighbor": 0.55625,
+      "nuisance": 0.652542372881356
+    }
+  },
+  "concept_cosine": {
+    "known_acceptance": 0.9507803121248499,
+    "known_correct_and_accepted": 0.7306922769107643,
+    "unknown_acceptance": 0.8738872403560831,
+    "by_panel": {
+      "neighbor": 0.8625,
+      "nuisance": 0.884180790960452
+    },
+    "auroc": 0.725469713107795,
+    "passes": false,
+    "unknown_at_empirical_90_known": {
+      "neighbor": 0.73125,
+      "nuisance": 0.768361581920904
+    }
+  },
+  "concept_mahalanobis": {
+    "known_acceptance": 0.9491796718687475,
+    "known_correct_and_accepted": 0.7226890756302521,
+    "unknown_acceptance": 0.7299703264094956,
+    "by_panel": {
+      "neighbor": 0.74375,
+      "nuisance": 0.7175141242937854
+    },
+    "auroc": 0.7241401011443154,
+    "passes": false,
+    "unknown_at_empirical_90_known": {
+      "neighbor": 0.634375,
+      "nuisance": 0.6214689265536724
+    }
+  },
+  "image_knn": {
+    "known_acceptance": 0.952781112444978,
+    "known_correct_and_accepted": 0.8291316526610645,
+    "unknown_acceptance": 0.7729970326409495,
+    "by_panel": {
+      "neighbor": 0.828125,
+      "nuisance": 0.7231638418079096
+    },
+    "auroc": 0.7162042858686501,
+    "passes": false,
+    "unknown_at_empirical_90_known": {
+      "neighbor": 0.75,
+      "nuisance": 0.6129943502824858
+    }
+  },
+  "image_cosine": {
+    "known_acceptance": 0.9487795118047219,
+    "known_correct_and_accepted": 0.82953181272509,
+    "unknown_acceptance": 0.8264094955489614,
+    "by_panel": {
+      "neighbor": 0.8125,
+      "nuisance": 0.8389830508474576
+    },
+    "auroc": 0.8044285963643618,
+    "passes": false,
+    "unknown_at_empirical_90_known": {
+      "neighbor": 0.61875,
+      "nuisance": 0.6186440677966102
+    }
+  },
+  "image_mahalanobis": {
+    "known_acceptance": 0.9499799919967987,
+    "known_correct_and_accepted": 0.8255302120848339,
+    "unknown_acceptance": 0.7611275964391692,
+    "by_panel": {
+      "neighbor": 0.840625,
+      "nuisance": 0.6892655367231638
+    },
+    "auroc": 0.7323513975323067,
+    "passes": false,
+    "unknown_at_empirical_90_known": {
+      "neighbor": 0.75,
+      "nuisance": 0.5706214689265536
+    }
+  }
+}

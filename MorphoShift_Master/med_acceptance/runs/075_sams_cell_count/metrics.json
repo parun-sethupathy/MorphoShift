@@ -1,0 +1,311 @@
+{
+  "cohorts": {
+    "chaetoceros": {
+      "fit_rows": 1196,
+      "fit_dates": 95,
+      "scored_rows": 1000,
+      "scored_dates": 83,
+      "count_probe_eligible": true,
+      "scores": {
+        "estimated_blobs": {
+          "n": 1000,
+          "mae": 5.9084449491267135,
+          "bias": -5.880549399977493,
+          "spearman": 0.15048131776090476,
+          "exact_rounded": 0.022
+        },
+        "measured_blobs": {
+          "n": 1000,
+          "mae": 5.91,
+          "bias": -5.874,
+          "spearman": 0.20287393691781874,
+          "exact_rounded": 0.019
+        },
+        "train_median": {
+          "n": 1000,
+          "mae": 4.334,
+          "bias": -4.188,
+          "spearman": null,
+          "exact_rounded": 0.147
+        },
+        "concept_regression": {
+          "n": 1000,
+          "mae": 3.3284803411163493,
+          "bias": -0.8579227371698996,
+          "spearman": 0.17916090940573923,
+          "exact_rounded": 0.059
+        },
+        "concept_regression_gain_vs_median_95": [
+          0.48565059919603615,
+          1.518072369587094
+        ],
+        "image_regression": {
+          "n": 1000,
+          "mae": 3.6190323818427994,
+          "bias": -3.485126322973635,
+          "spearman": 0.6318000992053076,
+          "exact_rounded": 0.137
+        },
+        "image_regression_gain_vs_median_95": [
+          0.44705018141460595,
+          0.9838613365542287
+        ],
+        "concept_gain_vs_image_95": [
+          -0.01644332412429792,
+          0.5820725228786943
+        ]
+      }
+    },
+    "pseudo-nitzschia": {
+      "fit_rows": 2931,
+      "fit_dates": 133,
+      "scored_rows": 1000,
+      "scored_dates": 45,
+      "count_probe_eligible": true,
+      "scores": {
+        "estimated_blobs": {
+          "n": 1000,
+          "mae": 1.3030727556558195,
+          "bias": -1.273445604847705,
+          "spearman": 0.2382196521289279,
+          "exact_rounded": 0.019
+        },
+        "measured_blobs": {
+          "n": 1000,
+          "mae": 1.393,
+          "bias": -1.365,
+          "spearman": -0.011640984412894378,
+          "exact_rounded": 0.032
+        },
+        "train_median": {
+          "n": 1000,
+          "mae": 2.582,
+          "bias": 2.578,
+          "spearman": null,
+          "exact_rounded": 0.002
+        },
+        "concept_regression": {
+          "n": 1000,
+          "mae": 4.145917354037019,
+          "bias": 4.145917354037019,
+          "spearman": 0.7703516611524502,
+          "exact_rounded": 0.002
+        },
+        "concept_regression_gain_vs_median_95": [
+          -1.8970495953027546,
+          -1.3169255463221796
+        ],
+        "image_regression": {
+          "n": 1000,
+          "mae": 1.4091233935256116,
+          "bias": 1.3977949758199484,
+          "spearman": 0.8023148809454828,
+          "exact_rounded": 0.063
+        },
+        "image_regression_gain_vs_median_95": [
+          1.0976548190618696,
+          1.2763618947239506
+        ],
+        "concept_gain_vs_image_95": [
+          -3.0615431442086933,
+          -2.511664480425877
+        ]
+      }
+    },
+    "skeletonema": {
+      "fit_rows": 2821,
+      "fit_dates": 157,
+      "scored_rows": 1000,
+      "scored_dates": 21,
+      "count_probe_eligible": true,
+      "scores": {
+        "estimated_blobs": {
+          "n": 1000,
+          "mae": 3.7309634024780753,
+          "bias": -3.7203859689069647,
+          "spearman": 0.6694524980696033,
+          "exact_rounded": 0.009
+        },
+        "measured_blobs": {
+          "n": 1000,
+          "mae": 2.634,
+          "bias": -2.602,
+          "spearman": 0.6944885745846986,
+          "exact_rounded": 0.148
+        },
+        "train_median": {
+          "n": 1000,
+          "mae": 2.539,
+          "bias": -1.731,
+          "spearman": null,
+          "exact_rounded": 0.234
+        },
+        "concept_regression": {
+          "n": 1000,
+          "mae": 3.7643371146372733,
+          "bias": -3.7389969236238354,
+          "spearman": 0.8192575195648057,
+          "exact_rounded": 0.015
+        },
+        "concept_regression_gain_vs_median_95": [
+          -1.4422226885171698,
+          -1.084858313781732
+        ],
+        "image_regression": {
+          "n": 1000,
+          "mae": 1.782140928861315,
+          "bias": -1.7064614098489739,
+          "spearman": 0.918474529668619,
+          "exact_rounded": 0.227
+        },
+        "image_regression_gain_vs_median_95": [
+          -0.029192212937151914,
+          1.341645999548111
+        ],
+        "concept_gain_vs_image_95": [
+          -2.4707878652395854,
+          -1.3245594718095277
+        ]
+      }
+    },
+    "thalassiosira": {
+      "fit_rows": 1071,
+      "fit_dates": 54,
+      "scored_rows": 1000,
+      "scored_dates": 124,
+      "count_probe_eligible": true,
+      "scores": {
+        "estimated_blobs": {
+          "n": 1000,
+          "mae": 4.132364057694926,
+          "bias": -4.125233621096125,
+          "spearman": 0.17916008453777185,
+          "exact_rounded": 0.033
+        },
+        "measured_blobs": {
+          "n": 1000,
+          "mae": 2.554,
+          "bias": -2.49,
+          "spearman": 0.38670484548087053,
+          "exact_rounded": 0.498
+        },
+        "train_median": {
+          "n": 1000,
+          "mae": 3.911,
+          "bias": -3.893,
+          "spearman": null,
+          "exact_rounded": 0.069
+        },
+        "concept_regression": {
+          "n": 1000,
+          "mae": 3.2921930376169235,
+          "bias": 2.868568215920925,
+          "spearman": 0.706695623253311,
+          "exact_rounded": 0.104
+        },
+        "concept_regression_gain_vs_median_95": [
+          -0.10813614813874615,
+          1.3604794952438997
+        ],
+        "image_regression": {
+          "n": 1000,
+          "mae": 1.4602223199889433,
+          "bias": 0.5807623096782613,
+          "spearman": 0.8473992741729357,
+          "exact_rounded": 0.296
+        },
+        "image_regression_gain_vs_median_95": [
+          1.8319951586815992,
+          3.0526524422553485
+        ],
+        "concept_gain_vs_image_95": [
+          -2.0488658215242235,
+          -1.6095289140448383
+        ]
+      }
+    }
+  },
+  "mean_mae_by_genus": {
+    "estimated_blobs": 3.7687112912388834,
+    "measured_blobs": 3.12275,
+    "train_median": 3.3415,
+    "concept_regression": 3.6327319618518916,
+    "image_regression": 2.0676297560546675
+  },
+  "paired_blobs": {
+    "chaetoceros": {
+      "measured_blobs": {
+        "n": 1000,
+        "mae": 5.91,
+        "bias": -5.874,
+        "spearman": 0.20287393691781874,
+        "exact_rounded": 0.019
+      },
+      "estimated_blobs": {
+        "n": 1000,
+        "mae": 5.9084449491267135,
+        "bias": -5.880549399977493,
+        "spearman": 0.15048131776090476,
+        "exact_rounded": 0.022
+      }
+    },
+    "pseudo-nitzschia": {
+      "measured_blobs": {
+        "n": 1000,
+        "mae": 1.393,
+        "bias": -1.365,
+        "spearman": -0.011640984412894378,
+        "exact_rounded": 0.032
+      },
+      "estimated_blobs": {
+        "n": 1000,
+        "mae": 1.3030727556558195,
+        "bias": -1.273445604847705,
+        "spearman": 0.2382196521289279,
+        "exact_rounded": 0.019
+      }
+    },
+    "skeletonema": {
+      "measured_blobs": {
+        "n": 1000,
+        "mae": 2.634,
+        "bias": -2.602,
+        "spearman": 0.6944885745846986,
+        "exact_rounded": 0.148
+      },
+      "estimated_blobs": {
+        "n": 1000,
+        "mae": 3.7309634024780753,
+        "bias": -3.7203859689069647,
+        "spearman": 0.6694524980696033,
+        "exact_rounded": 0.009
+      }
+    },
+    "thalassiosira": {
+      "measured_blobs": {
+        "n": 1000,
+        "mae": 2.554,
+        "bias": -2.49,
+        "spearman": 0.38670484548087053,
+        "exact_rounded": 0.498
+      },
+      "estimated_blobs": {
+        "n": 1000,
+        "mae": 4.132364057694926,
+        "bias": -4.125233621096125,
+        "spearman": 0.17916008453777185,
+        "exact_rounded": 0.033
+      }
+    }
+  },
+  "reference_sha256": "e27fd85e0a865cdbce036277145073d1a6052c4bce00e54c1d8ec2e168d73460",
+  "frozen_sha256": {
+    "matched_ebm.joblib": "c475233e23ccb7638680764b13cc1d95d11f69d8900dec98b4587177b457e646",
+    "clean_seed42.pt": "13b1bf60df46c2df6ee7b89a14680bb5c5196252940605c2769c655c01cb7e1a",
+    "clean_seed43.pt": "4141b3c4a9040a40923f8036bcf3553a2148a735bef2cd4bf92da35d148bf993",
+    "clean_seed44.pt": "45d26731b7da0c688172bd334cc1b3062375a102486fa6715de213c689d74ae4",
+    "noise_seed42.pt": "ade3c6b0294eda6ebc81556f044e81c4b201f57be14a270e6820485b10fc63d0",
+    "noise_seed43.pt": "b5fd647f17a247e1bd6d7758a34575c97dd72889446da229e1ebd47611707d68",
+    "noise_seed44.pt": "8f3309c0c1c4a910b04a712777172a90c246f61ab19effe2d07a71b37186fec2"
+  }
+}

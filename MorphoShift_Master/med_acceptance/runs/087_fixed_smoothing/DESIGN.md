@@ -1,0 +1,5 @@
+# Fixed smoothing without a quality trigger
+
+Apply the existing 0.6-pixel Gaussian smoother to the three grid measurements on every crop. Compare with the raw and noise-triggered versions from run 086. Use the same 22-input no-gray EBM and the same frozen Swin estimates. This isolates an inference change and tests whether quality signals can stay entirely in the diagnostic display. The four other direct contrast scores keep their original unfiltered pixels.
+
+On the same 7,790 crops from nine inspected Med source station-days, require the paired 95% lower bound for clean and Gaussian-noise macro-F1 to remain within 0.50 points of the conditional filter. Require both blur point estimates to stay within 0.50 points. This is a conservative screening guard. Compare Gaussian-noise fixed and conditional pixels directly on the first 32 scoring ROIs, then reuse the verified all-flagged cache for the remaining Gaussian-noise rows. Replay one fixed concept vector per saved prediction and preserve both reserved sets.

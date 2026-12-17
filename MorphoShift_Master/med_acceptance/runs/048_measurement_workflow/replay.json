@@ -1,0 +1,20 @@
+{
+  "rows": 120,
+  "days": 90,
+  "failures": 0,
+  "match_counts": {
+    "Area": 120,
+    "Eccentricity": 120,
+    "Solidity": 120,
+    "numBlobs": 120,
+    "MinorAxisLength": 120,
+    "Extent": 120
+  },
+  "joint_matches": 120,
+  "passed": true,
+  "six_property_replay_identical": true,
+  "source_sha256": {
+    "ifcb-features-v1.0.0.zip": "1911c19f9296a40301f6b624ce444cb891ccce1d0cc488532610308088a9b57c",
+    "phasepack-v1.6.1.zip": "a690b92a824f6fb6d06ef6a76c924910a584002ffc42a81291bc7b8d68f60fa0"
+  }
+}

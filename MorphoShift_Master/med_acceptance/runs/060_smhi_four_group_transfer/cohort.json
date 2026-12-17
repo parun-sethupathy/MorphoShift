@@ -1,0 +1,24 @@
+{
+  "support": {
+    "Chaetoceros_spp": {
+      "images": 500,
+      "dates": 82
+    },
+    "Leptocylindrus_spp": {
+      "images": 357,
+      "dates": 14
+    },
+    "Proboscia_spp._Rhizosolenia_spp": {
+      "images": 99,
+      "dates": 26
+    },
+    "Pyramimonas_spp": {
+      "images": 500,
+      "dates": 20
+    }
+  },
+  "unreadable": [],
+  "duplicate_pixel_rois": 0,
+  "archive_md5": "83300848415eef45cae4b34eae507c2a",
+  "manifest_sha256": "ae95750b872f904b9d5d3b3b5bed9495034578d56cbc9a14eee330a39a606321"
+}

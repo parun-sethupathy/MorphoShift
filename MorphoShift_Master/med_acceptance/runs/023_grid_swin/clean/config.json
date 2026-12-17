@@ -1,0 +1,10 @@
+{
+  "sample_sha256": "b14f9b21c6b3930b659923d89beb7993be47901f25beadb9f92cf0bd1bba1e5e",
+  "image_zip_md5": "545596d0ec137e70b44cdddf5d28bec5",
+  "weights_sha256": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b",
+  "extract_sha256": "0f2694f44eefbe3ad12148ac11bc89f3c4a311d10f54198fa2bdacaa26055c32",
+  "measurement_sha256": "3f7f0e8ff3ebd82922b99ca4290f3d63c3346c192513a1674023fe90a4e589f3",
+  "chunk_size": 32,
+  "device": "RTX 4050",
+  "stress": null
+}

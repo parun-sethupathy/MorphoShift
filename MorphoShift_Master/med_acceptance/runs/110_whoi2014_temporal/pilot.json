@@ -1,0 +1,38 @@
+{
+ "pilot_rows": 3510,
+ "classes": 78,
+ "features_seconds": 12,
+ "seconds_per_crop_features": 0.0034,
+ "pool_cap2000": 79353,
+ "test_plankton": 27329,
+ "ebm_fits": [
+  {
+   "rows": 1170,
+   "ebm_seconds": 40.3,
+   "logreg_seconds": 0.9
+  },
+  {
+   "rows": 3510,
+   "ebm_seconds": 73.9,
+   "logreg_seconds": 1.4
+  }
+ ],
+ "scaling_exponent_ebm": 1.0,
+ "scaling_exponent_logreg": 1.0,
+ "cap2000": {
+  "train_rows": 79353,
+  "features_h": 0.1,
+  "ebm_one_fit_h": 0.46,
+  "logreg_h": 0.01,
+  "projected_total_h": 1.5
+ },
+ "cap1000": {
+  "train_rows": 49428,
+  "features_h": 0.07,
+  "ebm_one_fit_h": 0.29,
+  "logreg_h": 0.01,
+  "projected_total_h": 0.95
+ },
+ "rule": "projected_total_h of cap2000 > 6 -> cap 1000",
+ "wall_seconds": 146
+}

@@ -1,0 +1,60 @@
+{
+  "license": "CC BY 4.0",
+  "archive_md5": "83300848415eef45cae4b34eae507c2a",
+  "all_pngs": 92751,
+  "candidate_rows": 8628,
+  "eligible_rows": 8628,
+  "exclusions": {
+    "duplicate_ID": 0,
+    "Med_overlap": 0,
+    "Red_Sea_overlap": 0
+  },
+  "groups": {
+    "Chaetoceros_spp": {
+      "images": 7219,
+      "days": 82,
+      "instruments": [
+        "IFCB110",
+        "IFCB134"
+      ],
+      "pass": true
+    },
+    "Leptocylindrus_spp": {
+      "images": 357,
+      "days": 14,
+      "instruments": [
+        "IFCB110",
+        "IFCB134"
+      ],
+      "pass": true
+    },
+    "Proboscia_spp._Rhizosolenia_spp": {
+      "images": 99,
+      "days": 26,
+      "instruments": [
+        "IFCB110",
+        "IFCB134"
+      ],
+      "pass": true
+    },
+    "Pyramimonas_spp": {
+      "images": 843,
+      "days": 20,
+      "instruments": [
+        "IFCB110",
+        "IFCB134"
+      ],
+      "pass": true
+    },
+    "Thalassionema_spp": {
+      "images": 110,
+      "days": 9,
+      "instruments": [
+        "IFCB134"
+      ],
+      "pass": false
+    }
+  },
+  "passed": false,
+  "inference_started": false
+}

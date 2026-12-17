@@ -1,0 +1,189 @@
+{
+  "by_genus": {
+    "chaetoceros": {
+      "pooled": {
+        "n": 1000,
+        "mae": 2.6322199990749358,
+        "bias": -2.4310095508098604,
+        "spearman": 0.8873256160971883,
+        "exact_rounded": 0.176
+      },
+      "total_grid": {
+        "n": 1000,
+        "mae": 3.2408796072006227,
+        "bias": -3.1753736131191252,
+        "spearman": 0.8617851796330113,
+        "exact_rounded": 0.115,
+        "tile_mae": 0.164633646607399,
+        "occupied_tile_mae": 1.0790410041809082
+      },
+      "box_grid": {
+        "n": 1000,
+        "mae": 3.2914758720993995,
+        "bias": -3.2513340769410135,
+        "spearman": 0.8371025278129036,
+        "exact_rounded": 0.092,
+        "tile_mae": 0.08720730245113373,
+        "occupied_tile_mae": 0.7384660243988037
+      },
+      "box_grid_gain_vs_pooled_95": [
+        -0.8030117918850159,
+        -0.5020893908690134
+      ],
+      "box_grid_gain_vs_total_grid_95": [
+        -0.1641455560587331,
+        0.06426907311795517
+      ],
+      "box_grid_gain_vs_image_regression_95": [
+        0.18825899354920678,
+        0.45034826442767906
+      ],
+      "box_grid_gain_vs_concept_regression_95": [
+        -0.16043990630406554,
+        0.23651641850201977
+      ]
+    },
+    "pseudo-nitzschia": {
+      "pooled": {
+        "n": 1000,
+        "mae": 1.3401685849428178,
+        "bias": 1.3071014643907548,
+        "spearman": 0.7969352613836348,
+        "exact_rounded": 0.06
+      },
+      "total_grid": {
+        "n": 1000,
+        "mae": 0.37808378028869627,
+        "bias": 0.24543808770179748,
+        "spearman": 0.8071271570134676,
+        "exact_rounded": 0.732,
+        "tile_mae": 0.08614987134933472,
+        "occupied_tile_mae": 0.8231688737869263
+      },
+      "box_grid": {
+        "n": 1000,
+        "mae": 1.2284857918694616,
+        "bias": 0.9897966125532984,
+        "spearman": 0.42677824067523334,
+        "exact_rounded": 0.156,
+        "tile_mae": 0.040831178426742554,
+        "occupied_tile_mae": 0.26694005727767944
+      },
+      "box_grid_gain_vs_pooled_95": [
+        0.07176731090647931,
+        0.14485409006654232
+      ],
+      "box_grid_gain_vs_total_grid_95": [
+        -0.9138274754633274,
+        -0.7659262797952058
+      ],
+      "box_grid_gain_vs_image_regression_95": [
+        0.10451470046270034,
+        0.24339411188923943
+      ],
+      "box_grid_gain_vs_concept_regression_95": [
+        2.683046458471723,
+        3.2299178129363617
+      ]
+    },
+    "skeletonema": {
+      "pooled": {
+        "n": 1000,
+        "mae": 2.0296658650636674,
+        "bias": -1.9504214721918105,
+        "spearman": 0.9099116277446111,
+        "exact_rounded": 0.153
+      },
+      "total_grid": {
+        "n": 1000,
+        "mae": 1.720525701880455,
+        "bias": -1.6560963221788407,
+        "spearman": 0.9435093560939571,
+        "exact_rounded": 0.228,
+        "tile_mae": 0.12216537445783615,
+        "occupied_tile_mae": 0.856726884841919
+      },
+      "box_grid": {
+        "n": 1000,
+        "mae": 1.3039166728258134,
+        "bias": -0.7118749989271164,
+        "spearman": 0.9247438331199371,
+        "exact_rounded": 0.431,
+        "tile_mae": 0.045703500509262085,
+        "occupied_tile_mae": 0.39616796374320984
+      },
+      "box_grid_gain_vs_pooled_95": [
+        0.46311331880209017,
+        0.9000996351460939
+      ],
+      "box_grid_gain_vs_total_grid_95": [
+        0.2232466861572315,
+        0.5444768010268278
+      ],
+      "box_grid_gain_vs_image_regression_95": [
+        0.2980965630996908,
+        0.5607473197012747
+      ],
+      "box_grid_gain_vs_concept_regression_95": [
+        1.6408790872647496,
+        3.030628044106191
+      ]
+    },
+    "thalassiosira": {
+      "pooled": {
+        "n": 1000,
+        "mae": 1.965231486082077,
+        "bias": -0.09208689475059509,
+        "spearman": 0.8589833935512048,
+        "exact_rounded": 0.188
+      },
+      "total_grid": {
+        "n": 1000,
+        "mae": 2.3144965624809264,
+        "bias": 1.321020561695099,
+        "spearman": 0.8517829101446821,
+        "exact_rounded": 0.079,
+        "tile_mae": 0.16360652446746826,
+        "occupied_tile_mae": 0.6165491938591003
+      },
+      "box_grid": {
+        "n": 1000,
+        "mae": 2.6036404321193696,
+        "bias": 1.556636346101761,
+        "spearman": 0.7668056107898474,
+        "exact_rounded": 0.091,
+        "tile_mae": 0.08329249918460846,
+        "occupied_tile_mae": 0.46213847398757935
+      },
+      "box_grid_gain_vs_pooled_95": [
+        -0.8523927962043631,
+        -0.3986175494829686
+      ],
+      "box_grid_gain_vs_total_grid_95": [
+        -0.36616432073663774,
+        -0.20498152397881228
+      ],
+      "box_grid_gain_vs_image_regression_95": [
+        -1.2724928147066563,
+        -1.0114079626765322
+      ],
+      "box_grid_gain_vs_concept_regression_95": [
+        0.47445033459078995,
+        0.8915817969205492
+      ]
+    }
+  },
+  "average_mae": {
+    "pooled": 1.9918214837908745,
+    "total_grid": 1.913496412962675,
+    "box_grid": 2.106879692228511
+  },
+  "strongest_pooled": "pooled",
+  "pooled_comparison": {
+    "pooled": 1.9918214837908745,
+    "image_regression": 2.0676297560546675,
+    "concept_regression": 3.6327319618518916
+  },
+  "passing": false,
+  "sams_fit_hash": "747972759073b468132a96f1e18b5ee8a93c2fd0517b1412b42e3cca4825107a"
+}

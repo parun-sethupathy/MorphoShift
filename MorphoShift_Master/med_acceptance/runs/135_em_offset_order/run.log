@@ -1,0 +1,23 @@
+seed 42 fold 0: arm A alpha 50.0, reproduction mismatches 0 of 8280
+  arm B alpha 100.0, T 1.002; changed 54
+seed 42 fold 1: arm A alpha 200.0, reproduction mismatches 0 of 6186
+  arm B alpha 400.0, T 0.998; changed 54
+seed 42 fold 2: arm A alpha 200.0, reproduction mismatches 0 of 8147
+  arm B alpha 400.0, T 1.017; changed 79
+seed 42 fold 3: arm A alpha 25.0, reproduction mismatches 0 of 7132
+  arm B alpha 200.0, T 0.991; changed 110
+seed 42 fold 4: arm A alpha 400.0, reproduction mismatches 0 of 7238
+  arm B alpha 400.0, T 1.002; changed 78
+seed 42: macro-F1 A 94.47, B 94.51; B-A +0.04 (-0.43 to +0.70); fixes 172, breaks 180; acc 95.36 -> 95.34; ECE 0.0070 -> 0.0050
+seed 44 fold 0: arm A alpha 200.0, reproduction mismatches 0 of 7121
+  arm B alpha 400.0, T 0.994; changed 134
+seed 44 fold 1: arm A alpha 25.0, reproduction mismatches 0 of 8065
+  arm B alpha 200.0, T 1.034; changed 130
+seed 44 fold 2: arm A alpha 100.0, reproduction mismatches 0 of 6710
+  arm B alpha 200.0, T 1.012; changed 31
+seed 44 fold 3: arm A alpha 200.0, reproduction mismatches 0 of 8096
+  arm B alpha 200.0, T 1.011; changed 157
+seed 44 fold 4: arm A alpha 200.0, reproduction mismatches 0 of 6991
+  arm B alpha 400.0, T 1.003; changed 38
+seed 44: macro-F1 A 94.12, B 94.14; B-A +0.02 (-0.47 to +0.69); fixes 214, breaks 257; acc 95.01 -> 94.90; ECE 0.0090 -> 0.0083
+VERDICT: order makes no detectable difference

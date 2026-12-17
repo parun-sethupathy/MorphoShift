@@ -1,0 +1,25 @@
+{
+  "winner": "gauss06",
+  "source_measurement_errors": {
+    "raw": {
+      "noisy_nmae": 0.23062264908046246,
+      "clean_nmae": 0.0
+    },
+    "median3": {
+      "noisy_nmae": 0.18592497821315415,
+      "clean_nmae": 0.0
+    },
+    "gauss04": {
+      "noisy_nmae": 0.17119875305333174,
+      "clean_nmae": 0.0
+    },
+    "gauss06": {
+      "noisy_nmae": 0.14056716249885068,
+      "clean_nmae": 0.0
+    }
+  },
+  "threshold": 0.011628247797489166,
+  "clean_flag_rate": 0.0,
+  "noise_flag_rate": 1.0,
+  "rules": "20% lower noise error; clean local drift <=.01 train IQR units"
+}

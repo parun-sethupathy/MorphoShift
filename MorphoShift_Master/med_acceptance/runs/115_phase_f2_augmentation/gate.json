@@ -1,0 +1,35 @@
+{
+ "stage": "gate",
+ "date": "2026-12-06 20:46",
+ "encode_check_vs_run008": {
+  "max_abs_diff": 0.015625,
+  "mean_abs_diff": 0.00025434649433009326,
+  "ref_mean_abs": 1.0691035985946655
+ },
+ "estimator_refit_seconds": {
+  "0_42": 21.4,
+  "0_43": 20.9,
+  "0_44": 26.7,
+  "1_42": 28.2,
+  "1_43": 22.9,
+  "1_44": 21.2,
+  "2_42": 18.0,
+  "2_43": 17.8,
+  "2_44": 18.3
+ },
+ "baseline_estimates_refit_vs_run094_cached_clean": {
+  "max_abs_diff": 0.0,
+  "mean_abs_diff": 0.0
+ },
+ "macro_f1": {
+  "v2_clean": 91.52,
+  "v2_noise03_harness": 90.06,
+  "v2_noise03_full": 85.54,
+  "img_clean": 95.88,
+  "img_noise03_full": 88.7
+ },
+ "v2_harness_noise03_drop": 1.46,
+ "v2_full_pipeline_noise03_drop": 5.98,
+ "img_full_pipeline_noise03_drop": 7.18,
+ "passed": true
+}

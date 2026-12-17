@@ -1,0 +1,206 @@
+{
+ "config": "top10",
+ "cv_macro_f1": 85.68,
+ "accuracy": 85.48,
+ "noise03_macro_f1": 84.82,
+ "noise03_accuracy": 84.45,
+ "mean_residual_share": 0.0,
+ "mean_residual_share_noise03": 0.0,
+ "n_terms": 10.0,
+ "n_terms_by_fold": [
+  10,
+  10,
+  10,
+  10,
+  10
+ ],
+ "median_terms_90pct": 7.0,
+ "median_terms_90pct_margin": 7.0,
+ "per_class_f1": {
+  "Asterionellopsis_cf._glacialis": 91.51,
+  "Centric_diatoms": 88.32,
+  "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 44.61,
+  "Chaetoceros_spp": 83.32,
+  "Cryptophyceae": 89.69,
+  "Haslea_silbo": 98.76,
+  "Hemiaulus_hauckii_Hemiaulus_sinensis": 89.41,
+  "Leptocylindrus_spp": 77.59,
+  "Proboscia_spp._Rhizosolenia_spp": 78.37,
+  "Prorocentrum_redfieldii": 95.18,
+  "Pyramimonas_spp": 85.71,
+  "Scrippsiella_acuminata_like": 85.51,
+  "Tenuicylindrus_belgicus": 92.93,
+  "Thalassionema_spp": 94.68,
+  "Thalassiosira_gravida": 89.59
+ },
+ "noise03_drop": 0.86,
+ "roughness_native": 19.022927576746422,
+ "roughness_grid": 18.530202690246345,
+ "declared_curves_present": 34,
+ "declared_curves_non_monotonic": 31,
+ "non_monotonic_by_pair": {
+  "skel_end_pts | Chaetoceros_spp | +": 0,
+  "skel_end_pts | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+  "Solidity | Chaetoceros_spp | -": 5,
+  "chain_width_minima | Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus | +": 0,
+  "FeretDiameter | Pyramimonas_spp | -": 5,
+  "Area | Cryptophyceae | -": 4,
+  "Eccentricity | Leptocylindrus_spp | +": 5,
+  "Eccentricity | Centric_diatoms | -": 3,
+  "Eccentricity | Proboscia_spp._Rhizosolenia_spp | +": 5,
+  "Solidity | Scrippsiella_acuminata_like | +": 4
+ },
+ "terms_by_fold": [
+  [
+   "Area",
+   "Eccentricity",
+   "Solidity",
+   "FeretDiameter",
+   "MinorAxisLength",
+   "Extent",
+   "half_turn_asymmetry_over_span",
+   "quarter_turn_asymmetry_over_span",
+   "grid_edge_alignment",
+   "contrast_quarter_turn_difference"
+  ],
+  [
+   "Area",
+   "Eccentricity",
+   "Solidity",
+   "FeretDiameter",
+   "MinorAxisLength",
+   "Extent",
+   "half_turn_asymmetry_over_span",
+   "quarter_turn_asymmetry_over_span",
+   "grid_edge_alignment",
+   "contrast_quarter_turn_difference"
+  ],
+  [
+   "Area",
+   "Eccentricity",
+   "Solidity",
+   "FeretDiameter",
+   "MinorAxisLength",
+   "half_turn_asymmetry_over_span",
+   "quarter_turn_asymmetry_over_span",
+   "grid_edge_alignment",
+   "contrast_quarter_turn_difference",
+   "skel_width_mean_rel"
+  ],
+  [
+   "Eccentricity",
+   "Solidity",
+   "FeretDiameter",
+   "MinorAxisLength",
+   "half_turn_asymmetry_over_span",
+   "quarter_turn_asymmetry_over_span",
+   "grid_edge_density",
+   "grid_edge_alignment",
+   "contrast_quarter_turn_difference",
+   "skel_width_cv"
+  ],
+  [
+   "Area",
+   "Eccentricity",
+   "Solidity",
+   "FeretDiameter",
+   "MinorAxisLength",
+   "half_turn_asymmetry_over_span",
+   "quarter_turn_asymmetry_over_span",
+   "grid_edge_density",
+   "grid_edge_alignment",
+   "contrast_quarter_turn_difference"
+  ]
+ ],
+ "selection": [
+  {
+   "terms": [
+    "MinorAxisLength",
+    "grid_edge_alignment",
+    "half_turn_asymmetry_over_span",
+    "contrast_quarter_turn_difference",
+    "Solidity",
+    "Eccentricity",
+    "quarter_turn_asymmetry_over_span",
+    "Area",
+    "FeretDiameter",
+    "Extent"
+   ]
+  },
+  {
+   "terms": [
+    "grid_edge_alignment",
+    "Eccentricity",
+    "MinorAxisLength",
+    "half_turn_asymmetry_over_span",
+    "Solidity",
+    "contrast_quarter_turn_difference",
+    "Area",
+    "FeretDiameter",
+    "quarter_turn_asymmetry_over_span",
+    "Extent"
+   ]
+  },
+  {
+   "terms": [
+    "MinorAxisLength",
+    "grid_edge_alignment",
+    "Eccentricity",
+    "half_turn_asymmetry_over_span",
+    "contrast_quarter_turn_difference",
+    "Solidity",
+    "Area",
+    "FeretDiameter",
+    "quarter_turn_asymmetry_over_span",
+    "skel_width_mean_rel"
+   ]
+  },
+  {
+   "terms": [
+    "MinorAxisLength",
+    "grid_edge_alignment",
+    "Eccentricity",
+    "half_turn_asymmetry_over_span",
+    "FeretDiameter",
+    "Solidity",
+    "contrast_quarter_turn_difference",
+    "quarter_turn_asymmetry_over_span",
+    "skel_width_cv",
+    "grid_edge_density"
+   ]
+  },
+  {
+   "terms": [
+    "grid_edge_alignment",
+    "MinorAxisLength",
+    "half_turn_asymmetry_over_span",
+    "contrast_quarter_turn_difference",
+    "Eccentricity",
+    "FeretDiameter",
+    "Solidity",
+    "quarter_turn_asymmetry_over_span",
+    "Area",
+    "grid_edge_density"
+   ]
+  }
+ ],
+ "gain_vs_base": {
+  "diff_pp": -5.76,
+  "lo_pp": -9.12,
+  "hi_pp": -4.61,
+  "fixes": 464,
+  "breaks": 2237,
+  "per_fold_pp": [
+   -7.42,
+   -12.35,
+   -8.88,
+   -5.38,
+   -11.44
+  ]
+ },
+ "drop_change_vs_base": {
+  "diff_pp": -0.76,
+  "lo_pp": -1.54,
+  "hi_pp": -0.22
+ }
+}

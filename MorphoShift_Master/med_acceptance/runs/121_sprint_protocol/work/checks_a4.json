@@ -1,0 +1,21 @@
+{
+ "fit_rows": 3000,
+ "predict_rows": 1000,
+ "source": "seed 42 fold 0 fitting rows (A0 matrix, random_state 42 subsample)",
+ "params": {
+  "outer_bags": 16,
+  "interactions": 10
+ },
+ "n_jobs_compared": [
+  4,
+  12
+ ],
+ "identical_predictions": true,
+ "max_abs_proba_diff": 0.0,
+ "identical_labels": true,
+ "seconds": {
+  "4": 233.6155707836151,
+  "12": 231.97205448150635
+ },
+ "n_jobs_used": 12
+}

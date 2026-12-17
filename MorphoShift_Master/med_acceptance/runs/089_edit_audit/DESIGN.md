@@ -1,0 +1,5 @@
+# Concept edits and repetition under blur
+
+Audit the 23-input run 044 reference and 22-input run 086 challenger with the same scored ROIs. Replace eccentricity alone, the ellipse pair, V2 entropy, the two contour asymmetries, or the repetition score. Also report a seven-pixel-measurement replacement as an upper-reference comparison. Keep every other input fixed. Learned replacements use the archived clean IFCB references. Direct replacements use the corresponding original clean raw pixel values. These edits measure model behavior with reference values in hand. Count gains, fixes and breaks, with day-paired 95% intervals and per-class/source-day counts.
+
+Refit a single repetition-free EBM on the same 16,852 training measurement vectors with the no-gray, conditional-filter arm as control. Advance this ablation only if simulated motion blur gains at least one point with positive paired lower bound, clean and Gaussian-noise lower bounds are at least −0.50 points, and defocus point loss is at most 0.50 points. Keep the crop predictor, every other feature, sample weighting and EBM settings fixed. Use previously inspected Med source days only.

@@ -1,0 +1,22 @@
+{
+  "code_sha256": "a62c8dc8dbe7522cf539beb16fe103246e2653ccdb9148f3baf6ce7c1eba1fbf",
+  "previous_sha256": "aa55e02979a01bde95c556a32747748d915bb052128770bf2a8171f8b3931dfa",
+  "image_predictions_sha256": "bc956f5ab6d12c470419bda1d00084316dfd4ec1879eb37e705e2d74924a1c19",
+  "terms": [
+    "grid_repetition_strength",
+    "grid_edge_density & grid_repetition_strength",
+    "grid_edge_alignment & grid_repetition_strength"
+  ],
+  "factors": {
+    "full": 1.0,
+    "three_quarters": 0.75,
+    "half": 0.5,
+    "quarter": 0.25
+  },
+  "promotion": {
+    "motion_minimum": 0.01,
+    "clean_noise_tolerance": 0.005
+  },
+  "source_screen_only": true,
+  "sealed_tests_accessed": false
+}

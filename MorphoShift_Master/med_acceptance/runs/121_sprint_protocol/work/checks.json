@@ -1,0 +1,16 @@
+{
+ "folds_json_sha256": "c5356a61e2301e99cd34e64b4dcd360f354eb0b747b41c2e85e45014b566a6db",
+ "folds_seeds": [
+  42,
+  44
+ ],
+ "reserved_in_folds": false,
+ "seed_assignments_identical": false,
+ "noise_regeneration_check": {
+  "n": 200,
+  "max_abs_diff": 0.0,
+  "min_cosine": 0.9999999076381884,
+  "pixels_equal_to_run044_corrupted": 200,
+  "passed": true
+ }
+}

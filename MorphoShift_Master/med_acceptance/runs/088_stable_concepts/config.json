@@ -1,0 +1,20 @@
+{
+  "code_sha256": "eda7fc8270dfc2939d498158472b07f29f5c3815494a5deadad13cb199dfb508",
+  "inputs_sha256": {
+    "086_brightness_filter/config.json": "aa55e02979a01bde95c556a32747748d915bb052128770bf2a8171f8b3931dfa",
+    "086_brightness_filter/no_gray_ebm.joblib": "a3db0835366829f9dad1df67afbb563c644cf734504f430a8aed4a8263a7f9e5",
+    "086_brightness_filter/verification.json": "6664f114a745e745467d4ebfd9ada5826c6803b1049c3092ca3d88ed91e5a24c",
+    "083_backbone_challengers/manifest.csv": "40b32b18f5fad71cd4ec976b74419c795ebb63e336322c0af9ecd03b7651c7c6",
+    "085_linked_geometry/exposure_manifest.csv": "cb0d2319249bff862261d7e01723f7b2ddc44fd8b6fd5fce9f59bf47d2b44e04",
+    "085_linked_geometry/exposure_rotation.json": "026a131915fe4ce79bf2b9ece3118a3f511f4da3ba6aa134f1ac8f1da65445d2"
+  },
+  "entropy_id": "crop_percentile_entropy",
+  "entropy_bins": 32,
+  "percentiles": [
+    5,
+    95
+  ],
+  "fit": 16852,
+  "scoring": 7790,
+  "sealed_tests_accessed": false
+}

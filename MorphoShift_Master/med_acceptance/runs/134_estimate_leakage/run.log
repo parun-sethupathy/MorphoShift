@@ -1,0 +1,71 @@
+[Parallel(n_jobs=6)]: Using backend LokyBackend with 6 concurrent workers.
+[Parallel(n_jobs=6)]: Done   6 tasks      | elapsed: 13.8min
+[Parallel(n_jobs=6)]: Done  18 out of  24 | elapsed: 27.5min remaining:  9.2min
+C:\Users\prune\OneDrive\Desktop\Project II CBM\MorphoShift_Master\prelock\.venv\Lib\site-packages\sklearn\linear_model\_sag.py:348: ConvergenceWarning: The max_iter was reached which means the coef_ did not converge
+  warnings.warn(
+C:\Users\prune\OneDrive\Desktop\Project II CBM\MorphoShift_Master\prelock\.venv\Lib\site-packages\sklearn\linear_model\_sag.py:348: ConvergenceWarning: The max_iter was reached which means the coef_ did not converge
+  warnings.warn(
+C:\Users\prune\OneDrive\Desktop\Project II CBM\MorphoShift_Master\prelock\.venv\Lib\site-packages\sklearn\linear_model\_sag.py:348: ConvergenceWarning: The max_iter was reached which means the coef_ did not converge
+  warnings.warn(
+[Parallel(n_jobs=6)]: Done  24 out of  24 | elapsed: 37.5min finished
+{
+ "seed42": {
+  "macro_f1": {
+   "M": 83.13,
+   "E": 87.27,
+   "M+D": 90.19,
+   "M+Dshuf": 82.58
+  },
+  "L_primary": {
+   "value": 7.61,
+   "ci95": [
+    6.66,
+    11.42
+   ]
+  },
+  "E_minus_M": {
+   "value": 4.14,
+   "ci95": [
+    2.96,
+    7.54
+   ]
+  },
+  "Dshuf_minus_M": {
+   "value": -0.55,
+   "ci95": [
+    -0.95,
+    -0.28
+   ]
+  }
+ },
+ "repeat_seed44_random": {
+  "macro_f1": {
+   "M": 82.1,
+   "E": 88.31,
+   "M+D": 90.21,
+   "M+Dshuf": 81.26
+  },
+  "L_primary": {
+   "value": 8.95,
+   "ci95": [
+    8.06,
+    11.66
+   ]
+  },
+  "E_minus_M": {
+   "value": 6.21,
+   "ci95": [
+    5.18,
+    8.3
+   ]
+  },
+  "Dshuf_minus_M": {
+   "value": -0.84,
+   "ci95": [
+    -1.16,
+    -0.52
+   ]
+  }
+ },
+ "verdict": "material leakage signal"
+}

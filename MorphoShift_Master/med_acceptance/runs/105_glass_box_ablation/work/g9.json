@@ -1,0 +1,411 @@
+{
+ "explained_residual_variance_ratio": [
+  0.0901,
+  0.0522,
+  0.0449,
+  0.0391
+ ],
+ "residual_0": {
+  "top_correlations": [
+   {
+    "measurement": "log_crop_height",
+    "pearson": -0.128,
+    "spearman": -0.141
+   },
+   {
+    "measurement": "set_angle_mean",
+    "pearson": -0.118,
+    "spearman": -0.126
+   },
+   {
+    "measurement": "qc_touches_border",
+    "pearson": -0.099,
+    "spearman": -0.099
+   },
+   {
+    "measurement": "set_thin_count",
+    "pearson": 0.078,
+    "spearman": 0.09
+   },
+   {
+    "measurement": "mp_len_rel",
+    "pearson": 0.08,
+    "spearman": 0.089
+   },
+   {
+    "measurement": "topo_hole_area_frac",
+    "pearson": 0.034,
+    "spearman": 0.08
+   },
+   {
+    "measurement": "eq_ellipsoid_volume",
+    "pearson": -0.08,
+    "spearman": 0.001
+   },
+   {
+    "measurement": "skel_tortuosity",
+    "pearson": -0.0,
+    "spearman": -0.076
+   },
+   {
+    "measurement": "rob_skel_tortuosity",
+    "pearson": -0.023,
+    "spearman": -0.076
+   },
+   {
+    "measurement": "log_crop_width",
+    "pearson": 0.068,
+    "spearman": 0.076
+   },
+   {
+    "measurement": "tex_ring_mid",
+    "pearson": -0.07,
+    "spearman": -0.06
+   },
+   {
+    "measurement": "eq_grey_skew",
+    "pearson": -0.06,
+    "spearman": -0.066
+   },
+   {
+    "measurement": "eq_quarter_turn_mismatch",
+    "pearson": -0.042,
+    "spearman": -0.066
+   },
+   {
+    "measurement": "topo_components",
+    "pearson": -0.013,
+    "spearman": -0.063
+   },
+   {
+    "measurement": "qc_n_raw_components",
+    "pearson": -0.013,
+    "spearman": -0.063
+   }
+  ],
+  "high_class_counts": {
+   "Thalassiosira_gravida": 17,
+   "Chaetoceros_spp": 5,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 2,
+   "Centric_diatoms": 1
+  },
+  "high_median_log_crop": {
+   "log_crop_width": 6.16015625,
+   "log_crop_height": 4.828125
+  },
+  "low_class_counts": {
+   "Chaetoceros_spp": 18,
+   "Thalassionema_spp": 3,
+   "Proboscia_spp._Rhizosolenia_spp": 2,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 1,
+   "Centric_diatoms": 1
+  },
+  "low_median_log_crop": {
+   "log_crop_width": 4.57421875,
+   "log_crop_height": 4.69140625
+  }
+ },
+ "residual_1": {
+  "top_correlations": [
+   {
+    "measurement": "tex_cor_d1",
+    "pearson": 0.084,
+    "spearman": 0.069
+   },
+   {
+    "measurement": "eq_grey_mean",
+    "pearson": 0.079,
+    "spearman": 0.058
+   },
+   {
+    "measurement": "eq_grey_std",
+    "pearson": 0.066,
+    "spearman": 0.059
+   },
+   {
+    "measurement": "tex_ring_low",
+    "pearson": 0.056,
+    "spearman": 0.062
+   },
+   {
+    "measurement": "tex_con_d4",
+    "pearson": 0.056,
+    "spearman": 0.037
+   },
+   {
+    "measurement": "eq_grey_skew",
+    "pearson": 0.056,
+    "spearman": 0.054
+   },
+   {
+    "measurement": "log_crop_width",
+    "pearson": -0.032,
+    "spearman": -0.056
+   },
+   {
+    "measurement": "set_angle_mean",
+    "pearson": 0.054,
+    "spearman": 0.05
+   },
+   {
+    "measurement": "est:mirror_asymmetry_over_span",
+    "pearson": 0.001,
+    "spearman": 0.046
+   },
+   {
+    "measurement": "log_crop_height",
+    "pearson": 0.046,
+    "spearman": 0.013
+   },
+   {
+    "measurement": "prot_frac_removed",
+    "pearson": -0.045,
+    "spearman": -0.033
+   },
+   {
+    "measurement": "set_len_mean_rel",
+    "pearson": -0.033,
+    "spearman": -0.043
+   },
+   {
+    "measurement": "set_len_max_rel",
+    "pearson": -0.037,
+    "spearman": -0.043
+   },
+   {
+    "measurement": "eq_grey_entropy",
+    "pearson": 0.04,
+    "spearman": 0.034
+   },
+   {
+    "measurement": "mp_gap_frac",
+    "pearson": -0.032,
+    "spearman": -0.039
+   }
+  ],
+  "high_class_counts": {
+   "Chaetoceros_spp": 13,
+   "Pyramimonas_spp": 4,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 3,
+   "Asterionellopsis_cf._glacialis": 2,
+   "Cryptophyceae": 2,
+   "Centric_diatoms": 1
+  },
+  "high_median_log_crop": {
+   "log_crop_width": 4.57421875,
+   "log_crop_height": 4.74609375
+  },
+  "low_class_counts": {
+   "Chaetoceros_spp": 9,
+   "Prorocentrum_redfieldii": 4,
+   "Pyramimonas_spp": 3,
+   "Thalassiosira_gravida": 3,
+   "Centric_diatoms": 3,
+   "Cryptophyceae": 1,
+   "Thalassionema_spp": 1,
+   "Scrippsiella_acuminata_like": 1
+  },
+  "low_median_log_crop": {
+   "log_crop_width": 4.65234375,
+   "log_crop_height": 4.41796875
+  }
+ },
+ "residual_2": {
+  "top_correlations": [
+   {
+    "measurement": "tex_cor_d1",
+    "pearson": -0.167,
+    "spearman": -0.171
+   },
+   {
+    "measurement": "tex_cor_d4",
+    "pearson": -0.156,
+    "spearman": -0.17
+   },
+   {
+    "measurement": "tex_con_d1",
+    "pearson": 0.131,
+    "spearman": 0.143
+   },
+   {
+    "measurement": "set_thin_count",
+    "pearson": 0.11,
+    "spearman": 0.097
+   },
+   {
+    "measurement": "prot_frac_removed",
+    "pearson": -0.101,
+    "spearman": -0.055
+   },
+   {
+    "measurement": "eq_ellipsoid_volume",
+    "pearson": 0.093,
+    "spearman": -0.039
+   },
+   {
+    "measurement": "qc_area_frac_crop",
+    "pearson": -0.045,
+    "spearman": -0.089
+   },
+   {
+    "measurement": "tex_ring_low",
+    "pearson": -0.024,
+    "spearman": -0.084
+   },
+   {
+    "measurement": "tex_ring_mid",
+    "pearson": -0.078,
+    "spearman": -0.083
+   },
+   {
+    "measurement": "tex_con_d4",
+    "pearson": 0.073,
+    "spearman": 0.081
+   },
+   {
+    "measurement": "eq_mirror_mismatch",
+    "pearson": 0.004,
+    "spearman": 0.079
+   },
+   {
+    "measurement": "efd_h7",
+    "pearson": -0.078,
+    "spearman": -0.014
+   },
+   {
+    "measurement": "qc_touches_border",
+    "pearson": -0.066,
+    "spearman": -0.076
+   },
+   {
+    "measurement": "efd_h6",
+    "pearson": -0.071,
+    "spearman": 0.024
+   },
+   {
+    "measurement": "rob_efd_h6",
+    "pearson": -0.071,
+    "spearman": 0.003
+   }
+  ],
+  "high_class_counts": {
+   "Chaetoceros_spp": 20,
+   "Thalassionema_spp": 2,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 1,
+   "Asterionellopsis_cf._glacialis": 1,
+   "Hemiaulus_hauckii_Hemiaulus_sinensis": 1
+  },
+  "high_median_log_crop": {
+   "log_crop_width": 6.37109375,
+   "log_crop_height": 6.27734375
+  },
+  "low_class_counts": {
+   "Asterionellopsis_cf._glacialis": 20,
+   "Chaetoceros_spp": 5
+  },
+  "low_median_log_crop": {
+   "log_crop_width": 5.37890625,
+   "log_crop_height": 5.2421875
+  }
+ },
+ "residual_3": {
+  "top_correlations": [
+   {
+    "measurement": "eq_feret",
+    "pearson": 0.122,
+    "spearman": -0.051
+   },
+   {
+    "measurement": "eq_area",
+    "pearson": 0.103,
+    "spearman": -0.052
+   },
+   {
+    "measurement": "grid_edge_density",
+    "pearson": 0.01,
+    "spearman": -0.099
+   },
+   {
+    "measurement": "eq_ellipsoid_volume",
+    "pearson": 0.098,
+    "spearman": -0.053
+   },
+   {
+    "measurement": "est:numBlobs",
+    "pearson": -0.0,
+    "spearman": -0.097
+   },
+   {
+    "measurement": "prot_frac_removed",
+    "pearson": -0.057,
+    "spearman": -0.094
+   },
+   {
+    "measurement": "prot_n_fragments",
+    "pearson": 0.029,
+    "spearman": -0.086
+   },
+   {
+    "measurement": "log_crop_height",
+    "pearson": -0.084,
+    "spearman": -0.063
+   },
+   {
+    "measurement": "mp_cell_count",
+    "pearson": 0.082,
+    "spearman": -0.009
+   },
+   {
+    "measurement": "tex_con_d1",
+    "pearson": -0.074,
+    "spearman": -0.045
+   },
+   {
+    "measurement": "tex_ring_mid",
+    "pearson": 0.071,
+    "spearman": 0.073
+   },
+   {
+    "measurement": "set_thin_count",
+    "pearson": -0.068,
+    "spearman": -0.037
+   },
+   {
+    "measurement": "eq_grey_entropy",
+    "pearson": -0.067,
+    "spearman": -0.04
+   },
+   {
+    "measurement": "tex_ring_low",
+    "pearson": 0.065,
+    "spearman": 0.064
+   },
+   {
+    "measurement": "skel_tortuosity",
+    "pearson": 0.0,
+    "spearman": 0.062
+   }
+  ],
+  "high_class_counts": {
+   "Proboscia_spp._Rhizosolenia_spp": 21,
+   "Thalassionema_spp": 2,
+   "Chaetoceros_spp": 1,
+   "Hemiaulus_hauckii_Hemiaulus_sinensis": 1
+  },
+  "high_median_log_crop": {
+   "log_crop_width": 6.6953125,
+   "log_crop_height": 4.109375
+  },
+  "low_class_counts": {
+   "Chaetoceros_spp": 19,
+   "Asterionellopsis_cf._glacialis": 2,
+   "Hemiaulus_hauckii_Hemiaulus_sinensis": 2,
+   "Thalassionema_spp": 1,
+   "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 1
+  },
+  "low_median_log_crop": {
+   "log_crop_width": 5.44921875,
+   "log_crop_height": 5.42578125
+  }
+ }
+}

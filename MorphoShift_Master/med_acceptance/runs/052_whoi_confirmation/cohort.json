@@ -1,0 +1,28 @@
+{
+  "coverage": {
+    "Chaetoceros_spp": {
+      "n": 500,
+      "days": 354
+    },
+    "Pyramimonas_spp": {
+      "n": 500,
+      "days": 250
+    },
+    "Leptocylindrus_spp": {
+      "n": 500,
+      "days": 259
+    },
+    "Thalassionema_spp": {
+      "n": 500,
+      "days": 231
+    },
+    "Proboscia_spp._Rhizosolenia_spp": {
+      "n": 500,
+      "days": 266
+    }
+  },
+  "bad_images": 0,
+  "exact_duplicate_crops_excluded": 0,
+  "image_sha256": "0130eef0bd6b5997f22d6659568b95bfa3b50a1b80ad42e520a212f829468480",
+  "passed": true
+}

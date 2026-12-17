@@ -1,0 +1,167 @@
+{
+ "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": {
+  "scorecard_f1_cv": 28.3,
+  "full_model_f1_cv": 55.75,
+  "gap_pp": -27.45,
+  "threshold": 7,
+  "conditions": [
+   {
+    "measurement": "Area",
+    "above": 8.326,
+    "points": 2
+   },
+   {
+    "measurement": "Extent",
+    "above": 0.568,
+    "points": -5
+   },
+   {
+    "measurement": "contrast_vertical_reflection_difference",
+    "above": 0.6499,
+    "points": 2
+   },
+   {
+    "measurement": "skel_branch_pts",
+    "above": 4.0,
+    "points": 3
+   },
+   {
+    "measurement": "sym_rot_best_iou",
+    "above": 0.743,
+    "points": -4
+   }
+  ]
+ },
+ "Chaetoceros_spp": {
+  "scorecard_f1_cv": 75.67,
+  "full_model_f1_cv": 90.82,
+  "gap_pp": -15.15,
+  "threshold": 3,
+  "conditions": [
+   {
+    "measurement": "grid_edge_alignment",
+    "above": 0.2269,
+    "points": -3
+   },
+   {
+    "measurement": "grid_edge_alignment",
+    "above": 0.3505,
+    "points": -4
+   },
+   {
+    "measurement": "contrast_vertical_reflection_difference",
+    "above": 0.4369,
+    "points": 5
+   },
+   {
+    "measurement": "chain_width_minima",
+    "above": 0.0,
+    "points": 1
+   }
+  ]
+ },
+ "Leptocylindrus_spp": {
+  "scorecard_f1_cv": 51.2,
+  "full_model_f1_cv": 89.74,
+  "gap_pp": -38.54,
+  "threshold": 5,
+  "conditions": [
+   {
+    "measurement": "Eccentricity",
+    "above": 0.9911,
+    "points": 4
+   },
+   {
+    "measurement": "MinorAxisLength",
+    "above": 3.318,
+    "points": -1
+   },
+   {
+    "measurement": "texture_average_gray_level",
+    "above": 134.2,
+    "points": 1
+   },
+   {
+    "measurement": "mirror_asymmetry_over_span",
+    "above": 0.00941,
+    "points": -4
+   },
+   {
+    "measurement": "half_turn_asymmetry_over_span",
+    "above": 0.01138,
+    "points": -5
+   },
+   {
+    "measurement": "contrast_quarter_turn_difference",
+    "above": 0.8932,
+    "points": 5
+   }
+  ]
+ },
+ "Thalassiosira_gravida": {
+  "scorecard_f1_cv": 39.73,
+  "full_model_f1_cv": 93.7,
+  "gap_pp": -53.97,
+  "threshold": 6,
+  "conditions": [
+   {
+    "measurement": "Eccentricity",
+    "above": 0.8385,
+    "points": -2
+   },
+   {
+    "measurement": "Eccentricity",
+    "above": 0.9529,
+    "points": -5
+   },
+   {
+    "measurement": "Area_over_PerimeterSquared",
+    "above": 0.05238,
+    "points": 3
+   },
+   {
+    "measurement": "texture_average_gray_level",
+    "above": 113.5,
+    "points": -1
+   },
+   {
+    "measurement": "estimated_biovolume",
+    "above": 10.06,
+    "points": 2
+   },
+   {
+    "measurement": "estimated_biovolume",
+    "above": 11.03,
+    "points": 2
+   },
+   {
+    "measurement": "grid_edge_alignment",
+    "above": 0.3505,
+    "points": -1
+   }
+  ]
+ },
+ "Tenuicylindrus_belgicus": {
+  "scorecard_f1_cv": 82.74,
+  "full_model_f1_cv": 95.85,
+  "gap_pp": -13.11,
+  "threshold": 2,
+  "conditions": [
+   {
+    "measurement": "Eccentricity",
+    "above": 0.9911,
+    "points": 1
+   },
+   {
+    "measurement": "MinorAxisLength",
+    "above": 2.69,
+    "points": -5
+   },
+   {
+    "measurement": "grid_edge_alignment",
+    "above": 0.5978,
+    "points": 1
+   }
+  ]
+ }
+}

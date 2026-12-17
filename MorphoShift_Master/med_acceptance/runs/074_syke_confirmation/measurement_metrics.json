@@ -1,0 +1,82 @@
+{
+  "eligible": 832,
+  "total": 892,
+  "coverage": {
+    "Chaetoceros_spp": 0.9,
+    "Pyramimonas_spp": 0.9744897959183674
+  },
+  "metrics": {
+    "Area": {
+      "mae_iqr": 0.18410077560953234,
+      "bias_iqr": 0.1524870293198201
+    },
+    "Eccentricity": {
+      "mae_iqr": 0.45680052298490215,
+      "bias_iqr": 0.223346349927453
+    },
+    "Solidity": {
+      "mae_iqr": 0.14978601591750004,
+      "bias_iqr": -0.030962288800039275
+    },
+    "numBlobs": {
+      "mae_iqr": 0.12243562330733063,
+      "bias_iqr": 0.016476500882557876
+    },
+    "MinorAxisLength": {
+      "mae_iqr": 0.1503368644794641,
+      "bias_iqr": 0.04569221309010542
+    },
+    "Extent": {
+      "mae_iqr": 0.15790371532068231,
+      "bias_iqr": -0.03910273507914825
+    }
+  },
+  "edits": {
+    "med": {
+      "macro_f1_before": 0.9080937245916181,
+      "macro_f1_after": 0.8858543831822163,
+      "macro_f1_change": -0.02223934140940176,
+      "accuracy_before": 0.8978365384615384,
+      "accuracy_after": 0.8762019230769231,
+      "fixed": 3,
+      "broken": 21,
+      "net_fixed": -18,
+      "changed_to_other_wrong": 1,
+      "recall_after": {
+        "Chaetoceros_spp": 0.7711111111111111,
+        "Pyramimonas_spp": 1.0
+      },
+      "macro_f1_change_95": [
+        -0.03733663758236902,
+        -0.013030300561650963
+      ],
+      "net_fixed_fraction_95": [
+        -0.035812770844680195,
+        -0.01195197494495417
+      ]
+    },
+    "mixed": {
+      "macro_f1_before": 0.9411895844480114,
+      "macro_f1_after": 0.9381388073453469,
+      "macro_f1_change": -0.003050777102664437,
+      "accuracy_before": 0.9278846153846154,
+      "accuracy_after": 0.9110576923076923,
+      "fixed": 3,
+      "broken": 17,
+      "net_fixed": -14,
+      "changed_to_other_wrong": 8,
+      "recall_after": {
+        "Chaetoceros_spp": 0.8355555555555556,
+        "Pyramimonas_spp": 1.0
+      },
+      "macro_f1_change_95": [
+        -0.011780020457922558,
+        0.005223839467898669
+      ],
+      "net_fixed_fraction_95": [
+        -0.026239562657322496,
+        -0.006399235668789813
+      ]
+    }
+  }
+}

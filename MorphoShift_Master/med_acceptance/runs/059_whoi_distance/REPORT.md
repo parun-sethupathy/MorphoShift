@@ -1,0 +1,3 @@
+# Distance-based rejection
+
+On the fixed WHOI panels, none of the six distance rules met the requirement of 90% known acceptance and no more than 20% acceptance per unknown panel. Thresholds were calibrated on known images from dates excluded from fitting and scoring. The concept k-nearest-neighbor rule accepted 68.13% of neighboring diatoms and 75.99% of nuisance crops at 95.20% known acceptance. The image cosine score had the highest AUROC (0.804). Its retrospective 90%-known point still accepted 61.88% of neighboring diatoms and 61.86% of nuisances. The retrospective operating point uses scoring data and serves only to describe the trade-off. [Metrics](metrics.json)

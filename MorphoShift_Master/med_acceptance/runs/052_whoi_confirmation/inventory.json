@@ -1,0 +1,70 @@
+{
+  "revision": "89b22c10739e8ef91bde18e7d5a81c21edddba9b",
+  "rows": 97026,
+  "eligible": {
+    "Chaetoceros_spp": {
+      "n": 3544,
+      "days": 354
+    },
+    "Pyramimonas_spp": {
+      "n": 2297,
+      "days": 250
+    },
+    "Leptocylindrus_spp": {
+      "n": 1616,
+      "days": 259
+    },
+    "Thalassionema_spp": {
+      "n": 1208,
+      "days": 231
+    },
+    "Proboscia_spp._Rhizosolenia_spp": {
+      "n": 1137,
+      "days": 266
+    }
+  },
+  "overlap_ids": 2,
+  "cross_label_ids": 0,
+  "sha256": {
+    "train-0000.parquet": "5a0be6cc63dfd76a42f360a9fc885aa90dd7bddd4237b91bf846ea08bb5a4288",
+    "train-0001.parquet": "a8295b0d9fe9f081145a4f1478ca5c8a963ef6604c3c4e80203cca4b1ca17d5a",
+    "train-0002.parquet": "6e49a5643f3408da311d38048a4fb943985bf299b392f8ae107af29bea37c221",
+    "train-0003.parquet": "4ab12255537a58a3a228d16efcb75392b51de7113996c0bb73e61d127d252596",
+    "train-0004.parquet": "df6666c3a0d9a8802917a219a5da78aa04c911982e7bb25ccace282f8708c31c",
+    "train-0005.parquet": "83113aa02e82664d3d1da79a290c7d49bbe1ae08376685c198eb9973d42bb4eb",
+    "train-0006.parquet": "a9e92b0cd09310e34787155be997c0a7083e07e7c039003bbadc3220593b978a",
+    "train-0007.parquet": "34e34ee0065048f61eead8fce95d12fc9b60324a15dc06ce6827b93674252127",
+    "validation-0000.parquet": "a50922b015c5e28f72e5a1c9bdace4f9530ff581f971b66655aca2ccae8e225d",
+    "validation-0001.parquet": "581a46570592e30e9ab310e2cb57c7fe8d81ef7dad12592474041edb918a203c"
+  },
+  "mapping": {
+    "Chaetoceros_spp": [
+      "Chaetoceros",
+      "Chaetoceros_danicus",
+      "Chaetoceros_didymus",
+      "Chaetoceros_peruvianis",
+      "Chaetoceros_similis",
+      "Chaetoceros_socialis",
+      "Chaetoceros_subtilis",
+      "Chaetoceros_tenuissimus",
+      "Chaetoceros_throndsenii"
+    ],
+    "Pyramimonas_spp": [
+      "Pyramimonas",
+      "Pyramimonas_longicauda"
+    ],
+    "Leptocylindrus_spp": [
+      "Leptocylindrus",
+      "Leptocylindrus_mediterraneus"
+    ],
+    "Thalassionema_spp": [
+      "Thalassionema",
+      "pennate_Thalassionema"
+    ],
+    "Proboscia_spp._Rhizosolenia_spp": [
+      "Proboscia",
+      "Rhizosolenia"
+    ]
+  },
+  "passed": true
+}

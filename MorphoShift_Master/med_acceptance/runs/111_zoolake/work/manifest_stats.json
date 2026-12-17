@@ -1,0 +1,77 @@
+{
+ "zl_split_notes": {
+  "list_lines": {
+   "train": 12560,
+   "val": 2691,
+   "test": 2692
+  },
+  "list_unique_keys": {
+   "train": 12559,
+   "val": 2691,
+   "test": 2692
+  },
+  "keys_in_several_lists": 2,
+  "assigned_counts": {
+   "train": 12558,
+   "test": 2692,
+   "val": 2690,
+   "unassigned": 3
+  }
+ },
+ "n_members": {
+  "zl": 17943,
+  "zl2": 29499,
+  "ood": 9522
+ },
+ "split_counts": "{('ood', 'ood'): 9522, ('zl', 'test'): 2692, ('zl', 'train'): 12558, ('zl', 'unassigned'): 3, ('zl', 'val'): 2690, ('zl2', 'test'): 4425, ('zl2', 'train'): 23599, ('zl2', 'val'): 1475}",
+ "zl_classes": 35,
+ "zl2_classes": 35,
+ "ood_cells": [
+  "OOD1",
+  "OOD10",
+  "OOD2",
+  "OOD3",
+  "OOD4",
+  "OOD5",
+  "OOD6",
+  "OOD7",
+  "OOD8",
+  "OOD9"
+ ],
+ "ood_classes_not_in_zl2": [],
+ "pickle_allowed_names": [
+  [
+   "numpy.core.multiarray",
+   "_reconstruct"
+  ],
+  [
+   "numpy",
+   "ndarray"
+  ],
+  [
+   "numpy",
+   "dtype"
+  ],
+  [
+   "builtins",
+   "slice"
+  ],
+  [
+   "pandas.core.indexes.base",
+   "_new_Index"
+  ],
+  [
+   "pandas.core.series",
+   "Series"
+  ],
+  [
+   "pandas.core.internals.managers",
+   "SingleBlockManager"
+  ],
+  [
+   "pandas.core.indexes.numeric",
+   "Int64Index"
+  ]
+ ],
+ "pickle_split_order": "train, test, validation (sizes 23599, 4425, 1475)"
+}

@@ -1,0 +1,135 @@
+{
+  "rows": 892,
+  "dates": 71,
+  "cohort": [
+    {
+      "label": "Chaetoceros_spp",
+      "crops": 500,
+      "dates": 51,
+      "effective_dates": 31.486146095717896
+    },
+    {
+      "label": "Pyramimonas_spp",
+      "crops": 392,
+      "dates": 38,
+      "effective_dates": 7.180560747663551
+    },
+    {
+      "folder": "Chaetoceros_spp_chain",
+      "crops": 427,
+      "dates": 45,
+      "recall": {
+        "concept_med": 0.9063231850117096,
+        "concept_mixed": 0.8969555035128806,
+        "image_med": 0.9882903981264637,
+        "image_mixed": 0.9742388758782201
+      }
+    },
+    {
+      "folder": "Chaetoceros_spp_chain2",
+      "crops": 10,
+      "dates": 2,
+      "recall": {
+        "concept_med": 0.8,
+        "concept_mixed": 0.9,
+        "image_med": 0.9,
+        "image_mixed": 0.4
+      }
+    },
+    {
+      "folder": "Chaetoceros_spp_single",
+      "crops": 63,
+      "dates": 15,
+      "recall": {
+        "concept_med": 0.2857142857142857,
+        "concept_mixed": 0.7619047619047619,
+        "image_med": 0.42857142857142855,
+        "image_mixed": 0.9206349206349206
+      }
+    },
+    {
+      "folder": "Pyramimonas_spp",
+      "crops": 392,
+      "dates": 38,
+      "recall": {
+        "concept_med": 1.0,
+        "concept_mixed": 1.0,
+        "image_med": 1.0,
+        "image_mixed": 1.0
+      }
+    }
+  ],
+  "scores": {
+    "concept_med": {
+      "macro_f1": 0.912448770755236,
+      "accuracy": 0.9024663677130045,
+      "outside": 0.021300448430493273,
+      "precision": {
+        "Chaetoceros_spp": 1.0,
+        "Pyramimonas_spp": 0.8521739130434782
+      },
+      "recall": {
+        "Chaetoceros_spp": 0.826,
+        "Pyramimonas_spp": 1.0
+      }
+    },
+    "concept_mixed": {
+      "macro_f1": 0.9455516106460725,
+      "accuracy": 0.9327354260089686,
+      "outside": 0.0257847533632287,
+      "precision": {
+        "Chaetoceros_spp": 1.0,
+        "Pyramimonas_spp": 0.9137529137529138
+      },
+      "recall": {
+        "Chaetoceros_spp": 0.88,
+        "Pyramimonas_spp": 1.0
+      }
+    },
+    "image_med": {
+      "macro_f1": 0.9549649767104014,
+      "accuracy": 0.952914798206278,
+      "outside": 0.004484304932735426,
+      "precision": {
+        "Chaetoceros_spp": 1.0,
+        "Pyramimonas_spp": 0.9116279069767442
+      },
+      "recall": {
+        "Chaetoceros_spp": 0.916,
+        "Pyramimonas_spp": 1.0
+      }
+    },
+    "image_mixed": {
+      "macro_f1": 0.9763147452919452,
+      "accuracy": 0.9753363228699552,
+      "outside": 0.002242152466367713,
+      "precision": {
+        "Chaetoceros_spp": 1.0,
+        "Pyramimonas_spp": 0.9514563106796117
+      },
+      "recall": {
+        "Chaetoceros_spp": 0.956,
+        "Pyramimonas_spp": 1.0
+      }
+    }
+  },
+  "effects": {
+    "concept": {
+      "delta": 0.03310283989083651,
+      "paired_day_95": [
+        0.010966108816412337,
+        0.05535025332039547
+      ]
+    },
+    "image": {
+      "delta": 0.021349768581543804,
+      "paired_day_95": [
+        -0.011871772808673622,
+        0.04564972370210461
+      ]
+    }
+  },
+  "passed": true,
+  "filter_rate": 0.0,
+  "runtime_seconds": 87.68890740000643
+}

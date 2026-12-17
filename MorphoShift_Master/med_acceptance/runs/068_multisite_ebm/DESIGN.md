@@ -1,0 +1,5 @@
+# Test nonlinear heads at the same label budget
+
+Compare the run 065 mixed logistic head with an additive EBM and an EBM using run 044's three frozen interaction pairs. Each seed has the same 500 fitting ROIs, same 23 extracted concepts and five outcome groups. Use the same optimizer settings for both EBMs, no random internal validation split and a fixed iteration budget. The logistic reference decisions must replay exactly. Report all three cohorts and test the same eccentricity edit on WHOI and Red Sea. This isolates whether a different class head can use the existing measurement information more effectively.
+
+The primary diagnostic requires at least one point of unedited macro-F1 improvement with a positive acquisition-day paired lower bound on one cohort and no loss greater than one point on either of the other two. Report both EBMs regardless of results. Check that summing named terms plus the intercept reconstructs every fitted model score. These previously inspected cohorts cannot confirm a model for promotion.

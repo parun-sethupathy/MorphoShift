@@ -1,0 +1,13 @@
+{
+  "split_sha256": "cee2fa301502a8a16815a19f0e1f8afd04064cb20642797c920afd6131700161",
+  "roles": [
+    "train",
+    "development"
+  ],
+  "count": 36983,
+  "model": "frozen torchvision Swin-T ImageNet1K V1 features[:6], spatial mean",
+  "preprocessing": "grayscale ROI; median of four corners for background; 1.12x square pad; official Swin resize/crop/normalization",
+  "feature_columns": "0:384 pooled image embedding; 384:386 log1p original ROI width,height",
+  "reserved_test_evaluated": false,
+  "batch_size": 8
+}

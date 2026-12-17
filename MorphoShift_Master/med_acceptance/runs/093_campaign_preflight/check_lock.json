@@ -1,0 +1,64 @@
+{
+ "lock_sha256": {
+  "MorphoShift_Master/med_acceptance/runs/007_day_group_baseline/split_manifest.csv": true,
+  "MorphoShift_Master/med_acceptance/runs/090_prelock/bundle.json": true,
+  "MorphoShift_Master/med_acceptance/runs/090_prelock/image_only.json": true,
+  "MorphoShift_Master/med_acceptance/runs/090_prelock/image_only.joblib": true,
+  "MorphoShift_Master/prelock/data/manifest.csv": true
+ },
+ "source_md5": {
+  "MedPlanktonSet/IFCB_images.zip": true,
+  "MedPlanktonSet/FeaturesV2.zip": true,
+  "MedPlanktonSet/FeaturesV4.zip": true,
+  "MedPlanktonSet/list_of_images.csv": true
+ },
+ "bundle_sha256": {
+  "med_acceptance/runs/021_layered_grid/grid_measurements.py": true,
+  "med_acceptance/runs/023_grid_swin/extract.py": true,
+  "med_acceptance/runs/023_grid_swin/grid_models.py": true,
+  "med_acceptance/runs/026_concept_capacity/refine.py": true,
+  "med_acceptance/runs/031_capture_stress/stress.py": true,
+  "med_acceptance/runs/033_noise_filter/filter.py": true,
+  "med_acceptance/runs/043_shift_adaptation/run.py": true,
+  "med_acceptance/runs/044_noise_robustness/config.json": true,
+  "med_acceptance/runs/044_noise_robustness/matched_ebm.joblib": true,
+  "med_acceptance/runs/044_noise_robustness/noise_seed42.pt": true,
+  "med_acceptance/runs/044_noise_robustness/noise_seed43.pt": true,
+  "med_acceptance/runs/044_noise_robustness/noise_seed44.pt": true,
+  "med_acceptance/runs/044_noise_robustness/run.py": true,
+  "med_acceptance/runs/049_spatial_adapter/run.py": true,
+  "med_acceptance/runs/085_linked_geometry/concept_glossary.json": true,
+  "med_acceptance/runs/086_brightness_filter/no_gray_ebm.joblib": true,
+  "med_acceptance/runs/090_prelock/frozen_inference.py": true,
+  "prelock/cache/torch/hub/checkpoints/swin_t-704ceda3.pth": true
+ },
+ "split": {
+  "train": {
+   "crops": 27385,
+   "days": 42,
+   "classes": 15
+  },
+  "reserved_test": {
+   "crops": 11223,
+   "days": 17,
+   "classes": 15
+  },
+  "development": {
+   "crops": 9598,
+   "days": 13,
+   "classes": 15
+  }
+ },
+ "day_overlap": {
+  "train&reserved_test": 0,
+  "train&development": 0,
+  "reserved_test&development": 0
+ },
+ "unique_roi": true,
+ "reserved_rois_in_prediction_files": {},
+ "lock_flags": {
+  "med": false,
+  "da_flowcam": false
+ },
+ "all_ok": true
+}

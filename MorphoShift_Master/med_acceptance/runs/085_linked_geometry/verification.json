@@ -1,0 +1,11 @@
+{
+  "checked_class_decisions": 155800,
+  "exposure_rows": 266,
+  "verified_conditions": [
+    "clean",
+    "noise03",
+    "defocus",
+    "motion"
+  ],
+  "advance": false
+}

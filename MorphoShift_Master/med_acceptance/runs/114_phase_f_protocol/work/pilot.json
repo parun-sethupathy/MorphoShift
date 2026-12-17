@@ -1,0 +1,28 @@
+{
+ "n_crops": 200,
+ "train_only": true,
+ "a": {
+  "decode_s_per_crop": 0.008404286000004504,
+  "perturb_s_per_crop": 0.0019706494998536074,
+  "library_v1_plus_v3_s_per_crop_single_process": 1.054476558000024,
+  "swin_stage123_encode_incl_prepare_s_per_crop": 0.022579150999954434
+ },
+ "b": {
+  "stage3_blocks_only (features[5])": {
+   "batch": 8,
+   "trainable_params": 10664727,
+   "mean_s_per_step_after_warmup": 0.15699938889334186,
+   "images_per_s": 50.95561235231833,
+   "total_50_steps_s": 8.516677000152413,
+   "peak_mem_MiB": 442.00244140625
+  },
+  "stage3_blocks_plus_merge (features[4:6])": {
+   "batch": 8,
+   "trainable_params": 10961175,
+   "mean_s_per_step_after_warmup": 0.1325307733301694,
+   "images_per_s": 60.363339011611075,
+   "total_50_steps_s": 6.7388961999095045,
+   "peak_mem_MiB": 451.57177734375
+  }
+ }
+}

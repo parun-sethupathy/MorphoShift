@@ -1,0 +1,9 @@
+{
+ "fold": 0,
+ "seed": 42,
+ "n_rows": 8280,
+ "pred_differences": 0,
+ "alpha": 50.0,
+ "T": 1.0019453615546563,
+ "passed": true
+}

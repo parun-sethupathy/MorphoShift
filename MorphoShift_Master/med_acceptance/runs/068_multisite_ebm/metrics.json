@@ -1,0 +1,312 @@
+{
+  "frozen_pairs": [
+    [
+      "texture_entropy",
+      "gray_level_skew"
+    ],
+    [
+      "grid_edge_density",
+      "grid_repetition_strength"
+    ],
+    [
+      "grid_edge_alignment",
+      "grid_repetition_strength"
+    ]
+  ],
+  "cohorts": {
+    "whoi": {
+      "rows": 953,
+      "stats": {
+        "linear": {
+          "macro_f1": 0.7628754046536528,
+          "recall": {
+            "Chaetoceros_spp": 0.7259615384615384,
+            "Leptocylindrus_spp": 0.759656652360515,
+            "Proboscia_spp._Rhizosolenia_spp": 0.6346153846153846,
+            "Pyramimonas_spp": 0.8952380952380953,
+            "Thalassionema_spp": 0.7534246575342466
+          },
+          "vs_linear_95": [
+            0.0,
+            0.0
+          ],
+          "edit": {
+            "macro_f1_before": 0.7628754046536528,
+            "macro_f1_after": 0.7602872279143218,
+            "macro_f1_change": -0.002588176739330983,
+            "accuracy_before": 0.7607555089192025,
+            "accuracy_after": 0.7565582371458552,
+            "fixed": 12,
+            "broken": 16,
+            "net_fixed": -4,
+            "changed_to_other_wrong": 3,
+            "recall_after": {
+              "Chaetoceros_spp": 0.7211538461538461,
+              "Leptocylindrus_spp": 0.7510729613733905,
+              "Proboscia_spp._Rhizosolenia_spp": 0.6474358974358975,
+              "Pyramimonas_spp": 0.8809523809523809,
+              "Thalassionema_spp": 0.7534246575342466
+            },
+            "macro_f1_change_95": [
+              -0.011657449849669706,
+              0.0061442150149899994
+            ],
+            "net_fixed_fraction_95": [
+              -0.014286444639205375,
+              0.00541154886328422
+            ]
+          }
+        },
+        "additive": {
+          "macro_f1": 0.780476557746941,
+          "recall": {
+            "Chaetoceros_spp": 0.7355769230769231,
+            "Leptocylindrus_spp": 0.759656652360515,
+            "Proboscia_spp._Rhizosolenia_spp": 0.7051282051282052,
+            "Pyramimonas_spp": 0.9047619047619048,
+            "Thalassionema_spp": 0.7671232876712328
+          },
+          "vs_linear_95": [
+            -0.005698291145083398,
+            0.04177972507678273
+          ],
+          "edit": {
+            "macro_f1_before": 0.780476557746941,
+            "macro_f1_after": 0.7782200641812782,
+            "macro_f1_change": -0.0022564935656628204,
+            "accuracy_before": 0.7785939139559287,
+            "accuracy_after": 0.7785939139559287,
+            "fixed": 18,
+            "broken": 18,
+            "net_fixed": 0,
+            "changed_to_other_wrong": 9,
+            "recall_after": {
+              "Chaetoceros_spp": 0.75,
+              "Leptocylindrus_spp": 0.7896995708154506,
+              "Proboscia_spp._Rhizosolenia_spp": 0.6346153846153846,
+              "Pyramimonas_spp": 0.9095238095238095,
+              "Thalassionema_spp": 0.7671232876712328
+            },
+            "macro_f1_change_95": [
+              -0.014689765704336355,
+              0.010742455567197719
+            ],
+            "net_fixed_fraction_95": [
+              -0.011804834812864477,
+              0.012528733106252046
+            ]
+          }
+        },
+        "pairs": {
+          "macro_f1": 0.7760429583139457,
+          "recall": {
+            "Chaetoceros_spp": 0.7596153846153846,
+            "Leptocylindrus_spp": 0.7553648068669528,
+            "Proboscia_spp._Rhizosolenia_spp": 0.6794871794871795,
+            "Pyramimonas_spp": 0.8952380952380953,
+            "Thalassionema_spp": 0.7534246575342466
+          },
+          "vs_linear_95": [
+            -0.009828382120598802,
+            0.036397970606897895
+          ],
+          "edit": {
+            "macro_f1_before": 0.7760429583139457,
+            "macro_f1_after": 0.7770802580628623,
+            "macro_f1_change": 0.0010372997489166425,
+            "accuracy_before": 0.7743966421825813,
+            "accuracy_after": 0.7775445960125918,
+            "fixed": 16,
+            "broken": 13,
+            "net_fixed": 3,
+            "changed_to_other_wrong": 6,
+            "recall_after": {
+              "Chaetoceros_spp": 0.7740384615384616,
+              "Leptocylindrus_spp": 0.7896995708154506,
+              "Proboscia_spp._Rhizosolenia_spp": 0.6217948717948718,
+              "Pyramimonas_spp": 0.9,
+              "Thalassionema_spp": 0.7534246575342466
+            },
+            "macro_f1_change_95": [
+              -0.009329454005081913,
+              0.012244972626962758
+            ],
+            "net_fixed_fraction_95": [
+              -0.006993532519584624,
+              0.01432994739668104
+            ]
+          }
+        }
+      }
+    },
+    "redsea": {
+      "rows": 3111,
+      "stats": {
+        "linear": {
+          "macro_f1": 0.8231649676347492,
+          "recall": {
+            "Chaetoceros_spp": 0.9050036258158085,
+            "Leptocylindrus_spp": 0.7435897435897436,
+            "Proboscia_spp._Rhizosolenia_spp": 0.8269230769230769,
+            "Pyramimonas_spp": 0.9914602903501281,
+            "Thalassionema_spp": 0.95
+          },
+          "vs_linear_95": [
+            0.0,
+            0.0
+          ],
+          "edit": {
+            "macro_f1_before": 0.8231649676347492,
+            "macro_f1_after": 0.8193896556912398,
+            "macro_f1_change": -0.0037753119435094407,
+            "accuracy_before": 0.9151398264223722,
+            "accuracy_after": 0.9106396657023466,
+            "fixed": 4,
+            "broken": 18,
+            "net_fixed": -14,
+            "changed_to_other_wrong": 0,
+            "recall_after": {
+              "Chaetoceros_spp": 0.9006526468455403,
+              "Leptocylindrus_spp": 0.7272727272727273,
+              "Proboscia_spp._Rhizosolenia_spp": 0.8461538461538461,
+              "Pyramimonas_spp": 0.9897523484201537,
+              "Thalassionema_spp": 0.95
+            },
+            "macro_f1_change_95": [
+              -0.009083326119329488,
+              0.0018008009434627812
+            ],
+            "net_fixed_fraction_95": [
+              -0.007508612539858033,
+              -0.0020099830030043163
+            ]
+          }
+        },
+        "additive": {
+          "macro_f1": 0.8224400537767099,
+          "recall": {
+            "Chaetoceros_spp": 0.9151559100797679,
+            "Leptocylindrus_spp": 0.7668997668997669,
+            "Proboscia_spp._Rhizosolenia_spp": 0.8076923076923077,
+            "Pyramimonas_spp": 0.9906063193851409,
+            "Thalassionema_spp": 0.9375
+          },
+          "vs_linear_95": [
+            -0.019319374022173565,
+            0.023625554204320286
+          ],
+          "edit": {
+            "macro_f1_before": 0.8224400537767099,
+            "macro_f1_after": 0.8370541200931833,
+            "macro_f1_change": 0.014614066316473329,
+            "accuracy_before": 0.9218900675024108,
+            "accuracy_after": 0.9263902282224366,
+            "fixed": 33,
+            "broken": 19,
+            "net_fixed": 14,
+            "changed_to_other_wrong": 1,
+            "recall_after": {
+              "Chaetoceros_spp": 0.9108049311094997,
+              "Leptocylindrus_spp": 0.8275058275058275,
+              "Proboscia_spp._Rhizosolenia_spp": 0.7307692307692307,
+              "Pyramimonas_spp": 0.9914602903501281,
+              "Thalassionema_spp": 0.9
+            },
+            "macro_f1_change_95": [
+              -0.013739099905190977,
+              0.03088971861832212
+            ],
+            "net_fixed_fraction_95": [
+              -0.0035021161854051474,
+              0.01277433330301844
+            ]
+          }
+        },
+        "pairs": {
+          "macro_f1": 0.8227240043931626,
+          "recall": {
+            "Chaetoceros_spp": 0.9187817258883249,
+            "Leptocylindrus_spp": 0.7692307692307693,
+            "Proboscia_spp._Rhizosolenia_spp": 0.7884615384615384,
+            "Pyramimonas_spp": 0.9888983774551665,
+            "Thalassionema_spp": 0.925
+          },
+          "vs_linear_95": [
+            -0.02022713477407694,
+            0.023806397045783224
+          ],
+          "edit": {
+            "macro_f1_before": 0.8227240043931626,
+            "macro_f1_after": 0.8359890667544715,
+            "macro_f1_change": 0.013265062361308866,
+            "accuracy_before": 0.9225329476052716,
+            "accuracy_after": 0.9270331083252973,
+            "fixed": 32,
+            "broken": 18,
+            "net_fixed": 14,
+            "changed_to_other_wrong": 0,
+            "recall_after": {
+              "Chaetoceros_spp": 0.9151559100797679,
+              "Leptocylindrus_spp": 0.8158508158508159,
+              "Proboscia_spp._Rhizosolenia_spp": 0.7307692307692307,
+              "Pyramimonas_spp": 0.9923142613151152,
+              "Thalassionema_spp": 0.9
+            },
+            "macro_f1_change_95": [
+              -0.010858046215464528,
+              0.033211941598840236
+            ],
+            "net_fixed_fraction_95": [
+              -0.002681691696273531,
+              0.012638245773894987
+            ]
+          }
+        }
+      }
+    },
+    "smhi": {
+      "rows": 1456,
+      "stats": {
+        "linear": {
+          "macro_f1": 0.8947593762293804,
+          "recall": {
+            "Chaetoceros_spp": 0.858,
+            "Leptocylindrus_spp": 0.927170868347339,
+            "Proboscia_spp._Rhizosolenia_spp": 0.7575757575757576,
+            "Pyramimonas_spp": 0.986
+          },
+          "vs_linear_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "additive": {
+          "macro_f1": 0.8885387398609643,
+          "recall": {
+            "Chaetoceros_spp": 0.868,
+            "Leptocylindrus_spp": 0.9103641456582633,
+            "Proboscia_spp._Rhizosolenia_spp": 0.7171717171717171,
+            "Pyramimonas_spp": 0.988
+          },
+          "vs_linear_95": [
+            -0.022541212505491966,
+            0.023524261986901645
+          ]
+        },
+        "pairs": {
+          "macro_f1": 0.8782920510794302,
+          "recall": {
+            "Chaetoceros_spp": 0.858,
+            "Leptocylindrus_spp": 0.896358543417367,
+            "Proboscia_spp._Rhizosolenia_spp": 0.696969696969697,
+            "Pyramimonas_spp": 0.988
+          },
+          "vs_linear_95": [
+            -0.03559502411922797,
+            0.01714025042835401
+          ]
+        }
+      }
+    }
+  }
+}

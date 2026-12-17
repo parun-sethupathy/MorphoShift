@@ -1,0 +1,3 @@
+# Probe additional class information in estimation residuals
+
+Keep the six geometry slots and exact mixed training samples from run 069. Fit class probes on measured values alone, estimate-minus-measurement residuals alone, a joint vector, and a joint vector with residual rows permuted within each fitting site. Also give the six measured values a quadratic head to check whether linear capacity accounts for the difference. The residuals are diagnostic inputs that require recorded references. They are ineligible as production concepts. Evaluate two previously examined cohorts. A positive joint result against both controls supports additional predictive information in the residuals on that cohort. It does not identify the origin of that information or prove a shortcut.

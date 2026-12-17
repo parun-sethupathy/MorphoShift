@@ -1,0 +1,30 @@
+{
+  "model": "OpenCLIP ViT-B-16 OpenAI frozen image encoder",
+  "checkpoint_sha256": "52bdba61c0cb19e034fc891b15e6f15291d4c06dcceae69b772776c7bc9f8b35",
+  "open_clip_version": "4.2.1",
+  "sample_sha256": "b14f9b21c6b3930b659923d89beb7993be47901f25beadb9f92cf0bd1bba1e5e",
+  "concepts": [
+    "Area",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "FeretDiameter",
+    "MinorAxisLength",
+    "Extent",
+    "Area_over_PerimeterSquared",
+    "texture_entropy",
+    "texture_average_contrast",
+    "texture_average_gray_level"
+  ],
+  "head_source_sha256": "6539281d67755ca0a3402ad60797888dec3712321259032eed08f675576782c5",
+  "seed": 42,
+  "optimizer": "AdamW",
+  "lr": 0.0001,
+  "max_epochs": 30,
+  "patience": 7,
+  "adapter_hidden": 128,
+  "head_input": "11 named measured/proxy concepts only",
+  "text_diagnostic": "fixed prompts plus supervised Ridge calibration; not zero-shot",
+  "bounded_pilot_due_failed_oracle_gate": true,
+  "reserved_test_evaluated": false
+}

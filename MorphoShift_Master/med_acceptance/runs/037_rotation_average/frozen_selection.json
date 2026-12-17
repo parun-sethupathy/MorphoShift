@@ -1,0 +1,78 @@
+{
+  "winner": null,
+  "source_rows": 512,
+  "angles": {
+    "half_turn": [
+      0,
+      180
+    ],
+    "four_views": [
+      0,
+      90,
+      180,
+      270
+    ]
+  },
+  "mean_nmae": {
+    "clean": 0.25887407018996783,
+    "half_turn": 0.2560478967801042,
+    "four_views": 0.26813901247833694
+  },
+  "per_concept_nmae": {
+    "clean": {
+      "Area": 0.161481343320969,
+      "Eccentricity": 0.368460424052272,
+      "Solidity": 0.24692330724560324,
+      "numBlobs": 0.360215246249256,
+      "FeretDiameter": 0.11113487622819443,
+      "MinorAxisLength": 0.18217124389351583,
+      "Extent": 0.1754955381929828,
+      "Area_over_PerimeterSquared": 0.15292912743886633,
+      "texture_entropy": 0.18990001025677544,
+      "texture_average_contrast": 0.22985263224132385,
+      "texture_average_gray_level": 0.23612149409862193,
+      "mirror_asymmetry_over_span": 0.513082244217627,
+      "half_turn_asymmetry_over_span": 0.3987650874805152,
+      "quarter_turn_asymmetry_over_span": 0.2562576568602717,
+      "gray_level_skew": 0.30906991629007224,
+      "estimated_biovolume": 0.25012497497261804
+    },
+    "half_turn": {
+      "Area": 0.15922788339413127,
+      "Eccentricity": 0.3675820152297489,
+      "Solidity": 0.24507923679537758,
+      "numBlobs": 0.36146864940987605,
+      "FeretDiameter": 0.11293435619088327,
+      "MinorAxisLength": 0.1798010745346673,
+      "Extent": 0.17407733406381734,
+      "Area_over_PerimeterSquared": 0.1517871689766393,
+      "texture_entropy": 0.1812311392336678,
+      "texture_average_contrast": 0.22665106739116425,
+      "texture_average_gray_level": 0.23013043586562934,
+      "mirror_asymmetry_over_span": 0.5075654395128513,
+      "half_turn_asymmetry_over_span": 0.3955352048516644,
+      "quarter_turn_asymmetry_over_span": 0.25238111161504084,
+      "gray_level_skew": 0.30399151161760235,
+      "estimated_biovolume": 0.24732271979890563
+    },
+    "four_views": {
+      "Area": 0.16372354310298282,
+      "Eccentricity": 0.38884387079901556,
+      "Solidity": 0.24871876133449022,
+      "numBlobs": 0.3862919962489107,
+      "FeretDiameter": 0.11305750747801414,
+      "MinorAxisLength": 0.18409689738483564,
+      "Extent": 0.18364548366636327,
+      "Area_over_PerimeterSquared": 0.1584944326163706,
+      "texture_entropy": 0.209994141623611,
+      "texture_average_contrast": 0.22091108456668246,
+      "texture_average_gray_level": 0.24080407705697351,
+      "mirror_asymmetry_over_span": 0.5344590564250918,
+      "half_turn_asymmetry_over_span": 0.41809254811809743,
+      "quarter_turn_asymmetry_over_span": 0.2687173963830297,
+      "gray_level_skew": 0.31822099119735797,
+      "estimated_biovolume": 0.25215241165156366
+    }
+  },
+  "qualification": "mean NMAE improves by 3% and no individual concept worsens by more than 10%"
+}

@@ -1,0 +1,57 @@
+{
+ "n": 20,
+ "phase_f_entries": [
+  "F2",
+  "F2_TWIN"
+ ],
+ "f1_second_pass": [],
+ "failed": 0,
+ "x_shape": [
+  20,
+  386
+ ],
+ "L_shape": [
+  20,
+  24
+ ],
+ "library_nan_rate": 0.0,
+ "finite_x": true,
+ "agreement_with_run099_predictions_of_20": {
+  "LIB_R4": 19,
+  "IMG092": 20,
+  "REF044": 20,
+  "LIB_R0": 20
+ },
+ "v2_predictions": {
+  "Leptocylindrus_spp": 7,
+  "Pyramimonas_spp": 5,
+  "Centric_diatoms": 3,
+  "Cryptophyceae": 3,
+  "Chaetoceros_spp": 2
+ },
+ "statistics_path_ran": [
+  "F2_minus_F2_TWIN",
+  "F2_minus_V2",
+  "LIB_R4_minus_IMG092",
+  "V2_minus_IMG092",
+  "V2_minus_LIB_R0",
+  "V2_minus_LIB_R4",
+  "V2_minus_REF044"
+ ],
+ "frozen": {
+  "097_checked": 23,
+  "108_checked": 12,
+  "cpu_shim": {
+   "cpu_shim": [
+    "encoder",
+    "encode",
+    "forecast",
+    "restore"
+   ],
+   "cuda_available": false
+  }
+ },
+ "device": "cpu",
+ "seconds": 16,
+ "note": "smoke test on run 099 Ut\u00f6 2021 crops; not a result"
+}

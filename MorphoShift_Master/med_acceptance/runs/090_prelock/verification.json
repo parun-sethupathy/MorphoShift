@@ -1,0 +1,14 @@
+{
+  "clean": {
+    "crops": 45,
+    "max_abs_value_difference": 0.016807535588725386,
+    "filter_applied": 0,
+    "matched_class_decisions": 90
+  },
+  "noise03": {
+    "crops": 45,
+    "max_abs_value_difference": 0.015788113810117466,
+    "filter_applied": 45,
+    "matched_class_decisions": 90
+  }
+}

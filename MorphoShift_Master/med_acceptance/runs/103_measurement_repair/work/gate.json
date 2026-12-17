@@ -1,0 +1,6 @@
+{
+ "cv_macro_f1": 91.44,
+ "expected": 91.44,
+ "agreement_run101_k4": 1.0,
+ "passed": true
+}

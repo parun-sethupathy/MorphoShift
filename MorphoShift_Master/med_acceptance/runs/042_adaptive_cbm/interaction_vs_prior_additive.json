@@ -1,0 +1,7 @@
+{
+  "paired_macro_f1_gain_interval_95": [
+    -0.0009218972207219762,
+    0.008718348519451054
+  ],
+  "posthoc_matched_23_concept_comparison": true
+}

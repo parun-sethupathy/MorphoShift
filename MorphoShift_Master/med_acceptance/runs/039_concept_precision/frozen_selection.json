@@ -1,0 +1,50 @@
+{
+  "bins": null,
+  "source_validation": {
+    "0": {
+      "predicted_macro_f1": 0.8466728451947276,
+      "measured_macro_f1": 0.8353576691548857,
+      "corrected": 267,
+      "broken": 384,
+      "replacement_net": -117
+    },
+    "8": {
+      "predicted_macro_f1": 0.8374900465661052,
+      "measured_macro_f1": 0.8248817617155003,
+      "corrected": 340,
+      "broken": 405,
+      "replacement_net": -65
+    },
+    "16": {
+      "predicted_macro_f1": 0.8443494332322713,
+      "measured_macro_f1": 0.8374953858117529,
+      "corrected": 300,
+      "broken": 388,
+      "replacement_net": -88
+    }
+  },
+  "criteria": "predicted and measured macro-F1 drops <=.005, replacement net nonnegative and at least 10 better",
+  "binned_concepts": [
+    "Area",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "FeretDiameter",
+    "MinorAxisLength",
+    "Extent",
+    "Area_over_PerimeterSquared",
+    "texture_entropy",
+    "texture_average_contrast",
+    "texture_average_gray_level",
+    "mirror_asymmetry_over_span",
+    "half_turn_asymmetry_over_span",
+    "quarter_turn_asymmetry_over_span",
+    "gray_level_skew",
+    "estimated_biovolume"
+  ],
+  "direct_concepts_unchanged": [
+    "grid_edge_density",
+    "grid_edge_alignment",
+    "grid_repetition_strength"
+  ]
+}

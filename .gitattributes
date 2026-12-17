@@ -1,0 +1,2 @@
+# Keep exact bytes on every platform, so files match the SHA-256 hashes in frozen.json
+* -text

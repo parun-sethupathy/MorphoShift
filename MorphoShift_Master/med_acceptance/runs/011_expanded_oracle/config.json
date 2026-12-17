@@ -1,0 +1,22 @@
+{
+  "split_sha256": "cee2fa301502a8a16815a19f0e1f8afd04064cb20642797c920afd6131700161",
+  "V4": [
+    "Area",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "FeretDiameter",
+    "MinorAxisLength",
+    "Extent",
+    "Area_over_PerimeterSquared"
+  ],
+  "V2": [
+    "texture_entropy",
+    "texture_average_contrast",
+    "texture_average_gray_level"
+  ],
+  "feature_choice": "named shape, component, size and image-contrast measurements chosen without category scores",
+  "transforms": "log1p Area, numBlobs, FeretDiameter, MinorAxisLength; others raw",
+  "oracle_gate": "additive EBM development macro-F1 at least 0.867, within 0.10 of fixed image-only macro-F1 0.967",
+  "reserved_test_evaluated": false
+}

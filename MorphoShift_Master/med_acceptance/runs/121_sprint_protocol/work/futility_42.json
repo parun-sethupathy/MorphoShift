@@ -1,0 +1,23 @@
+{
+ "rules_seed42": {
+  "1_seed42_gain_ge_0.30": true,
+  "2_seed44_gain_gt_0": null,
+  "3_seed42_lower_bound_gt_-0.25": true,
+  "4_fixes_gt_breaks_seed42": true,
+  "5_noise03_drop_rise_le_0.50": false,
+  "6_residual_share_le_10pct": true
+ },
+ "failed": [
+  "5_noise03_drop_rise_le_0.50"
+ ],
+ "run_seed44": false,
+ "seed42_gain_pp": 0.6636928552386223,
+ "ci": [
+  0.4067995884415884,
+  1.0990669183778268
+ ],
+ "fixes": 641,
+ "breaks": 400,
+ "noise03_drop_rise_pp": 2.349933437034622,
+ "residual_share": 0.052823505183705086
+}

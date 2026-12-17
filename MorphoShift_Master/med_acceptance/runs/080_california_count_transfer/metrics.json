@@ -1,0 +1,350 @@
+{
+  "fit": {
+    "all": {
+      "crops": 4000,
+      "dates": 178,
+      "genera": [
+        "chaetoceros",
+        "pseudo-nitzschia",
+        "skeletonema",
+        "thalassiosira"
+      ]
+    },
+    "other_genera": {
+      "crops": 3000,
+      "dates": 156,
+      "genera": [
+        "chaetoceros",
+        "skeletonema",
+        "thalassiosira"
+      ]
+    }
+  },
+  "overall": {
+    "crops": 301,
+    "dates": 45,
+    "arms": {
+      "all": {
+        "scores": {
+          "pooled": {
+            "n": 301,
+            "mae": 0.6793362809178045,
+            "bias": -0.13703396470839796,
+            "spearman": 0.7562651441837729,
+            "exact_rounded": 0.5049833887043189,
+            "within_one_rounded": 0.920265780730897
+          },
+          "median": {
+            "n": 301,
+            "mae": 1.2956810631229236,
+            "bias": 1.1029900332225913,
+            "spearman": null,
+            "exact_rounded": 0.2591362126245847,
+            "within_one_rounded": 0.4850498338870432
+          },
+          "size": {
+            "n": 301,
+            "mae": 0.941338590118325,
+            "bias": 0.7991747189197208,
+            "spearman": 0.6719623141010973,
+            "exact_rounded": 0.34219269102990035,
+            "within_one_rounded": 0.8272425249169435
+          }
+        },
+        "stronger_simple_control": "size",
+        "relative_mae_gain": 0.2783295107104736,
+        "paired_mae_gain_95": {
+          "median": [
+            0.48882903805220673,
+            0.8237425331300235
+          ],
+          "size": [
+            0.0938420787679891,
+            0.3543676045380804
+          ]
+        },
+        "passing": true
+      },
+      "other_genera": {
+        "scores": {
+          "pooled": {
+            "n": 301,
+            "mae": 0.8094772718277484,
+            "bias": 0.5041588378507037,
+            "spearman": 0.6858486161604364,
+            "exact_rounded": 0.38870431893687707,
+            "within_one_rounded": 0.9003322259136213
+          },
+          "median": {
+            "n": 301,
+            "mae": 1.2956810631229236,
+            "bias": 1.1029900332225913,
+            "spearman": null,
+            "exact_rounded": 0.2591362126245847,
+            "within_one_rounded": 0.4850498338870432
+          },
+          "size": {
+            "n": 301,
+            "mae": 3.9304240385339817,
+            "bias": 3.9304240385339817,
+            "spearman": 0.8303199809106847,
+            "exact_rounded": 0.0,
+            "within_one_rounded": 0.013289036544850499
+          }
+        },
+        "stronger_simple_control": "median",
+        "relative_mae_gain": 0.3752495927688403,
+        "paired_mae_gain_95": {
+          "median": [
+            0.380397962296277,
+            0.60599897953155
+          ],
+          "size": [
+            2.621057585248653,
+            3.3961296964637646
+          ]
+        },
+        "passing": true
+      }
+    }
+  },
+  "by_instrument": {
+    "IFCB104": {
+      "crops": 89,
+      "dates": 24,
+      "arms": {
+        "all": {
+          "scores": {
+            "pooled": {
+              "n": 89,
+              "mae": 0.6812614765060082,
+              "bias": 0.28885759262556443,
+              "spearman": 0.5290035618226856,
+              "exact_rounded": 0.6629213483146067,
+              "within_one_rounded": 0.8876404494382022
+            },
+            "median": {
+              "n": 89,
+              "mae": 1.5168539325842696,
+              "bias": 1.4943820224719102,
+              "spearman": null,
+              "exact_rounded": 0.07865168539325842,
+              "within_one_rounded": 0.4157303370786517
+            },
+            "size": {
+              "n": 89,
+              "mae": 0.699170362746136,
+              "bias": 0.5619170970869444,
+              "spearman": 0.4123663308773323,
+              "exact_rounded": 0.5280898876404494,
+              "within_one_rounded": 0.898876404494382
+            }
+          },
+          "stronger_simple_control": "size",
+          "relative_mae_gain": 0.025614481383030796,
+          "paired_mae_gain_95": {
+            "median": [
+              0.5881415521564649,
+              1.0864598606585731
+            ],
+            "size": [
+              -0.1831600695581912,
+              0.19427083640174916
+            ]
+          },
+          "passing": false
+        },
+        "other_genera": {
+          "scores": {
+            "pooled": {
+              "n": 89,
+              "mae": 1.1550488806842418,
+              "bias": 1.0814781014838915,
+              "spearman": 0.497828895955086,
+              "exact_rounded": 0.2696629213483146,
+              "within_one_rounded": 0.7640449438202247
+            },
+            "median": {
+              "n": 89,
+              "mae": 1.5168539325842696,
+              "bias": 1.4943820224719102,
+              "spearman": null,
+              "exact_rounded": 0.07865168539325842,
+              "within_one_rounded": 0.4157303370786517
+            },
+            "size": {
+              "n": 89,
+              "mae": 3.3705480548563114,
+              "bias": 3.3705480548563114,
+              "spearman": 0.6028259534391881,
+              "exact_rounded": 0.0,
+              "within_one_rounded": 0.0449438202247191
+            }
+          },
+          "stronger_simple_control": "median",
+          "relative_mae_gain": 0.23852333051187014,
+          "paired_mae_gain_95": {
+            "median": [
+              0.10916775698014407,
+              0.6369838336358467
+            ],
+            "size": [
+              1.868161862486052,
+              2.5149084419740744
+            ]
+          },
+          "passing": true
+        }
+      }
+    },
+    "IFCB161": {
+      "crops": 209,
+      "dates": 19,
+      "arms": {
+        "all": {
+          "scores": {
+            "pooled": {
+              "n": 209,
+              "mae": 0.6810302306590468,
+              "bias": -0.3240639781267449,
+              "spearman": 0.8473803869780259,
+              "exact_rounded": 0.4354066985645933,
+              "within_one_rounded": 0.9330143540669856
+            },
+            "median": {
+              "n": 209,
+              "mae": 1.186602870813397,
+              "bias": 0.9186602870813397,
+              "spearman": null,
+              "exact_rounded": 0.3397129186602871,
+              "within_one_rounded": 0.5215311004784688
+            },
+            "size": {
+              "n": 209,
+              "mae": 1.0530524148901244,
+              "bias": 0.9070132731757087,
+              "spearman": 0.7872024059685557,
+              "exact_rounded": 0.2583732057416268,
+              "within_one_rounded": 0.7942583732057417
+            }
+          },
+          "stronger_simple_control": "size",
+          "relative_mae_gain": 0.35327983580940214,
+          "paired_mae_gain_95": {
+            "median": [
+              0.38257708014751096,
+              0.6871307737613984
+            ],
+            "size": [
+              0.24488851204042014,
+              0.45423253678889125
+            ]
+          },
+          "passing": true
+        },
+        "other_genera": {
+          "scores": {
+            "pooled": {
+              "n": 209,
+              "mae": 0.6634648245487487,
+              "bias": 0.2586818403034119,
+              "spearman": 0.8128659061267411,
+              "exact_rounded": 0.4354066985645933,
+              "within_one_rounded": 0.9569377990430622
+            },
+            "median": {
+              "n": 209,
+              "mae": 1.186602870813397,
+              "bias": 0.9186602870813397,
+              "spearman": null,
+              "exact_rounded": 0.3397129186602871,
+              "within_one_rounded": 0.5215311004784688
+            },
+            "size": {
+              "n": 209,
+              "mae": 4.195671188845931,
+              "bias": 4.195671188845931,
+              "spearman": 0.8713575792608951,
+              "exact_rounded": 0.0,
+              "within_one_rounded": 0.0
+            }
+          },
+          "stronger_simple_control": "median",
+          "relative_mae_gain": 0.4408703696343207,
+          "paired_mae_gain_95": {
+            "median": [
+              0.4404906929267042,
+              0.6490643148556359
+            ],
+            "size": [
+              3.1784560755041222,
+              3.717528382369408
+            ]
+          },
+          "passing": true
+        }
+      }
+    }
+  },
+  "by_count": {
+    "1\u20132": {
+      "crops": 147,
+      "dates": 37,
+      "all_pooled": {
+        "n": 147,
+        "mae": 0.5062301596816705,
+        "bias": 0.4752011315352252,
+        "spearman": 0.0745394155591018,
+        "exact_rounded": 0.673469387755102
+      },
+      "other_genera_pooled": {
+        "n": 147,
+        "mae": 1.0000315774865702,
+        "bias": 0.9832926291186793,
+        "spearman": 0.10289680191310793,
+        "exact_rounded": 0.19047619047619047
+      }
+    },
+    "3\u20134": {
+      "crops": 139,
+      "dates": 28,
+      "all_pooled": {
+        "n": 139,
+        "mae": 0.6732380716063135,
+        "bias": -0.5368165077923013,
+        "spearman": 0.5253385241278333,
+        "exact_rounded": 0.37410071942446044
+      },
+      "other_genera_pooled": {
+        "n": 139,
+        "mae": 0.5046205091819489,
+        "bias": 0.2265582993733797,
+        "spearman": 0.34143391011059315,
+        "exact_rounded": 0.6330935251798561
+      }
+    },
+    "5+": {
+      "crops": 15,
+      "dates": 11,
+      "all_pooled": {
+        "n": 15,
+        "mae": 2.432286341985067,
+        "bias": -2.432286341985067,
+        "spearman": 0.3295865939026823,
+        "exact_rounded": 0.06666666666666667
+      },
+      "other_genera_pooled": {
+        "n": 15,
+        "mae": 1.7670510768890382,
+        "bias": -1.618920660018921,
+        "spearman": -0.2857687230370078,
+        "exact_rounded": 0.06666666666666667
+      }
+    }
+  },
+  "overlapping_days_excluded": [],
+  "manifest_sha256": "338b5c355fbfd41395bcf798effa202b5813516bc6654117a185e0b28a6dd2d1",
+  "source_manifest_sha256": "747972759073b468132a96f1e18b5ee8a93c2fd0517b1412b42e3cca4825107a",
+  "spatial_capture_sha256": "d058b86cf4d52945b2b80a2b05b3c13f58fdee83220c27dc6a92739215866acc",
+  "count_recipe_sha256": "277a18928d8d3f3bcb590896c64d349381232817b88fe3b3e239f770ed7af083"
+}

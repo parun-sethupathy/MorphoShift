@@ -1,0 +1,169 @@
+{
+ "model": "v3 = A0+A4+A6+A5 (our model)",
+ "image_head": "IMG092+A6",
+ "run": "122_v3_freeze",
+ "frozen": "2026-12-11 02:03",
+ "selection_label": "selected after seeing results",
+ "paths_relative_to": "the folder above the repository",
+ "files": {
+  "MorphoShift_Master/med_acceptance/runs/122_v3_freeze/AMENDMENT.md": "ef31c21ff0d00367e44d342d2c6b949a61264848f0a201f6b64820dd15a6fe1e",
+  "MorphoShift_Master/med_acceptance/runs/122_v3_freeze/run.py": "95b18294b93ff27b2d0bf085318d23a3b9b1f7b497796d1b3b23b1b3c22acb2a",
+  "MorphoShift_Master/med_acceptance/runs/122_v3_freeze/v3_bundle.joblib": "ac49a47e7958e7ae975cce695de95c6813d418997b54c63a44829e6f69debbcc",
+  "MorphoShift_Master/med_acceptance/runs/122_v3_freeze/image_head.joblib": "bf10faa3115eb6d888266067fc3d65ca44dca45baba997cc6bb9e87be9d9f161",
+  "MorphoShift_Master/med_acceptance/runs/122_v3_freeze/v3_estimator_seed42.pt": "48bcdf26ca02887959a7999112f895cd376f4af889df236b0def4d53fe069391",
+  "MorphoShift_Master/med_acceptance/runs/122_v3_freeze/v3_estimator_seed43.pt": "5595b78eb79c597fd068916c87f75c89437273d85bd211b86fb1ed48b5a95a43",
+  "MorphoShift_Master/med_acceptance/runs/122_v3_freeze/v3_estimator_seed44.pt": "95698e76c0d42acae88eb7fcf0eb0296c866ad6abe72dbc8bf3f7b1443b6d6fa",
+  "MorphoShift_Master/med_acceptance/dataset_path.py": "6272878ed03e5950181997dfb870b0c8b0b2db07ff68a3426cb58fc7883adf68",
+  "MorphoShift_Master/med_acceptance/feature_baseline.py": "9ff8400d0bd127e1d2b624a82d131507c1e6c8b19e6eefadeee1619db5d694e3",
+  "MorphoShift_Master/med_acceptance/runs/020_concept_repair/concept_repair.py": "73958d1d40ebb4233a6465f0bf172fefe323bc050e18537aeacb161effd95be6",
+  "MorphoShift_Master/med_acceptance/runs/021_layered_grid/grid_measurements.py": "3f7f0e8ff3ebd82922b99ca4290f3d63c3346c192513a1674023fe90a4e589f3",
+  "MorphoShift_Master/med_acceptance/runs/023_grid_swin/evaluate.py": "50d71ef92923c3ee6c8153526e990d4288b73f9b61f0a3ff1d3254e511da370a",
+  "MorphoShift_Master/med_acceptance/runs/023_grid_swin/extract.py": "0f2694f44eefbe3ad12148ac11bc89f3c4a311d10f54198fa2bdacaa26055c32",
+  "MorphoShift_Master/med_acceptance/runs/023_grid_swin/grid_models.py": "b75d2ebc1593fca9db00f64d542598ed974c28326d7d4c8d24fff8e9e205eb2c",
+  "MorphoShift_Master/med_acceptance/runs/025_full_direct/scale.py": "e41be5dfe8da10345d801601f384a9fc5d0abaa4b9d5f9722e5d169964077457",
+  "MorphoShift_Master/med_acceptance/runs/026_concept_capacity/refine.py": "bb7091cf81fe8fd786fa07cbc0f6169e771d908fed3038116612b884f23bd961",
+  "MorphoShift_Master/med_acceptance/runs/030_head_tradeoff/compare.py": "d3cb31c5ea465b037ea4efae22b5e627f1aa7762a7f7245a62fcfc48d2b4daea",
+  "MorphoShift_Master/med_acceptance/runs/031_capture_stress/stress.py": "154c8ea6663712c7949bbfc7c69574ebec2cecfa5baebb9c27583368e100bdf9",
+  "MorphoShift_Master/med_acceptance/runs/033_noise_filter/filter.py": "1ed11d6ece178433a0ac427efc60f7f770e6aabfc6c440dd7cce0e0d5882ee1c",
+  "MorphoShift_Master/med_acceptance/runs/034_inference/predict.py": "5e9a6e9bfb8d77274a6cf76137d11f036b7183c7bb106cd1b3da426b14e27013",
+  "MorphoShift_Master/med_acceptance/runs/042_adaptive_cbm/run.py": "54d41e75887a628d1039b92c5bf9259e1958eed65a3fb6bedeac4ccae0baff8f",
+  "MorphoShift_Master/med_acceptance/runs/043_shift_adaptation/run.py": "ef88c705b8d5d214ca2eb1ec86afda1ee5ff0a1e054d409a0b98497fe156f51e",
+  "MorphoShift_Master/med_acceptance/runs/044_noise_robustness/run.py": "2295c598df4df68978bb3c152ef95f8d9c59742b640ea6c4e467d31958776484",
+  "MorphoShift_Master/med_acceptance/runs/049_spatial_adapter/run.py": "8808cbd3979ba77a67facf4975fd150f8595dac3a05fd2b93a4b487c190f4c15",
+  "MorphoShift_Master/med_acceptance/runs/094_concept_information/run.py": "044e83ce77b89c5fad6e7bb0aac00af5ce754369676380c96144ae32c7421fbf",
+  "MorphoShift_Master/med_acceptance/runs/097_reserved_test/evaluate.py": "ed22580f99ee8876fcd4d3d1c34f5571005dee74b1a29d58dd0a70b81b6a8aa4",
+  "MorphoShift_Master/med_acceptance/runs/103_measurement_repair/library_v3.py": "b1467b7273cb437b9f315e4c3f1c3f6ce445257aca052558f0460c4a37019394",
+  "MorphoShift_Master/med_acceptance/runs/103_measurement_repair/run.py": "c059808b13152a20e04efdc86f52f426b476af4ca6ccbcaf9d492a54efa6e73e",
+  "MorphoShift_Master/med_acceptance/runs/105_glass_box_ablation/run.py": "3ec9b43edc9b0fd19ec9e16d96bad08f22f4c6837e86cd1f15f7b16270d22e6f",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/run.py": "8d112d6217abd0e2b9fa64927d6bc8838672f50d2fc61f14952908d2ee11a1e8",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/run_a5.py": "6784868559c9ec4d5f86ae09cdc29692995dc0d9050659ef8e69c007e80d79cc",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/run_a6.py": "13b8f1b616a6317c52c38a32b268711e2bb0d41f942b349f02280c6696f21b5e",
+  "MorphoShift_Master/morphoshift/__init__.py": "b0d4e587268cfcda1a272fde48bf296a223964ecbf9de773ac98d74054371e79",
+  "MorphoShift_Master/morphoshift/arms.py": "9e970428124834784a932efc18b17c3013644b66ccf029659426fa6547eed910",
+  "MorphoShift_Master/morphoshift/data.py": "e3c3fd2c24e33fe605ec4897eb4f6769b2f8e6b1b84ffcb0c84d6a55e2529391",
+  "MorphoShift_Master/morphoshift/families.py": "f60c2c3c663e6fe58c13cd218f0fc238715a7a9b9d1ea8102901fb5523c941ae",
+  "MorphoShift_Master/morphoshift/folds.py": "303bc3cfa3179bf92e8ff85e4ffeba22cae30f033eaee0df2183ef7fa6f8db4e",
+  "MorphoShift_Master/morphoshift/io.py": "486547a4afc8078621f33b12cefd5adf287d55043d424d65b727b16f85f5f4fe",
+  "MorphoShift_Master/morphoshift/measure.py": "55c340d2ce203ebbe9d14385232441ff11d75c91e416262c728cf0d6691768dc",
+  "MorphoShift_Master/morphoshift/metrics.py": "e4bb3c29fd66d383d6186b5d051a0a9c72c40d55e4424831e16200f214515871",
+  "MorphoShift_Master/morphoshift/models.py": "bbdb047f228f002cc19b2a35ed8dc3a60d3a957c2e71f0fe749756877128b9be",
+  "MorphoShift_Master/morphoshift/offsets.py": "45e54a2b1f97147d83886216e2c92048be20aaed358f96e0417a6d5253981957",
+  "MorphoShift_Master/morphoshift/outside.py": "4dbe8943722a0bce8cd320666f0e26fbd6b63a1cbd99247c49ef8bb46817bc6b",
+  "MorphoShift_Master/morphoshift/views.py": "d5b33a9c68acc525a7a407fd738c0d812a9cc388cac68f8f38c94684276d3289",
+  "research/novelty_search/step3/library.py": "56867d331c1454a4d95ac9cd0e411ccceb16e9413ef1d13db011f3ad61242d2c",
+  "research/novelty_search/step3/pilots.py": "deb069a8642820b45e92492e7d5a49e2e4556b26ed9ef95022e0e70d5adefd44"
+ },
+ "inputs": {
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/cache/a8_42_0.npz": "38e9e537278916ec42f5adde6515ed76fba1a0b43c3467452f9b2603a52d17a5",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/cache/a8_42_1.npz": "79363ee4870f5c27a971aff249f7329dabb4d212a4589d046277a2276d26f0ce",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/cache/a8_42_2.npz": "1a2e97cf3bf25bb3e9337a2f7c51215a6d16e1fa393bfbed8291a55f9c78276b",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/cache/a8_42_3.npz": "9f13a7e55af1380d0211885bc7497ac62c8c1991ab4a0cdb982c41cd19dbc933",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/cache/a8_42_4.npz": "eaac9847f4e504acc4a51b57ef68fddfb218c5b09e0f927b8fcf489a70a32a5f",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/cache/est_42_0.npz": "0f25ae19250c58f40931f1fefa2bf0c368087c002a90b9fe350073d7ce02bf18",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/cache/a6_IMG092_42_0.npz": "db08d1c1b26472090bd8d8cef6bc5c21736f2e62d532bdbbeb1af61809b240d9",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/x8.npz": "76d6c9eb4b9cf4a5b7280cdd080bda20007c8e97ea9bd4ffd2af7ed54a37e484",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/x8_panel_noise03.npz": "feb67a01314a49665424a7be6e92bd5d5fce523f4dd88a5a19718639b0987c1a",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/x8_aug.npz": "207913524770a64f96f2659a82a34feca3add1f550a1f4bcf6897811488faee7",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/extract_a6.json": "b748f994dc56ebc066085da09f03cf3edfe713c231e55c411418b397f36fcff7",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/measured_inputs.npz": "a3b2cb747088fb3d0dacd9654e402899419e2b96a031d3999649ef9a0cb9ebbc",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/measured_noise03.npz": "3fc49daf4d78fa5aa238fc4ce1f3b99c5d8f1fd9f5a2f8af13ca4dd606e890ed",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/agreement.json": "ba53e2153c38c51f9f8fd3cca593907e750135d7ac04fd554834f9819e29242c",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/work/checks.json": "3209152a93a0e7e7ef8522115616e06c514445b6257804b45558ba5b5b135340",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/folds.json": "c5356a61e2301e99cd34e64b4dcd360f354eb0b747b41c2e85e45014b566a6db",
+  "MorphoShift_Master/med_acceptance/runs/121_sprint_protocol/metrics_a8.json": "bb744143e9d96f6d3d80d18425b5784cd55b694b004c1e0f9e4fddc88a39462a",
+  "MorphoShift_Master/med_acceptance/runs/122_v3_freeze/work/est_full.npz": "e3bbe93b227a297b7db81807c9495d097067bb101c8bd6a14b4232faab8a4f77",
+  "MorphoShift_Master/med_acceptance/runs/122_v3_freeze/work/equiv_clean.npz": "ae2eb13b02399a995ddd2a1c3510cdbc7d08c9aca794a0b364c7cb898f383f61",
+  "MorphoShift_Master/med_acceptance/runs/122_v3_freeze/work/equiv_noise03.npz": "8d6473996649560ed29916dd988b8ad08d1127dd51c2f0240908ff9c6a648dd7",
+  "MorphoShift_Master/med_acceptance/runs/122_v3_freeze/work/g8_corr.json": "d1029768f5ad6231af81559e6f1ab477909209c2ee200225c9537bf02de1334b"
+ },
+ "checks": {
+  "1_reproduction": {
+   "n_rows": 8280,
+   "n_noise_rows": 5134,
+   "rows_equal": true,
+   "pred_differences": 0,
+   "pre_offset_pred_differences": 0,
+   "noise03_pred_differences": 0,
+   "max_abs_proba_diff": 0.0,
+   "bundle_path_pred_differences": 0,
+   "bundle_path_max_abs_proba_diff": 0.0,
+   "image_head": {
+    "rows_equal": true,
+    "pred_differences": 0,
+    "max_abs_proba_diff": 0.0
+   },
+   "passed": true
+  },
+  "n_rows": 36983,
+  "n_days": 55,
+  "estimator": {
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "device": "cuda",
+   "reload_max_abs_diff": 0.0
+  },
+  "model_shape": {
+   "n_terms": 60,
+   "n_pairs": 10,
+   "pairs": [
+    "MinorAxisLength & texture_entropy",
+    "MinorAxisLength & grid_edge_alignment",
+    "MinorAxisLength & efd_entropy",
+    "texture_entropy & skel_len_rel",
+    "mirror_asymmetry_over_span & skel_branch_pts",
+    "grid_edge_density & grid_repetition_strength",
+    "grid_edge_density & skel_len_rel",
+    "grid_edge_alignment & grid_repetition_strength",
+    "grid_repetition_strength & efd_h4",
+    "grid_repetition_strength & efd_h6"
+   ],
+   "pairs_allowed": true,
+   "declared_curves_present": 10,
+   "declared_curves_non_monotonic": 0,
+   "check_binning_passed": true,
+   "seconds": 856.9978356361389
+  },
+  "offsets": {
+   "values": {
+    "Asterionellopsis_cf._glacialis": -1.2,
+    "Centric_diatoms": 1.3,
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": -1.4,
+    "Chaetoceros_spp": 0.1,
+    "Cryptophyceae": -1.2,
+    "Haslea_silbo": 0.9,
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": -1.4,
+    "Leptocylindrus_spp": 0.0,
+    "Proboscia_spp._Rhizosolenia_spp": -0.1,
+    "Prorocentrum_redfieldii": -1.4,
+    "Pyramimonas_spp": 0.0,
+    "Scrippsiella_acuminata_like": -0.9,
+    "Tenuicylindrus_belgicus": -1.1,
+    "Thalassionema_spp": -0.7,
+    "Thalassiosira_gravida": -0.8
+   },
+   "oof_macro_f1_before": 93.1214197834053,
+   "oof_macro_f1_after_in_sample_for_offsets": 94.29456680844841
+  },
+  "image_head": {
+   "rows_fitted": 41983,
+   "aug_views": 5000,
+   "iterations": 121
+  },
+  "in_sample_sanity_only": {
+   "cross_fitted_estimates": {
+    "macro_f1": 96.27169961059808,
+    "macro_f1_without_offsets": 95.30134959467405
+   },
+   "final_estimator": {
+    "macro_f1": 96.47637581281522,
+    "macro_f1_without_offsets": 95.64641065655228
+   },
+   "image_head_macro_f1": 98.99083426569925
+  }
+ },
+ "held_out_evaluated": false,
+ "reserved_accessed": false
+}

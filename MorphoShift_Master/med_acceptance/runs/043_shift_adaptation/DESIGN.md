@@ -1,0 +1,15 @@
+# Prospective synthetic acquisition shift pilot
+
+Keep the provisional 23-concept EBM and the earlier 19-concept EBM frozen. This experiment asks whether numeric concept offsets learned from unlabeled earlier images improve later predictions. It tests a limited version of CONDA's concept score alignment idea. The classifier, concept vocabulary, and weights stay fixed. The official method also adapts the classifier and adds a residual concept branch. [CONDA paper](https://proceedings.iclr.cc/paper_files/paper/2025/file/df334022279996b07e0870a629c18857-Paper-Conference.pdf)
+
+## Split and controls
+
+- Sort the 13 existing Med development station-days by date and station-day ID. Use the first four days (3,188 images) for unlabeled calibration. Score the remaining nine days (6,410 images, 15 classes). Reuse the same image IDs and split across clean, Gaussian noise with SD 0.03 on [0,1], and contrast reduced to 75% around the image border median with Gaussian blur radius 0.7 px. Both reserved sets remain sealed.
+- Generate clean source reference statistics from concept forecasts on the existing 7,790 held-out source images. Fit those source forecasting models on the separate 19,595 source fitting images. For target calibration, pass only concept arrays and source aggregate statistics. Freeze offsets before scoring data is encoded or scored.
+- Score frozen 19 and 23 concepts, the 23-concept model with the existing fixed local noise filter, that same filtered vector with a marginal median offset, and that same filtered vector with a pseudo-class median offset. The latter uses frozen model confidence at least 0.70, at least 20 source and target cases per pseudo-class, and at least three usable pseudo-classes. Take the median offset across usable pseudo-classes and use one fixed per-concept shift on all scoring cases. Zero offsets when support is insufficient.
+- Include a paired clean-anchor diagnostic that can use clean copies of the calibration images. This is privileged calibration information relative to both unlabeled alignment arms. Keep it separate when choosing a general adaptation method.
+- Apply half the estimated offset, capped at 0.5 source-training IQR in either direction, to the 16 estimated values only. Clamp only coordinates with active offsets to the source training range. Leave the seven calculated measurements exactly as in the matching filtered control. Clean is a sham adaptation check.
+
+## Success and interpretation
+
+A general adaptation method needs at least 0.005 macro-F1 above the filter control on both shifts, lower mean normalized error on the 16 estimated measurements on both shifts, and no more than 0.005 clean macro-F1 loss. Report per-class results, offset magnitudes and support, overall accuracy, concept errors and paired station-day intervals. The calibration days have an uneven class mix, and the scoring days come from the previously used Med development partition. Treat this as a controlled synthetic shift check. Keep the frozen inference configurations in place.

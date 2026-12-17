@@ -1,0 +1,55 @@
+{
+ "n": 20,
+ "labels": [
+  "Aphanizomenon_flosaquae",
+  "Apocalathium_malmogiense",
+  "Chrysotila_roscoffensis",
+  "Diatoma_tenuis"
+ ],
+ "failed": 0,
+ "x_shape": [
+  20,
+  386
+ ],
+ "L_shape": [
+  20,
+  24
+ ],
+ "library_nan_rate": 0.0,
+ "finite_x": true,
+ "in_sample_macro_f1": {
+  "V2": 0.949,
+  "LIB_D": 0.949,
+  "R4": 0.949,
+  "IMG": 1.0
+ },
+ "paired_keys": [
+  "LIB_D_minus_IMG",
+  "R4_minus_IMG",
+  "V2_minus_IMG",
+  "V2_minus_LIB_D",
+  "V2_minus_R4"
+ ],
+ "split_stats": {
+  "cs_fit": 11209,
+  "cs_early_stop": 1978,
+  "fc_test": 17808,
+  "train_sha_in_test": 0
+ },
+ "frozen": {
+  "097_checked": 23,
+  "108_checked": 12,
+  "cpu_shim": {
+   "cpu_shim": [
+    "encoder",
+    "encode",
+    "forecast",
+    "restore"
+   ],
+   "cuda_available": false
+  }
+ },
+ "device": "cpu",
+ "seconds": 22,
+ "note": "smoke test on 20 CytoSense source crops, fitted and scored in-sample; not a result"
+}

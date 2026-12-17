@@ -1,0 +1,94 @@
+{
+ "started": "2026-12-06 15:31:18",
+ "cap": null,
+ "seed": 42,
+ "run111_py_sha256": "31c11affd3a8c1f60212351677a4b5ae3b69f7e5fb306654cec839229248b7a9",
+ "amendment_sha256": "d1375ee0706944c965500c26396a4ceef1b5f19588d8f46c022c35d446677bd2",
+ "protocol_sha256": "05c61b4279cbaf99d7c9121433a8e6727b083a7b839429a45e5b8f2d8bfe7a37",
+ "hashes": {
+  "zl_sha256": "ce038e19af73dd5aff0beb9ed0dc012bb0314efeb341337667b62d1e1c383d4f",
+  "zl2_sha256": "beea09a012053bda3748a9619357be5385ec2c3c14f32070b73d2a32ba75fd72",
+  "ood_sha256": "dc3e1cfbde0fb2aa2163d4fc2074991ac4f4864658f1aad1f1f936b8c6b435d5",
+  "zl_bytes": 492466237,
+  "zl2_bytes": 101575633,
+  "ood_bytes": 22529535,
+  "protocol_sha256": "05c61b4279cbaf99d7c9121433a8e6727b083a7b839429a45e5b8f2d8bfe7a37"
+ },
+ "manifest": {
+  "zl_split_notes": {
+   "list_lines": {
+    "train": 12560,
+    "val": 2691,
+    "test": 2692
+   },
+   "list_unique_keys": {
+    "train": 12559,
+    "val": 2691,
+    "test": 2692
+   },
+   "keys_in_several_lists": 2,
+   "assigned_counts": {
+    "train": 12558,
+    "test": 2692,
+    "val": 2690,
+    "unassigned": 3
+   }
+  },
+  "n_members": {
+   "zl": 17943,
+   "zl2": 29499,
+   "ood": 9522
+  },
+  "split_counts": "{('ood', 'ood'): 9522, ('zl', 'test'): 2692, ('zl', 'train'): 12558, ('zl', 'unassigned'): 3, ('zl', 'val'): 2690, ('zl2', 'test'): 4425, ('zl2', 'train'): 23599, ('zl2', 'val'): 1475}",
+  "zl_classes": 35,
+  "zl2_classes": 35,
+  "ood_cells": [
+   "OOD1",
+   "OOD10",
+   "OOD2",
+   "OOD3",
+   "OOD4",
+   "OOD5",
+   "OOD6",
+   "OOD7",
+   "OOD8",
+   "OOD9"
+  ],
+  "ood_classes_not_in_zl2": [],
+  "pickle_allowed_names": [
+   [
+    "numpy.core.multiarray",
+    "_reconstruct"
+   ],
+   [
+    "numpy",
+    "ndarray"
+   ],
+   [
+    "numpy",
+    "dtype"
+   ],
+   [
+    "builtins",
+    "slice"
+   ],
+   [
+    "pandas.core.indexes.base",
+    "_new_Index"
+   ],
+   [
+    "pandas.core.series",
+    "Series"
+   ],
+   [
+    "pandas.core.internals.managers",
+    "SingleBlockManager"
+   ],
+   [
+    "pandas.core.indexes.numeric",
+    "Int64Index"
+   ]
+  ],
+  "pickle_split_order": "train, test, validation (sizes 23599, 4425, 1475)"
+ }
+}

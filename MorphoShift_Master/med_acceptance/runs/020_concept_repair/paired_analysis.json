@@ -1,0 +1,155 @@
+{
+  "development_rows": 9598,
+  "station_day_groups": 13,
+  "corrected_by_expansion": 685,
+  "broken_by_expansion": 219,
+  "paired_station_day_bootstrap": {
+    "iterations": 1000,
+    "seed": 42,
+    "macro_f1_delta_95pct_interval": [
+      0.04085975647885578,
+      0.06663113063841006
+    ],
+    "fraction_delta_positive": 1.0
+  },
+  "per_class_recall": {
+    "Asterionellopsis_cf._glacialis": {
+      "n": 1221,
+      "old_recall": 0.8230958230958231,
+      "expanded_recall": 0.8877968877968878
+    },
+    "Centric_diatoms": {
+      "n": 652,
+      "old_recall": 0.75920245398773,
+      "expanded_recall": 0.8834355828220859
+    },
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": {
+      "n": 339,
+      "old_recall": 0.6902654867256637,
+      "expanded_recall": 0.7551622418879056
+    },
+    "Chaetoceros_spp": {
+      "n": 2438,
+      "old_recall": 0.6554552912223134,
+      "expanded_recall": 0.7202625102543068
+    },
+    "Cryptophyceae": {
+      "n": 431,
+      "old_recall": 0.9721577726218097,
+      "expanded_recall": 0.9814385150812065
+    },
+    "Haslea_silbo": {
+      "n": 320,
+      "old_recall": 0.984375,
+      "expanded_recall": 0.984375
+    },
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": {
+      "n": 580,
+      "old_recall": 0.8862068965517241,
+      "expanded_recall": 0.9017241379310345
+    },
+    "Leptocylindrus_spp": {
+      "n": 1048,
+      "old_recall": 0.700381679389313,
+      "expanded_recall": 0.7624045801526718
+    },
+    "Proboscia_spp._Rhizosolenia_spp": {
+      "n": 419,
+      "old_recall": 0.7875894988066826,
+      "expanded_recall": 0.8281622911694511
+    },
+    "Prorocentrum_redfieldii": {
+      "n": 563,
+      "old_recall": 0.9857904085257548,
+      "expanded_recall": 0.9964476021314387
+    },
+    "Pyramimonas_spp": {
+      "n": 115,
+      "old_recall": 0.5652173913043478,
+      "expanded_recall": 0.6956521739130435
+    },
+    "Scrippsiella_acuminata_like": {
+      "n": 355,
+      "old_recall": 0.9633802816901409,
+      "expanded_recall": 0.9802816901408451
+    },
+    "Tenuicylindrus_belgicus": {
+      "n": 265,
+      "old_recall": 0.9924528301886792,
+      "expanded_recall": 0.9886792452830189
+    },
+    "Thalassionema_spp": {
+      "n": 389,
+      "old_recall": 0.9434447300771208,
+      "expanded_recall": 0.9511568123393316
+    },
+    "Thalassiosira_gravida": {
+      "n": 463,
+      "old_recall": 0.9114470842332614,
+      "expanded_recall": 0.9157667386609071
+    }
+  },
+  "largest_remaining_error_pairs": [
+    {
+      "truth": "Chaetoceros_spp",
+      "prediction": "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus",
+      "count": 365
+    },
+    {
+      "truth": "Leptocylindrus_spp",
+      "prediction": "Proboscia_spp._Rhizosolenia_spp",
+      "count": 193
+    },
+    {
+      "truth": "Chaetoceros_spp",
+      "prediction": "Asterionellopsis_cf._glacialis",
+      "count": 86
+    },
+    {
+      "truth": "Chaetoceros_spp",
+      "prediction": "Hemiaulus_hauckii_Hemiaulus_sinensis",
+      "count": 78
+    },
+    {
+      "truth": "Centric_diatoms",
+      "prediction": "Scrippsiella_acuminata_like",
+      "count": 59
+    },
+    {
+      "truth": "Proboscia_spp._Rhizosolenia_spp",
+      "prediction": "Leptocylindrus_spp",
+      "count": 58
+    },
+    {
+      "truth": "Asterionellopsis_cf._glacialis",
+      "prediction": "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus",
+      "count": 53
+    },
+    {
+      "truth": "Asterionellopsis_cf._glacialis",
+      "prediction": "Thalassionema_spp",
+      "count": 45
+    },
+    {
+      "truth": "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus",
+      "prediction": "Chaetoceros_spp",
+      "count": 37
+    },
+    {
+      "truth": "Chaetoceros_spp",
+      "prediction": "Thalassiosira_gravida",
+      "count": 29
+    },
+    {
+      "truth": "Hemiaulus_hauckii_Hemiaulus_sinensis",
+      "prediction": "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus",
+      "count": 29
+    },
+    {
+      "truth": "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus",
+      "prediction": "Asterionellopsis_cf._glacialis",
+      "count": 24
+    }
+  ],
+  "reserved_test_evaluated": false
+}

@@ -1,0 +1,24 @@
+{
+  "lead_macro_f1": 0.8814473346149396,
+  "lead_absolute_interval": [
+    0.7979453502203757,
+    0.8980856091767896
+  ],
+  "image_minus_lead_interval": [
+    0.06890004960341013,
+    0.14242777028710688
+  ],
+  "replacement_minus_lead_interval": [
+    -0.027900537743853926,
+    0.014458333828995617
+  ],
+  "station_days": 13,
+  "bootstrap_draws": 2000,
+  "worst_f1_classes": {
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.49094202898550726,
+    "Pyramimonas_spp": 0.729064039408867,
+    "Scrippsiella_acuminata_like": 0.8200934579439252,
+    "Chaetoceros_spp": 0.8420074349442379
+  },
+  "zero_reserved_roi_overlap": true
+}

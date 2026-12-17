@@ -1,0 +1,40 @@
+{
+ "x_F1_max_abs_diff": 0.0,
+ "x_F1_TWIN_max_abs_diff": 0.0,
+ "F1_equals_V2": true,
+ "F1_TWIN_equals_IMG092": true,
+ "F1_proba_max_abs_diff_vs_V2": 0.0,
+ "comparisons_ran": [
+  "F1_minus_F1_TWIN",
+  "F1_minus_V2",
+  "LIB_R4_minus_IMG092",
+  "V2_minus_IMG092",
+  "V2_minus_LIB_R0",
+  "V2_minus_LIB_R4",
+  "V2_minus_REF044"
+ ],
+ "verdicts": {
+  "V2_minus_IMG092": "non-inferior",
+  "V2_minus_LIB_R4": "no difference shown",
+  "F1_minus_F1_TWIN": "non-inferior",
+  "F1_minus_V2": "no difference shown",
+  "LIB_R4_minus_IMG092": null,
+  "V2_minus_REF044": null,
+  "V2_minus_LIB_R0": null
+ },
+ "frozen": {
+  "097_checked": 23,
+  "108_checked": 12,
+  "cpu_shim": {
+   "cpu_shim": [
+    "encoder",
+    "encode",
+    "forecast",
+    "restore"
+   ],
+   "cuda_available": false
+  }
+ },
+ "note": "self-test of the F1 code path with frozen files standing in for F1; not a result",
+ "passed": true
+}

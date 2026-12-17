@@ -1,0 +1,39 @@
+{
+  "feature_index_sha256": "6fdd8ccdeabb61b0a2d731b9b63e7bee6f4e63aa998b889612256818698cfaf5",
+  "cache_split_sha256": "cee2fa301502a8a16815a19f0e1f8afd04064cb20642797c920afd6131700161",
+  "classes": [
+    "Chaetoceros_spp",
+    "Asterionellopsis_cf._glacialis",
+    "Leptocylindrus_spp",
+    "Thalassionema_spp",
+    "Centric_diatoms",
+    "Hemiaulus_hauckii_Hemiaulus_sinensis",
+    "Haslea_silbo",
+    "Tenuicylindrus_belgicus",
+    "Proboscia_spp._Rhizosolenia_spp",
+    "Cryptophyceae",
+    "Thalassiosira_gravida",
+    "Pyramimonas_spp",
+    "Prorocentrum_redfieldii",
+    "Scrippsiella_acuminata_like",
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus"
+  ],
+  "concepts": [
+    "Area",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "texture_entropy"
+  ],
+  "concept_transform": "log1p Area and numBlobs; other concepts raw; physical-range clipping after Ridge",
+  "image_features": "same frozen Swin embedding plus log1p original ROI width and height for both heads",
+  "concept_regressor": "train-standardized multi-output Ridge alpha=10, fixed before development scoring",
+  "class_head": "balanced logistic C=1; CBM fitted on 3-fold station-day out-of-fold predicted concepts",
+  "direction_gates": {
+    "predicted_cbm_macro_f1_min": 0.54,
+    "cbm_within_image_macro_f1_points": 0.1,
+    "concepts_with_spearman_at_least_0_4_min": 4,
+    "image_concept_mae_at_most_90_percent_of_dimensions_only": true
+  },
+  "reserved_test_evaluated": false
+}

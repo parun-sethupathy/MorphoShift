@@ -1,0 +1,12 @@
+{
+  "split": "C:\\Users\\prune\\OneDrive\\Desktop\\XAI CBM STUFF\\XAI CBM Coalations\\MorphoShift_Master\\med_acceptance\\runs\\003_feature_baseline\\split_manifest.csv",
+  "features": [
+    "FeretDiameter",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "texture_entropy"
+  ],
+  "reason": "Area was visually misleading for long thin organisms; FeretDiameter is measured visible span",
+  "reserved_test_evaluated": false
+}

@@ -1,0 +1,17 @@
+{
+ "LIB_R4_minus_IMG090_accuracy_pp": {
+  "diff": 7.1,
+  "lo": 1.96,
+  "hi": 11.71
+ },
+ "LIB_R4_minus_IMG092_accuracy_pp": {
+  "diff": 6.44,
+  "lo": 2.6,
+  "hi": 11.03
+ },
+ "LIB_R4_minus_REF044_accuracy_pp": {
+  "diff": 4.13,
+  "lo": 3.15,
+  "hi": 5.19
+ }
+}

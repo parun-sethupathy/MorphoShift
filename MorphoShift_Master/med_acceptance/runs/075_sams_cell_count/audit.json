@@ -1,0 +1,40 @@
+{
+  "revision": "3c7c055aace2b556314d53f12c228500c4ae3abb",
+  "archive_sha256": "e27fd85e0a865cdbce036277145073d1a6052c4bce00e54c1d8ec2e168d73460",
+  "manifest_sha256": "747972759073b468132a96f1e18b5ee8a93c2fd0517b1412b42e3cca4825107a",
+  "annotation_files": 4000,
+  "excluded": 0,
+  "unlabelled_train_val": 0,
+  "unlabelled_test": 2000,
+  "duplicate_rows": 0,
+  "support": {
+    "chaetoceros": {
+      "images": 1000,
+      "days": 83,
+      "devices": 2,
+      "minimum": 1,
+      "maximum": 34
+    },
+    "pseudo-nitzschia": {
+      "images": 1000,
+      "days": 45,
+      "devices": 2,
+      "minimum": 1,
+      "maximum": 6
+    },
+    "skeletonema": {
+      "images": 1000,
+      "days": 21,
+      "devices": 1,
+      "minimum": 1,
+      "maximum": 21
+    },
+    "thalassiosira": {
+      "images": 1000,
+      "days": 124,
+      "devices": 2,
+      "minimum": 2,
+      "maximum": 41
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "hashes": {
+    "007_day_group_baseline/split_manifest.csv": "cee2fa301502a8a16815a19f0e1f8afd04064cb20642797c920afd6131700161",
+    "090_prelock/bundle.json": "491769f337aeade8650b2b9d301733e61a72e54c9f7cdce37b157c702694f194",
+    "090_prelock/image_only.joblib": "c318c8ae247662452db2aff5cb50b7eb7154ab14b41a75805f116b2abeb49861",
+    "044_noise_robustness/config.json": "27bffb93098b5a29766fd34a782712872ef910d97d61e2ef109552e1233b6c3c",
+    "044_noise_robustness/training_noise_augmentation.npz": "54e8fe245f537b5a2ddf4f72e4e7dbaa8765e571d997124f0f16d9de827678b2",
+    "008_image_pilot/features.npy": "179d241c186097a4ae97df2f85efe09fbd8fd011e481532a63123c94db260949",
+    "026_concept_capacity/symmetry_cues.npz": "d8df534c80b5e4294a026b74d67cd3614b63a062a4c09431264c0518aa198ae8"
+  },
+  "code_sha256": "d1584e099a2174a2e5783dc163b5d70552f5aef9a07ede24dd3c5a33c92e99e4",
+  "fit_rows": 27385,
+  "full_development": 9598,
+  "stress_rows": 1000,
+  "augmented": 5000,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 40,
+  "sealed_tests_accessed": false
+}

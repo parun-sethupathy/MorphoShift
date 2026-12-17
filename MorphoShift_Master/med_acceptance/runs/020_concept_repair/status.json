@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-08",
+  "decision": "NO_LOCK_INFORMATION_GATE_FAIL",
+  "stages": {
+    "0_provenance": "complete",
+    "1_measurement_audit": "complete",
+    "2_information_gate": "complete_failed_gate",
+    "3_strict_cbm_trial": "not_run_per_gate",
+    "4_cross_device_gate": "not_run_per_gate"
+  },
+  "review_agent": "no_findings_after_provenance_fix",
+  "reserved_test_evaluated": false,
+  "da_flowcam_evaluated": false
+}

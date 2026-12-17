@@ -1,0 +1,65 @@
+{
+ "bad_crc_members": [
+  [
+   "s2",
+   "detritus/2005_052_144204_122.tif",
+   "Bad CRC-32 for file 'detritus/2005_052_144204_122.tif'"
+  ],
+  [
+   "s2",
+   "detritus/2005_052_144204_135.tif",
+   "Bad magic number for file header"
+  ]
+ ],
+ "n": {
+  "s2": 3300,
+  "s3": 3300
+ },
+ "classes": [
+  "Asterionellopsis",
+  "Chaetoceros",
+  "Cylindrotheca",
+  "DactFragCeratul",
+  "Dactyliosolen",
+  "Dinobryon",
+  "Ditylum",
+  "Euglena",
+  "Guinardia",
+  "Licmophora",
+  "Phaeocystis",
+  "Pleurosigma",
+  "Pseudonitzschia",
+  "Rhizosolenia",
+  "Skeletonema",
+  "Thalassiosira",
+  "ciliate",
+  "detritus",
+  "dinoflagellate",
+  "nanoflagellate",
+  "other_lt20",
+  "pennate"
+ ],
+ "n_classes": 22,
+ "per_class_per_zip_min_max": [
+  150,
+  150
+ ],
+ "odd_file_names": [
+  "Copy of 2006_040_124009_1434.tif"
+ ],
+ "s2_dup_groups": 3,
+ "s2_dup_rows": 6,
+ "s2_dup_conflicting_label_groups": 3,
+ "s3_dup_groups": 6,
+ "s3_dup_rows": 12,
+ "s3_dup_conflicting_label_groups": 6,
+ "md5_shared_across_zips": 4,
+ "shared_conflicting_label_md5": 4,
+ "same_file_name_in_both_zips": 0,
+ "sample_days": {
+  "s2": 40,
+  "s3": 39,
+  "shared": 37
+ },
+ "year_counts": "{('s2', '2004'): 167, ('s2', '2005'): 2644, ('s2', '2006'): 487, ('s3', '2004'): 171, ('s3', '2005'): 2670, ('s3', '2006'): 458, ('s3', 'Copy'): 1}"
+}

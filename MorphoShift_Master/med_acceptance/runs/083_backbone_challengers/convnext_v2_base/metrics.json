@@ -1,0 +1,106 @@
+{
+  "scores": {
+    "clean": {
+      "macro_f1": 0.8321330381326261,
+      "accuracy": 0.834,
+      "per_class_recall": {
+        "Asterionellopsis_cf._glacialis": 1.0,
+        "Centric_diatoms": 0.4142857142857143,
+        "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.5571428571428572,
+        "Chaetoceros_spp": 0.8857142857142857,
+        "Cryptophyceae": 0.9428571428571428,
+        "Haslea_silbo": 0.9857142857142858,
+        "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.890625,
+        "Leptocylindrus_spp": 0.8714285714285714,
+        "Proboscia_spp._Rhizosolenia_spp": 0.6,
+        "Prorocentrum_redfieldii": 0.9545454545454546,
+        "Pyramimonas_spp": 0.9,
+        "Scrippsiella_acuminata_like": 0.8857142857142857,
+        "Tenuicylindrus_belgicus": 0.8571428571428571,
+        "Thalassionema_spp": 0.9142857142857143,
+        "Thalassiosira_gravida": 0.9230769230769231
+      },
+      "mean_concept_nmae": 0.3255663550329143,
+      "per_concept_nmae": {
+        "Area": 0.26598997167683797,
+        "Eccentricity": 0.37674665893954506,
+        "Solidity": 0.25626695509184017,
+        "numBlobs": 0.3824060167582404,
+        "FeretDiameter": 0.13806018429878952,
+        "MinorAxisLength": 0.21432914606894124,
+        "Extent": 0.26135784031495485,
+        "Area_over_PerimeterSquared": 0.14110938706021584,
+        "texture_entropy": 0.36526939879847153,
+        "texture_average_contrast": 0.350688007271568,
+        "texture_average_gray_level": 0.40008888890855493,
+        "mirror_asymmetry_over_span": 0.49341926532486285,
+        "half_turn_asymmetry_over_span": 0.4586666552997923,
+        "quarter_turn_asymmetry_over_span": 0.34307152838356963,
+        "gray_level_skew": 0.42582237832241,
+        "estimated_biovolume": 0.3357693980080354
+      },
+      "seed_macro_f1": [
+        0.798803915493266,
+        0.8219726757852666,
+        0.8434884312331971
+      ],
+      "measured_macro_f1": 0.8879020184820335,
+      "replacements_fixed": 104,
+      "replacements_broken": 52
+    },
+    "noise03": {
+      "macro_f1": 0.749769446492167,
+      "accuracy": 0.75,
+      "per_class_recall": {
+        "Asterionellopsis_cf._glacialis": 1.0,
+        "Centric_diatoms": 0.12857142857142856,
+        "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": 0.5285714285714286,
+        "Chaetoceros_spp": 0.8428571428571429,
+        "Cryptophyceae": 0.6857142857142857,
+        "Haslea_silbo": 0.9428571428571428,
+        "Hemiaulus_hauckii_Hemiaulus_sinensis": 0.8125,
+        "Leptocylindrus_spp": 0.9,
+        "Proboscia_spp._Rhizosolenia_spp": 0.5857142857142857,
+        "Prorocentrum_redfieldii": 0.9090909090909091,
+        "Pyramimonas_spp": 0.9428571428571428,
+        "Scrippsiella_acuminata_like": 0.8,
+        "Tenuicylindrus_belgicus": 0.6142857142857143,
+        "Thalassionema_spp": 0.7285714285714285,
+        "Thalassiosira_gravida": 0.9423076923076923
+      },
+      "mean_concept_nmae": 0.34169083508822884,
+      "per_concept_nmae": {
+        "Area": 0.3243224502749357,
+        "Eccentricity": 0.36282296326243424,
+        "Solidity": 0.26318768841454193,
+        "numBlobs": 0.404122006647667,
+        "FeretDiameter": 0.16796762229956766,
+        "MinorAxisLength": 0.2398033374673415,
+        "Extent": 0.2709748522980155,
+        "Area_over_PerimeterSquared": 0.14278070249900035,
+        "texture_entropy": 0.38379956658668074,
+        "texture_average_contrast": 0.35982412771476247,
+        "texture_average_gray_level": 0.4036457193878153,
+        "mirror_asymmetry_over_span": 0.48994393831791344,
+        "half_turn_asymmetry_over_span": 0.4746258321652155,
+        "quarter_turn_asymmetry_over_span": 0.34908829300830335,
+        "gray_level_skew": 0.44208669354706914,
+        "estimated_biovolume": 0.38805756752039794
+      },
+      "seed_macro_f1": [
+        0.7260464926925304,
+        0.7454836795742336,
+        0.757902504419642
+      ],
+      "measured_macro_f1": 0.8635523258530714,
+      "replacements_fixed": 162,
+      "replacements_broken": 54
+    }
+  },
+  "runtime": {
+    "encode_seconds_this_invocation": 153.40571590000764,
+    "peak_cuda_mib": 514.64208984375,
+    "batch": 8,
+    "fit_score_seconds": 7.940977999998722
+  }
+}

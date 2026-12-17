@@ -1,0 +1,12 @@
+{
+  "baseline_macro_f1": 0.8588811250712152,
+  "candidates": [
+    {
+      "name": "rounds400",
+      "macro_f1": 0.8751118274708475,
+      "gain": 0.016230702399632313,
+      "folds_improved": 3
+    }
+  ],
+  "winner": "rounds400"
+}

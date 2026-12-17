@@ -1,0 +1,40 @@
+{
+  "source_sha256": {
+    "split_manifest.csv": "cee2fa301502a8a16815a19f0e1f8afd04064cb20642797c920afd6131700161",
+    "sample_manifest.csv": "b14f9b21c6b3930b659923d89beb7993be47901f25beadb9f92cf0bd1bba1e5e",
+    "FeaturesV2.zip": "63e3dc62b4d53f0a47cb76d2321fecf9d494239e9c95da2be6163f2af5bfd0ba",
+    "FeaturesV4.zip": "7bd56e876de3a598cd69557d2a76fb1d6d4a1a68ec13d47089a618c76d39e6d4"
+  },
+  "image_zip_md5": "545596d0ec137e70b44cdddf5d28bec5",
+  "code_sha256": {
+    "run_grid_pilot.py": "4be274b0b03f612fac57c6ddbda7fc674330f657f4dc5c2584d7422783e3f222",
+    "grid_measurements.py": "3f7f0e8ff3ebd82922b99ca4290f3d63c3346c192513a1674023fe90a4e589f3"
+  },
+  "image_index_sha256": "f4ed0bfe7671cf2ac88a9e5a540928d4c934faffa2dce79db03b17b0f98e7668",
+  "concepts": [
+    "Area",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "FeretDiameter",
+    "MinorAxisLength",
+    "Extent",
+    "Area_over_PerimeterSquared",
+    "texture_entropy",
+    "texture_average_contrast",
+    "texture_average_gray_level",
+    "mirror_asymmetry_over_span",
+    "half_turn_asymmetry_over_span",
+    "quarter_turn_asymmetry_over_span",
+    "gray_level_skew",
+    "estimated_biovolume",
+    "grid_edge_density",
+    "grid_edge_alignment",
+    "grid_repetition_strength"
+  ],
+  "gate": 0.867,
+  "train_rows": 27385,
+  "development_rows": 9598,
+  "reserved_test_evaluated": false,
+  "da_flowcam_evaluated": false
+}

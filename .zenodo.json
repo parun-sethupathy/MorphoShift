@@ -1,0 +1,22 @@
+{
+  "title": "MorphoShift: NAMED, a glass-box decision layer for IFCB plankton classification (code and run records)",
+  "upload_type": "software",
+  "description": "<p>Code, run protocols, reports and frozen.json hash records behind a paper submitted to Artificial Intelligence Review (Springer). NAMED (named measurement additive model with estimated day priors) classifies Imaging FlowCytobot (IFCB) plankton images with an explainable boosting machine over named measurements. The measurement library and decision-layer code (12.7% of the Python lines) are withheld and available on reasonable request from the corresponding author named in the paper; WITHHELD.md lists each withheld file with its SHA-256 hash.</p>",
+  "creators": [
+    {
+      "name": "Sethupathy, Parun",
+      "affiliation": "School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology Chennai, Chennai, India"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "Interpretable machine learning",
+    "Concept bottleneck models",
+    "Explainable boosting machine",
+    "Distribution shift",
+    "Label shift",
+    "Plankton image classification",
+    "IFCB"
+  ]
+}

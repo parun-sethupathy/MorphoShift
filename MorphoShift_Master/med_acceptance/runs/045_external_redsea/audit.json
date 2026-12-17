@@ -1,0 +1,22 @@
+{
+  "rows": 3111,
+  "ambiguous_rows_excluded": 0,
+  "classes": {
+    "Chaetoceros_spp": 1379,
+    "Pyramimonas_spp": 1171,
+    "Leptocylindrus_spp": 429,
+    "Thalassionema_spp": 80,
+    "Proboscia_spp._Rhizosolenia_spp": 52
+  },
+  "acquisition_days": 176,
+  "bins": 512,
+  "instrument_ids": [
+    "IFCB133"
+  ],
+  "med_roi_overlap": 0,
+  "files": {
+    "class_overview.csv": "md5:6348d3b1a9c10c31bf1f4458a17043b7",
+    "ifcbdata-redsea-steinsdottir_features.csv": "md5:0a2d16aa912fca7d3b58806fb5f2ad3f",
+    "ifcbdata-redsea-steinsdottir.zip": "md5:9c776e94d5f359c63e4897b1ee1c6e5c"
+  }
+}

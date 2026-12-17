@@ -1,0 +1,9 @@
+{
+  "source_only": true,
+  "images": 30,
+  "fallback_count": 0,
+  "median_contrast_energy_coverage": 0.8944447934627533,
+  "tenth_percentile_coverage": 0.7925562679767609,
+  "median_selected_pixel_fraction": 0.31369579081632654,
+  "reserved_test_evaluated": false
+}

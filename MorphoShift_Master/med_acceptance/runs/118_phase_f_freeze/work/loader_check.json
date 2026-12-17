@@ -1,0 +1,10 @@
+{
+ "f2_macro_f1_via_score_syke_v2_inputs": 94.62,
+ "f2_mean_residual_share": 0.0398,
+ "twin_macro_f1": 98.8,
+ "twin_predict_proba_shape": [
+  27385,
+  15
+ ],
+ "f2_classes_match": true
+}

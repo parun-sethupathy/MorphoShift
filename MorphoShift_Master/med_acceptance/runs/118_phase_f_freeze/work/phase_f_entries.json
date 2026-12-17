@@ -1,0 +1,29 @@
+{
+ "F2": {
+  "kind": "glass",
+  "path": "MorphoShift_Master/med_acceptance/runs/118_phase_f_freeze/f2_bundle.joblib",
+  "sha256": "c965505ad6bdfb4642c97d46abb280edc384c98afa9b1120d4c14b5c163d7d2b",
+  "twin": "F2_TWIN",
+  "estimators": [
+   {
+    "path": "MorphoShift_Master/med_acceptance/runs/118_phase_f_freeze/f2_estimator_seed42.pt",
+    "sha256": "25695ba039970c85aab0a05d30969f6486f36ba3b5e8ce548e578ac9414bf4fe"
+   },
+   {
+    "path": "MorphoShift_Master/med_acceptance/runs/118_phase_f_freeze/f2_estimator_seed43.pt",
+    "sha256": "51e5c527d506512b336e3161f78d3832357c6d75fe74cccbd77f6e35fdce510d"
+   },
+   {
+    "path": "MorphoShift_Master/med_acceptance/runs/118_phase_f_freeze/f2_estimator_seed44.pt",
+    "sha256": "86c22feb10a99918be1b9581e6aa3073ebd7d264045e564e299bbdaff2a2715b"
+   }
+  ]
+ },
+ "F2_TWIN": {
+  "kind": "twin",
+  "path": "MorphoShift_Master/med_acceptance/runs/118_phase_f_freeze/f2_twin.joblib",
+  "sha256": "606ce111e71ab5f7962afbaf5a7718a10733c3f2506ea54b3d14d551de471749"
+ },
+ "F1": null,
+ "F1_TWIN": null
+}

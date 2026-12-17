@@ -1,0 +1,8 @@
+{
+  "images": 6000,
+  "seconds": 47.53187480010092,
+  "embedding_bytes": 6144128,
+  "peak_gpu_gib": 0.3610706329345703,
+  "checkpoint_sha256": "52bdba61c0cb19e034fc891b15e6f15291d4c06dcceae69b772776c7bc9f8b35",
+  "reserved_test_evaluated": false
+}

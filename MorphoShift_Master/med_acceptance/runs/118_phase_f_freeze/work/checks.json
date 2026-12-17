@@ -1,0 +1,42 @@
+{
+ "code_path_vs_run108": {
+  "ridge_coef": true,
+  "pca_components": true,
+  "library_fill_median": true,
+  "swap_fill_median": true,
+  "prediction_agreement_with_run108": 1.0,
+  "in_sample_macro_f1_estimate_view": 94.9
+ },
+ "f2_head": {
+  "n_terms": 53,
+  "pairs": [
+   "efd_h3 & skel_branch_pts",
+   "efd_h3 & skel_width_cv",
+   "efd_h4 & skel_branch_pts"
+  ],
+  "pairs_allowed": true,
+  "declared_curves_non_monotonic": 0,
+  "declared_curves_present": 10,
+  "rows": 82155,
+  "seconds": 155.7,
+  "in_sample_macro_f1_clean_crossfitted_estimates": 94.25,
+  "agreement_with_run115_cv_predictions": 0.9624
+ },
+ "f2_estimators": {
+  "seconds": {
+   "42": 50.5,
+   "43": 69.1,
+   "44": 49.5
+  },
+  "rows": 82155,
+  "in_sample_macro_f1_clean_full_data_estimators": 94.62,
+  "agreement_with_run115_cv_predictions": 0.9547
+ },
+ "f2_twin": {
+  "rows": 82155,
+  "seconds": 44.0,
+  "iterations": 177,
+  "in_sample_macro_f1_clean": 98.8,
+  "agreement_with_run115_cv_predictions": 0.9748
+ }
+}

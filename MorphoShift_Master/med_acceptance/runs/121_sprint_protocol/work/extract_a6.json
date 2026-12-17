@@ -1,0 +1,33 @@
+{
+ "seconds": {
+  "pool": 1464.136955499649,
+  "panel_noise03": 60.98727583885193,
+  "augmentation": 306.8356866836548
+ },
+ "total_seconds": 1831.9599180221558,
+ "crops": {
+  "pool": 36983,
+  "panel_noise03": 1000,
+  "augmentation": 5000
+ },
+ "gpu_batch_views": 128,
+ "identity_all_pool": {
+  "n": 36983,
+  "min_cosine": 0.9999990244340974,
+  "n_below_0.9999": 0,
+  "max_abs_diff": 0.03125
+ },
+ "augmentation_reencoded": true,
+ "identity_all_panel": {
+  "n": 1000,
+  "min_cosine": 0.9999996970265902,
+  "n_below_0.9999": 0,
+  "max_abs_diff": 0.03125
+ },
+ "identity_all_aug": {
+  "n": 5000,
+  "min_cosine": 0.9999993786547546,
+  "n_below_0.9999": 0,
+  "max_abs_diff": 0.03125
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "verdicts": {
+  "G1": {
+   "kept": true,
+   "gain": -0.12,
+   "non_monotonic": [
+    43,
+    0
+   ]
+  },
+  "G2": {
+   "kept": false,
+   "config": null,
+   "within_0.5": [],
+   "full_terms": 53.0
+  },
+  "G3": {
+   "kept": true,
+   "config": "s3",
+   "settings": {
+    "s1": {
+     "gain": -0.03,
+     "roughness_native_cut": -0.09,
+     "roughness_grid_cut": -0.067,
+     "passes": false
+    },
+    "s2": {
+     "gain": -0.01,
+     "roughness_native_cut": -0.035,
+     "roughness_grid_cut": -0.643,
+     "passes": false
+    },
+    "s3": {
+     "gain": 0.21,
+     "roughness_native_cut": 0.968,
+     "roughness_grid_cut": 0.87,
+     "passes": true
+    }
+   }
+  },
+  "G4": {
+   "kept": true,
+   "gain": -0.01
+  },
+  "G8": {
+   "kept": true,
+   "gain": 0.15,
+   "replaced": 1,
+   "swaps": {
+    "FeretDiameter": {
+     "measurement": "qc_log_major_px",
+     "sign": 1,
+     "estimated_input_removed_only": false
+    }
+   }
+  },
+  "G5": {
+   "kept": false,
+   "head_switch_rule_met": [],
+   "gains": {
+    "nam": 0.42,
+    "nam_g1": -0.08,
+    "nam_top20": -2.25
+   }
+  }
+ },
+ "kept": [
+  "G1",
+  "G3",
+  "G4",
+  "G8"
+ ],
+ "combination": "combo",
+ "spec": {
+  "params": {
+   "min_samples_leaf": 50,
+   "max_bins": 128,
+   "outer_bags": 8,
+   "smoothing_rounds": 500,
+   "interaction_smoothing_rounds": 200
+  },
+  "mono": true,
+  "swap": true,
+  "allowed_pairs": true,
+  "select": null
+ },
+ "rule": {
+  "within_0.5": true,
+  "noise_drop_not_worse": false,
+  "more_readable": true,
+  "readability": {
+   "fewer_terms": false,
+   "smoother": true,
+   "fewer_non_monotonic_declared_curves": true,
+   "fewer_estimated_inputs": true,
+   "estimated_inputs": 15
+  }
+ },
+ "adopted": false
+}

@@ -1,0 +1,63 @@
+{
+  "source_valid": {
+    "baseline": {
+      "nmae": 0.3175080805928748,
+      "macro_f1": 0.81312880391627
+    },
+    "native_dimensions": {
+      "nmae": 0.31495631597347673,
+      "macro_f1": 0.8142942830657754
+    },
+    "affine_calibration": {
+      "nmae": 0.31834684539024927,
+      "macro_f1": 0.7895063306225064
+    }
+  },
+  "per_seed": {
+    "42": {
+      "baseline": {
+        "nmae": 0.31583343855436535,
+        "macro_f1": 0.8123937274594012
+      },
+      "native_dimensions": {
+        "nmae": 0.31389398541616037,
+        "macro_f1": 0.8254203645519435
+      },
+      "affine_calibration": {
+        "nmae": 0.31702464543464626,
+        "macro_f1": 0.79372053272904
+      }
+    },
+    "43": {
+      "baseline": {
+        "nmae": 0.3194740091528512,
+        "macro_f1": 0.8368244957218193
+      },
+      "native_dimensions": {
+        "nmae": 0.3178371939723268,
+        "macro_f1": 0.8237204360680562
+      },
+      "affine_calibration": {
+        "nmae": 0.3190309443799993,
+        "macro_f1": 0.7978408575079029
+      }
+    },
+    "44": {
+      "baseline": {
+        "nmae": 0.3172167940714078,
+        "macro_f1": 0.7901681885675897
+      },
+      "native_dimensions": {
+        "nmae": 0.3131377685319429,
+        "macro_f1": 0.7937420485773264
+      },
+      "affine_calibration": {
+        "nmae": 0.3189849463561022,
+        "macro_f1": 0.7769576016305763
+      }
+    }
+  },
+  "winner": null,
+  "min_relative_error_improvement": 0.05,
+  "max_source_f1_loss": 0.005
+}

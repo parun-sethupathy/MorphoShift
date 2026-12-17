@@ -1,0 +1,9 @@
+{
+  "replayed_decisions": 124640,
+  "conditions": [
+    "clean",
+    "noise03",
+    "defocus",
+    "motion"
+  ]
+}

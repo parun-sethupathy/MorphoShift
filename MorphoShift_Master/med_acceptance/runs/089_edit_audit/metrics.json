@@ -1,0 +1,620 @@
+{
+  "conditions": {
+    "clean": {
+      "archive": {
+        "macro_f1": 0.8650199003475496,
+        "edits": {
+          "eccentricity": {
+            "edited_macro_f1": 0.8638701143739695,
+            "gain": -0.0011497859735800642,
+            "paired_95": [
+              -0.010465403930906295,
+              0.0044425438187034125
+            ],
+            "fixed": 55,
+            "broken": 51,
+            "changed_input_rows": 7790
+          },
+          "ellipse_pair": {
+            "edited_macro_f1": 0.8648815318360664,
+            "gain": -0.00013836851148318896,
+            "paired_95": [
+              -0.007058692515359763,
+              0.0054128556079803625
+            ],
+            "fixed": 107,
+            "broken": 102,
+            "changed_input_rows": 7790
+          },
+          "texture_entropy": {
+            "edited_macro_f1": 0.8597013696047842,
+            "gain": -0.005318530742765448,
+            "paired_95": [
+              -0.017384170888826694,
+              0.006441662392922733
+            ],
+            "fixed": 39,
+            "broken": 44,
+            "changed_input_rows": 7790
+          },
+          "contour_pair": {
+            "edited_macro_f1": 0.8602612847791195,
+            "gain": -0.004758615568430158,
+            "paired_95": [
+              -0.02308846927927025,
+              0.005858049160026593
+            ],
+            "fixed": 108,
+            "broken": 135,
+            "changed_input_rows": 7790
+          },
+          "repetition": {
+            "edited_macro_f1": 0.8650199003475496,
+            "gain": 0.0,
+            "paired_95": [
+              0.0,
+              0.0
+            ],
+            "fixed": 0,
+            "broken": 0,
+            "changed_input_rows": 0
+          },
+          "all_pixel_values": {
+            "edited_macro_f1": 0.8650199003475496,
+            "gain": 0.0,
+            "paired_95": [
+              0.0,
+              0.0
+            ],
+            "fixed": 0,
+            "broken": 0,
+            "changed_input_rows": 0
+          }
+        }
+      },
+      "no_gray": {
+        "macro_f1": 0.8614072627837988,
+        "edits": {
+          "eccentricity": {
+            "edited_macro_f1": 0.8636443951300998,
+            "gain": 0.002237132346301074,
+            "paired_95": [
+              -0.006689886515841425,
+              0.005615409942679409
+            ],
+            "fixed": 46,
+            "broken": 41,
+            "changed_input_rows": 7790
+          },
+          "ellipse_pair": {
+            "edited_macro_f1": 0.8673608317448364,
+            "gain": 0.005953568961037603,
+            "paired_95": [
+              -0.001436369956685557,
+              0.009875734295835242
+            ],
+            "fixed": 105,
+            "broken": 84,
+            "changed_input_rows": 7790
+          },
+          "texture_entropy": {
+            "edited_macro_f1": 0.8605790311276571,
+            "gain": -0.0008282316561416536,
+            "paired_95": [
+              -0.008399752795438198,
+              0.008894221193499327
+            ],
+            "fixed": 48,
+            "broken": 47,
+            "changed_input_rows": 7790
+          },
+          "contour_pair": {
+            "edited_macro_f1": 0.8623872280482241,
+            "gain": 0.000979965264425342,
+            "paired_95": [
+              -0.02165671282795201,
+              0.013983094451294979
+            ],
+            "fixed": 123,
+            "broken": 136,
+            "changed_input_rows": 7790
+          },
+          "repetition": {
+            "edited_macro_f1": 0.8614072627837988,
+            "gain": 0.0,
+            "paired_95": [
+              0.0,
+              0.0
+            ],
+            "fixed": 0,
+            "broken": 0,
+            "changed_input_rows": 0
+          },
+          "all_pixel_values": {
+            "edited_macro_f1": 0.8614072627837988,
+            "gain": 0.0,
+            "paired_95": [
+              0.0,
+              0.0
+            ],
+            "fixed": 0,
+            "broken": 0,
+            "changed_input_rows": 0
+          }
+        }
+      },
+      "drop_repetition": {
+        "macro_f1": 0.8626858900883877,
+        "gain": 0.0012786273045889418,
+        "paired_95": [
+          -0.016020800599406755,
+          0.009322210247144457
+        ]
+      }
+    },
+    "noise03": {
+      "archive": {
+        "macro_f1": 0.8301013876947142,
+        "edits": {
+          "eccentricity": {
+            "edited_macro_f1": 0.8357562963355635,
+            "gain": 0.005654908640849277,
+            "paired_95": [
+              0.000717316047053107,
+              0.011795195141188363
+            ],
+            "fixed": 97,
+            "broken": 58,
+            "changed_input_rows": 7790
+          },
+          "ellipse_pair": {
+            "edited_macro_f1": 0.8406757321193982,
+            "gain": 0.010574344424683968,
+            "paired_95": [
+              0.0008950719473332591,
+              0.019503675355614872
+            ],
+            "fixed": 162,
+            "broken": 101,
+            "changed_input_rows": 7790
+          },
+          "texture_entropy": {
+            "edited_macro_f1": 0.8264687865258176,
+            "gain": -0.003632601168896632,
+            "paired_95": [
+              -0.01184554477487576,
+              0.0020853494267047894
+            ],
+            "fixed": 61,
+            "broken": 54,
+            "changed_input_rows": 7790
+          },
+          "contour_pair": {
+            "edited_macro_f1": 0.8321716523601218,
+            "gain": 0.0020702646654076062,
+            "paired_95": [
+              -0.010517381364983041,
+              0.007953116636566625
+            ],
+            "fixed": 145,
+            "broken": 135,
+            "changed_input_rows": 7790
+          },
+          "repetition": {
+            "edited_macro_f1": 0.8404627038681444,
+            "gain": 0.010361316173430168,
+            "paired_95": [
+              0.001420059922415168,
+              0.018764931090365335
+            ],
+            "fixed": 156,
+            "broken": 42,
+            "changed_input_rows": 7790
+          },
+          "all_pixel_values": {
+            "edited_macro_f1": 0.8438591076328502,
+            "gain": 0.013757719938136015,
+            "paired_95": [
+              -0.022404337607128788,
+              0.030621905673867626
+            ],
+            "fixed": 311,
+            "broken": 117,
+            "changed_input_rows": 7790
+          }
+        }
+      },
+      "no_gray": {
+        "macro_f1": 0.8319376621816418,
+        "edits": {
+          "eccentricity": {
+            "edited_macro_f1": 0.8332197573895583,
+            "gain": 0.001282095207916556,
+            "paired_95": [
+              -0.003369499225215067,
+              0.008660988363627739
+            ],
+            "fixed": 92,
+            "broken": 64,
+            "changed_input_rows": 7790
+          },
+          "ellipse_pair": {
+            "edited_macro_f1": 0.8418739596293092,
+            "gain": 0.009936297447667441,
+            "paired_95": [
+              0.0006752586055842974,
+              0.024606032844842456
+            ],
+            "fixed": 160,
+            "broken": 101,
+            "changed_input_rows": 7790
+          },
+          "texture_entropy": {
+            "edited_macro_f1": 0.825579443682459,
+            "gain": -0.006358218499182833,
+            "paired_95": [
+              -0.011583944581534625,
+              0.0013972498179376164
+            ],
+            "fixed": 58,
+            "broken": 61,
+            "changed_input_rows": 7790
+          },
+          "contour_pair": {
+            "edited_macro_f1": 0.830278858789692,
+            "gain": -0.0016588033919497924,
+            "paired_95": [
+              -0.011370825827776007,
+              0.004999152655897115
+            ],
+            "fixed": 124,
+            "broken": 136,
+            "changed_input_rows": 7790
+          },
+          "repetition": {
+            "edited_macro_f1": 0.8413271063949015,
+            "gain": 0.009389444213259712,
+            "paired_95": [
+              0.00013338242944655748,
+              0.01845806191554289
+            ],
+            "fixed": 161,
+            "broken": 42,
+            "changed_input_rows": 7790
+          },
+          "all_pixel_values": {
+            "edited_macro_f1": 0.8416629840696325,
+            "gain": 0.00972532188799069,
+            "paired_95": [
+              -0.025360957463616534,
+              0.027973333783027278
+            ],
+            "fixed": 307,
+            "broken": 124,
+            "changed_input_rows": 7790
+          }
+        }
+      },
+      "drop_repetition": {
+        "macro_f1": 0.8327403676603448,
+        "gain": 0.0008027054787029808,
+        "paired_95": [
+          -0.022646441850931485,
+          0.009804343531975256
+        ]
+      }
+    },
+    "defocus": {
+      "archive": {
+        "macro_f1": 0.7986619774889103,
+        "edits": {
+          "eccentricity": {
+            "edited_macro_f1": 0.8049446270781913,
+            "gain": 0.006282649589280931,
+            "paired_95": [
+              -0.008357245600089092,
+              0.011455539531597234
+            ],
+            "fixed": 89,
+            "broken": 49,
+            "changed_input_rows": 7790
+          },
+          "ellipse_pair": {
+            "edited_macro_f1": 0.8042260664869526,
+            "gain": 0.0055640889980422825,
+            "paired_95": [
+              -0.007698859394072035,
+              0.013108894814674343
+            ],
+            "fixed": 143,
+            "broken": 96,
+            "changed_input_rows": 7790
+          },
+          "texture_entropy": {
+            "edited_macro_f1": 0.794966730547891,
+            "gain": -0.0036952469410193034,
+            "paired_95": [
+              -0.011602376519751156,
+              0.002422048371360655
+            ],
+            "fixed": 50,
+            "broken": 57,
+            "changed_input_rows": 7790
+          },
+          "contour_pair": {
+            "edited_macro_f1": 0.8081836037067872,
+            "gain": 0.009521626217876888,
+            "paired_95": [
+              -0.03151723792900014,
+              0.026904366079989712
+            ],
+            "fixed": 201,
+            "broken": 149,
+            "changed_input_rows": 7790
+          },
+          "repetition": {
+            "edited_macro_f1": 0.8108772842116068,
+            "gain": 0.01221530672269644,
+            "paired_95": [
+              -0.021642273199895364,
+              0.02707210410450009
+            ],
+            "fixed": 248,
+            "broken": 196,
+            "changed_input_rows": 7790
+          },
+          "all_pixel_values": {
+            "edited_macro_f1": 0.8381173016182829,
+            "gain": 0.03945532412937258,
+            "paired_95": [
+              0.023974576225428517,
+              0.05804301814389498
+            ],
+            "fixed": 294,
+            "broken": 98,
+            "changed_input_rows": 7790
+          }
+        }
+      },
+      "no_gray": {
+        "macro_f1": 0.8007875590253891,
+        "edits": {
+          "eccentricity": {
+            "edited_macro_f1": 0.8070922469212998,
+            "gain": 0.0063046878959106545,
+            "paired_95": [
+              -0.009029373105321366,
+              0.011074757519066355
+            ],
+            "fixed": 95,
+            "broken": 46,
+            "changed_input_rows": 7790
+          },
+          "ellipse_pair": {
+            "edited_macro_f1": 0.8076809509748879,
+            "gain": 0.006893391949498784,
+            "paired_95": [
+              -0.005620213337639041,
+              0.014476513453881795
+            ],
+            "fixed": 146,
+            "broken": 91,
+            "changed_input_rows": 7790
+          },
+          "texture_entropy": {
+            "edited_macro_f1": 0.7980441667042253,
+            "gain": -0.002743392321163829,
+            "paired_95": [
+              -0.016503047809620787,
+              0.0031786547317390144
+            ],
+            "fixed": 42,
+            "broken": 45,
+            "changed_input_rows": 7790
+          },
+          "contour_pair": {
+            "edited_macro_f1": 0.812431592425971,
+            "gain": 0.011644033400581844,
+            "paired_95": [
+              -0.027646007686680706,
+              0.027958917708121495
+            ],
+            "fixed": 191,
+            "broken": 140,
+            "changed_input_rows": 7790
+          },
+          "repetition": {
+            "edited_macro_f1": 0.8094618565297096,
+            "gain": 0.008674297504320472,
+            "paired_95": [
+              -0.02578724038721436,
+              0.024213189487482346
+            ],
+            "fixed": 240,
+            "broken": 195,
+            "changed_input_rows": 7790
+          },
+          "all_pixel_values": {
+            "edited_macro_f1": 0.8424151323972985,
+            "gain": 0.041627573371909365,
+            "paired_95": [
+              0.03426005397242086,
+              0.06276203118747638
+            ],
+            "fixed": 301,
+            "broken": 94,
+            "changed_input_rows": 7790
+          }
+        }
+      },
+      "drop_repetition": {
+        "macro_f1": 0.8163902502678012,
+        "gain": 0.015602691242412092,
+        "paired_95": [
+          -0.006085433043991883,
+          0.030963595927267974
+        ]
+      }
+    },
+    "motion": {
+      "archive": {
+        "macro_f1": 0.6474030236955458,
+        "edits": {
+          "eccentricity": {
+            "edited_macro_f1": 0.6655162381466471,
+            "gain": 0.018113214451101256,
+            "paired_95": [
+              -0.004115998994050057,
+              0.023553560761627616
+            ],
+            "fixed": 248,
+            "broken": 89,
+            "changed_input_rows": 7790
+          },
+          "ellipse_pair": {
+            "edited_macro_f1": 0.6795454694987785,
+            "gain": 0.03214244580323267,
+            "paired_95": [
+              0.008236480127277965,
+              0.040380409649402815
+            ],
+            "fixed": 378,
+            "broken": 145,
+            "changed_input_rows": 7790
+          },
+          "texture_entropy": {
+            "edited_macro_f1": 0.6415479178417437,
+            "gain": -0.005855105853802112,
+            "paired_95": [
+              -0.014676969270339226,
+              0.005499219874531972
+            ],
+            "fixed": 100,
+            "broken": 113,
+            "changed_input_rows": 7790
+          },
+          "contour_pair": {
+            "edited_macro_f1": 0.6513802621186964,
+            "gain": 0.003977238423150564,
+            "paired_95": [
+              -0.026550971286504854,
+              0.01941927179393365
+            ],
+            "fixed": 340,
+            "broken": 320,
+            "changed_input_rows": 7790
+          },
+          "repetition": {
+            "edited_macro_f1": 0.7196956038320012,
+            "gain": 0.07229258013645534,
+            "paired_95": [
+              0.0480902601017662,
+              0.08028862990403354
+            ],
+            "fixed": 722,
+            "broken": 361,
+            "changed_input_rows": 7790
+          },
+          "all_pixel_values": {
+            "edited_macro_f1": 0.7942498950426291,
+            "gain": 0.1468468713470833,
+            "paired_95": [
+              0.11814946930831947,
+              0.1801041436937425
+            ],
+            "fixed": 970,
+            "broken": 143,
+            "changed_input_rows": 7790
+          }
+        }
+      },
+      "no_gray": {
+        "macro_f1": 0.6637016767519395,
+        "edits": {
+          "eccentricity": {
+            "edited_macro_f1": 0.68801007646037,
+            "gain": 0.024308399708430573,
+            "paired_95": [
+              0.002394828056473131,
+              0.03856494080217789
+            ],
+            "fixed": 275,
+            "broken": 93,
+            "changed_input_rows": 7790
+          },
+          "ellipse_pair": {
+            "edited_macro_f1": 0.6999182450423924,
+            "gain": 0.036216568290452944,
+            "paired_95": [
+              0.010053110378306576,
+              0.05333631070327872
+            ],
+            "fixed": 400,
+            "broken": 141,
+            "changed_input_rows": 7790
+          },
+          "texture_entropy": {
+            "edited_macro_f1": 0.6574086214056039,
+            "gain": -0.006293055346335619,
+            "paired_95": [
+              -0.01454197823603936,
+              0.001173688946473587
+            ],
+            "fixed": 98,
+            "broken": 115,
+            "changed_input_rows": 7790
+          },
+          "contour_pair": {
+            "edited_macro_f1": 0.6665512465085013,
+            "gain": 0.0028495697565618094,
+            "paired_95": [
+              -0.031373598611539696,
+              0.015519910996852808
+            ],
+            "fixed": 340,
+            "broken": 330,
+            "changed_input_rows": 7790
+          },
+          "repetition": {
+            "edited_macro_f1": 0.7219073251695711,
+            "gain": 0.05820564841763165,
+            "paired_95": [
+              0.03480856469269422,
+              0.06724514199997764
+            ],
+            "fixed": 697,
+            "broken": 424,
+            "changed_input_rows": 7790
+          },
+          "all_pixel_values": {
+            "edited_macro_f1": 0.7956852486198703,
+            "gain": 0.13198357186793086,
+            "paired_95": [
+              0.10330156622256499,
+              0.1690677096826475
+            ],
+            "fixed": 922,
+            "broken": 139,
+            "changed_input_rows": 7790
+          }
+        }
+      },
+      "drop_repetition": {
+        "macro_f1": 0.7467697537970314,
+        "gain": 0.08306807704509189,
+        "paired_95": [
+          0.05253824797611565,
+          0.09271143149641752
+        ]
+      }
+    }
+  },
+  "checks": {
+    "motion": true,
+    "clean": false,
+    "noise": false,
+    "defocus": true
+  },
+  "advance": false,
+  "sealed_tests_accessed": false
+}

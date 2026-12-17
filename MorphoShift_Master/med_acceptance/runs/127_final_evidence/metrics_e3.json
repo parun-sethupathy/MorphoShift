@@ -1,0 +1,259 @@
+{
+ "label": "test reused",
+ "check": {
+  "hashes": {
+   "run122": {
+    "n_files": 46,
+    "n_inputs": 21,
+    "mismatches": []
+   },
+   "run126": {
+    "n_files": 46,
+    "n_run122": 4,
+    "n_inputs": 13,
+    "mismatches": []
+   }
+  },
+  "cohorts": {
+   "uto2021": {
+    "n": 36922,
+    "v3_differences": 0,
+    "v3_without_offsets_differences": 0
+   },
+   "syke2025": {
+    "n": 1083,
+    "v3_differences": 0,
+    "v3_without_offsets_differences": 0
+   }
+  },
+  "passed": true
+ },
+ "bootstrap": {
+  "method": "run 099 bin-paired bootstrap",
+  "draws": 2000,
+  "seed": 42,
+  "group": "ifcb_bin"
+ },
+ "cohorts": {
+  "uto2021": {
+   "cohort": "SYKE Ut\u00f6 2021 (run 123 cohort)",
+   "label": "test reused",
+   "use": "fourth use",
+   "n_predicted": 36922,
+   "n_scored": 36922,
+   "bins": 58,
+   "crops_by_class": {
+    "Centric_diatoms": 9759,
+    "Chaetoceros_spp": 1264,
+    "Cryptophyceae": 17477,
+    "Pyramimonas_spp": 8422
+   },
+   "day_batches": {
+    "n": 52,
+    "median_crops": 459.0,
+    "min_crops": 77,
+    "max_crops": 6145,
+    "single_crop": 0
+   },
+   "v3_2_changes_from_v3": 5094,
+   "scores": {
+    "V3": {
+     "macro_f1": 55.19,
+     "accuracy": 59.25,
+     "balanced_accuracy": 58.67,
+     "per_class_f1": {
+      "Centric_diatoms": 25.77,
+      "Chaetoceros_spp": 41.59,
+      "Cryptophyceae": 81.13,
+      "Pyramimonas_spp": 72.26
+     },
+     "predicted_outside_scored_classes_pct": 17.25
+    },
+    "V3_2": {
+     "macro_f1": 63.15,
+     "accuracy": 67.76,
+     "balanced_accuracy": 63.54,
+     "per_class_f1": {
+      "Centric_diatoms": 28.42,
+      "Chaetoceros_spp": 51.95,
+      "Cryptophyceae": 89.97,
+      "Pyramimonas_spp": 82.25
+     },
+     "predicted_outside_scored_classes_pct": 18.89
+    },
+    "V3_2_no_offsets": {
+     "macro_f1": 61.14,
+     "accuracy": 65.52,
+     "balanced_accuracy": 62.69,
+     "per_class_f1": {
+      "Centric_diatoms": 27.78,
+      "Chaetoceros_spp": 50.0,
+      "Cryptophyceae": 87.15,
+      "Pyramimonas_spp": 79.63
+     },
+     "predicted_outside_scored_classes_pct": 18.78
+    },
+    "IMG092": {
+     "macro_f1": 54.82,
+     "accuracy": 52.25,
+     "balanced_accuracy": 60.53,
+     "per_class_f1": {
+      "Centric_diatoms": 28.69,
+      "Chaetoceros_spp": 55.26,
+      "Cryptophyceae": 68.18,
+      "Pyramimonas_spp": 67.15
+     },
+     "predicted_outside_scored_classes_pct": 17.21
+    }
+   },
+   "comparisons": [
+    {
+     "diff_pp": 7.96,
+     "lo_pp": 6.4,
+     "hi_pp": 9.36,
+     "fixes": 3387,
+     "breaks": 245,
+     "a": "V3_2",
+     "b": "V3",
+     "per_class_f1_diff_pp": {
+      "Centric_diatoms": 2.66,
+      "Chaetoceros_spp": 10.36,
+      "Cryptophyceae": 8.84,
+      "Pyramimonas_spp": 9.99
+     },
+     "verdict": "better"
+    }
+   ],
+   "diagnostic_no_offsets_minus_v3": {
+    "diff_pp": 5.95,
+    "lo_pp": 4.51,
+    "hi_pp": 7.19,
+    "fixes": 2590,
+    "breaks": 277,
+    "a": "V3_2_no_offsets",
+    "b": "V3",
+    "per_class_f1_diff_pp": {
+     "Centric_diatoms": 2.01,
+     "Chaetoceros_spp": 8.41,
+     "Cryptophyceae": 6.02,
+     "Pyramimonas_spp": 7.37
+    },
+    "verdict": "better"
+   }
+  },
+  "syke2025": {
+   "cohort": "SYKE-plankton_IFCB_2025 (run 125 cohort)",
+   "label": "test reused",
+   "use": "second use",
+   "n_predicted": 1083,
+   "n_scored": 1071,
+   "bins": 79,
+   "crops_by_class": {
+    "Centric_diatoms": 503,
+    "Chaetoceros_spp": 327,
+    "Cryptophyceae": 241
+   },
+   "day_batches": {
+    "n": 20,
+    "median_crops": 3.0,
+    "min_crops": 1,
+    "max_crops": 595,
+    "single_crop": 6
+   },
+   "v3_2_changes_from_v3": 118,
+   "scores": {
+    "V3": {
+     "macro_f1": 61.78,
+     "accuracy": 51.45,
+     "balanced_accuracy": 61.88,
+     "per_class_f1": {
+      "Centric_diatoms": 18.34,
+      "Chaetoceros_spp": 74.1,
+      "Cryptophyceae": 92.89
+     },
+     "predicted_outside_scored_classes_pct": 31.19
+    },
+    "V3_2": {
+     "macro_f1": 57.98,
+     "accuracy": 51.26,
+     "balanced_accuracy": 63.36,
+     "per_class_f1": {
+      "Centric_diatoms": 6.12,
+      "Chaetoceros_spp": 72.6,
+      "Cryptophyceae": 95.22
+     },
+     "predicted_outside_scored_classes_pct": 27.45
+    },
+    "V3_2_no_offsets": {
+     "macro_f1": 56.95,
+     "accuracy": 50.51,
+     "balanced_accuracy": 62.54,
+     "per_class_f1": {
+      "Centric_diatoms": 4.62,
+      "Chaetoceros_spp": 71.94,
+      "Cryptophyceae": 94.3
+     },
+     "predicted_outside_scored_classes_pct": 27.45
+    },
+    "IMG092": {
+     "macro_f1": 72.28,
+     "accuracy": 58.64,
+     "balanced_accuracy": 66.48,
+     "per_class_f1": {
+      "Centric_diatoms": 42.17,
+      "Chaetoceros_spp": 82.75,
+      "Cryptophyceae": 91.93
+     },
+     "predicted_outside_scored_classes_pct": 32.49
+    }
+   },
+   "comparisons": [
+    {
+     "diff_pp": -3.8,
+     "lo_pp": -5.21,
+     "hi_pp": 2.88,
+     "fixes": 35,
+     "breaks": 37,
+     "a": "V3_2",
+     "b": "V3",
+     "per_class_f1_diff_pp": {
+      "Centric_diatoms": -12.22,
+      "Chaetoceros_spp": -1.5,
+      "Cryptophyceae": 2.33
+     },
+     "verdict": "no difference shown"
+    },
+    {
+     "diff_pp": -14.3,
+     "lo_pp": -19.47,
+     "hi_pp": -5.96,
+     "fixes": 59,
+     "breaks": 138,
+     "a": "V3_2",
+     "b": "IMG092",
+     "per_class_f1_diff_pp": {
+      "Centric_diatoms": -36.05,
+      "Chaetoceros_spp": -10.15,
+      "Cryptophyceae": 3.29
+     },
+     "verdict": "inconclusive"
+    }
+   ],
+   "diagnostic_no_offsets_minus_v3": {
+    "diff_pp": -4.82,
+    "lo_pp": -6.62,
+    "hi_pp": 2.83,
+    "fixes": 31,
+    "breaks": 41,
+    "a": "V3_2_no_offsets",
+    "b": "V3",
+    "per_class_f1_diff_pp": {
+     "Centric_diatoms": -13.71,
+     "Chaetoceros_spp": -2.17,
+     "Cryptophyceae": 1.41
+    },
+    "verdict": "no difference shown"
+   }
+  }
+ }
+}

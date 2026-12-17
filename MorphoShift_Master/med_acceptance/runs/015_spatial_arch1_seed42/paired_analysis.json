@@ -1,0 +1,30 @@
+{
+  "comparison": "local minus parameter-matched shared attention, macro-F1",
+  "observed_difference": -0.08200532138861183,
+  "bootstrap_unit": "development station-day",
+  "development_groups": 12,
+  "resamples": 2000,
+  "percentile_95_interval": [
+    -0.10581876247225562,
+    -0.05332212064410219
+  ],
+  "fraction_resamples_local_better": 0.0,
+  "physical_range_sensitivity": {
+    "pooled": {
+      "images_with_any_ratio_outside_0_1": 131,
+      "unclipped_macro_f1": 0.4810372694423873,
+      "clipped_macro_f1": 0.48437915479436516
+    },
+    "shared": {
+      "images_with_any_ratio_outside_0_1": 241,
+      "unclipped_macro_f1": 0.5886515584812343,
+      "clipped_macro_f1": 0.5882100325770512
+    },
+    "local": {
+      "images_with_any_ratio_outside_0_1": 216,
+      "unclipped_macro_f1": 0.5066462370926225,
+      "clipped_macro_f1": 0.5075395899006182
+    }
+  },
+  "reserved_test_evaluated": false
+}

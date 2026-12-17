@@ -1,0 +1,242 @@
+[
+  {
+    "epoch": 1,
+    "train_concept_mse": 1.2693413825035096,
+    "train_teacher_kl_t2": 10.860965682983398,
+    "train_total": 1.595170347213745,
+    "source_valid_concept_mse": 1.1240575313568115,
+    "source_valid_teacher_kl_t2": 8.44982624053955
+  },
+  {
+    "epoch": 2,
+    "train_concept_mse": 0.9437814087867736,
+    "train_teacher_kl_t2": 8.733083103179931,
+    "train_total": 1.2057739086151122,
+    "source_valid_concept_mse": 1.0651366710662842,
+    "source_valid_teacher_kl_t2": 8.24079418182373
+  },
+  {
+    "epoch": 3,
+    "train_concept_mse": 0.8534564437866211,
+    "train_teacher_kl_t2": 8.001066123962403,
+    "train_total": 1.0934884185791016,
+    "source_valid_concept_mse": 1.0066365003585815,
+    "source_valid_teacher_kl_t2": 7.7564473152160645
+  },
+  {
+    "epoch": 4,
+    "train_concept_mse": 0.7898531002998352,
+    "train_teacher_kl_t2": 7.356237716674805,
+    "train_total": 1.0105402178764342,
+    "source_valid_concept_mse": 0.9488964676856995,
+    "source_valid_teacher_kl_t2": 7.370275020599365
+  },
+  {
+    "epoch": 5,
+    "train_concept_mse": 0.7357814798355102,
+    "train_teacher_kl_t2": 6.808323741912842,
+    "train_total": 0.9400311889648437,
+    "source_valid_concept_mse": 0.889286994934082,
+    "source_valid_teacher_kl_t2": 6.896880149841309
+  },
+  {
+    "epoch": 6,
+    "train_concept_mse": 0.6890512590408325,
+    "train_teacher_kl_t2": 6.334172630310059,
+    "train_total": 0.8790764298439026,
+    "source_valid_concept_mse": 0.8394046425819397,
+    "source_valid_teacher_kl_t2": 6.496278762817383
+  },
+  {
+    "epoch": 7,
+    "train_concept_mse": 0.6482615203857421,
+    "train_teacher_kl_t2": 5.939407707214356,
+    "train_total": 0.8264437465667724,
+    "source_valid_concept_mse": 0.8003748059272766,
+    "source_valid_teacher_kl_t2": 6.192797660827637
+  },
+  {
+    "epoch": 8,
+    "train_concept_mse": 0.6121667532920837,
+    "train_teacher_kl_t2": 5.57910152053833,
+    "train_total": 0.7795397901535034,
+    "source_valid_concept_mse": 0.7575669288635254,
+    "source_valid_teacher_kl_t2": 5.87351131439209
+  },
+  {
+    "epoch": 9,
+    "train_concept_mse": 0.5803512179851532,
+    "train_teacher_kl_t2": 5.264190002441406,
+    "train_total": 0.7382769145965576,
+    "source_valid_concept_mse": 0.7204816341400146,
+    "source_valid_teacher_kl_t2": 5.652205467224121
+  },
+  {
+    "epoch": 10,
+    "train_concept_mse": 0.5515509295463562,
+    "train_teacher_kl_t2": 5.00336548614502,
+    "train_total": 0.7016518964767456,
+    "source_valid_concept_mse": 0.6861564517021179,
+    "source_valid_teacher_kl_t2": 5.345831394195557
+  },
+  {
+    "epoch": 11,
+    "train_concept_mse": 0.5257557735443116,
+    "train_teacher_kl_t2": 4.750967407226563,
+    "train_total": 0.6682847952842712,
+    "source_valid_concept_mse": 0.6533908843994141,
+    "source_valid_teacher_kl_t2": 5.084418296813965
+  },
+  {
+    "epoch": 12,
+    "train_concept_mse": 0.5028874363899231,
+    "train_teacher_kl_t2": 4.530478855133056,
+    "train_total": 0.63880179977417,
+    "source_valid_concept_mse": 0.627080500125885,
+    "source_valid_teacher_kl_t2": 4.846220970153809
+  },
+  {
+    "epoch": 13,
+    "train_concept_mse": 0.48246204233169554,
+    "train_teacher_kl_t2": 4.333103050231934,
+    "train_total": 0.6124551267623901,
+    "source_valid_concept_mse": 0.6010529398918152,
+    "source_valid_teacher_kl_t2": 4.5949554443359375
+  },
+  {
+    "epoch": 14,
+    "train_concept_mse": 0.463882652759552,
+    "train_teacher_kl_t2": 4.151603507995605,
+    "train_total": 0.5884307551383973,
+    "source_valid_concept_mse": 0.5748413801193237,
+    "source_valid_teacher_kl_t2": 4.459956645965576
+  },
+  {
+    "epoch": 15,
+    "train_concept_mse": 0.44780965042114257,
+    "train_teacher_kl_t2": 3.9810789585113526,
+    "train_total": 0.5672420129776001,
+    "source_valid_concept_mse": 0.5572229623794556,
+    "source_valid_teacher_kl_t2": 4.295646667480469
+  },
+  {
+    "epoch": 16,
+    "train_concept_mse": 0.4327739400863648,
+    "train_teacher_kl_t2": 3.839353899002075,
+    "train_total": 0.5479545545578003,
+    "source_valid_concept_mse": 0.5377342700958252,
+    "source_valid_teacher_kl_t2": 4.1029863357543945
+  },
+  {
+    "epoch": 17,
+    "train_concept_mse": 0.4197035758495331,
+    "train_teacher_kl_t2": 3.690843090057373,
+    "train_total": 0.5304288673400879,
+    "source_valid_concept_mse": 0.5160554647445679,
+    "source_valid_teacher_kl_t2": 3.924437999725342
+  },
+  {
+    "epoch": 18,
+    "train_concept_mse": 0.4076803631782532,
+    "train_teacher_kl_t2": 3.5704259548187256,
+    "train_total": 0.514793137550354,
+    "source_valid_concept_mse": 0.5031291842460632,
+    "source_valid_teacher_kl_t2": 3.8093068599700928
+  },
+  {
+    "epoch": 19,
+    "train_concept_mse": 0.39700441956520083,
+    "train_teacher_kl_t2": 3.450464511871338,
+    "train_total": 0.500518355846405,
+    "source_valid_concept_mse": 0.4884769916534424,
+    "source_valid_teacher_kl_t2": 3.7066805362701416
+  },
+  {
+    "epoch": 20,
+    "train_concept_mse": 0.38709959721565246,
+    "train_teacher_kl_t2": 3.3496648750305176,
+    "train_total": 0.48758954191207887,
+    "source_valid_concept_mse": 0.47437119483947754,
+    "source_valid_teacher_kl_t2": 3.5917716026306152
+  },
+  {
+    "epoch": 21,
+    "train_concept_mse": 0.3786160850524902,
+    "train_teacher_kl_t2": 3.250146900177002,
+    "train_total": 0.47612048625946046,
+    "source_valid_concept_mse": 0.46187806129455566,
+    "source_valid_teacher_kl_t2": 3.4745240211486816
+  },
+  {
+    "epoch": 22,
+    "train_concept_mse": 0.3702488911151886,
+    "train_teacher_kl_t2": 3.1694195861816405,
+    "train_total": 0.46533148002624514,
+    "source_valid_concept_mse": 0.45218414068222046,
+    "source_valid_teacher_kl_t2": 3.346982479095459
+  },
+  {
+    "epoch": 23,
+    "train_concept_mse": 0.3628710653781891,
+    "train_teacher_kl_t2": 3.0812178268432615,
+    "train_total": 0.45530759620666506,
+    "source_valid_concept_mse": 0.43956321477890015,
+    "source_valid_teacher_kl_t2": 3.2571563720703125
+  },
+  {
+    "epoch": 24,
+    "train_concept_mse": 0.35620504117012025,
+    "train_teacher_kl_t2": 3.006166578292847,
+    "train_total": 0.4463900375366211,
+    "source_valid_concept_mse": 0.42959046363830566,
+    "source_valid_teacher_kl_t2": 3.159762144088745
+  },
+  {
+    "epoch": 25,
+    "train_concept_mse": 0.34979967164993286,
+    "train_teacher_kl_t2": 2.9405277099609375,
+    "train_total": 0.4380155010223389,
+    "source_valid_concept_mse": 0.4220474064350128,
+    "source_valid_teacher_kl_t2": 3.1028811931610107
+  },
+  {
+    "epoch": 26,
+    "train_concept_mse": 0.34421367692947386,
+    "train_teacher_kl_t2": 2.876308271408081,
+    "train_total": 0.4305029249191284,
+    "source_valid_concept_mse": 0.4133889377117157,
+    "source_valid_teacher_kl_t2": 3.0080885887145996
+  },
+  {
+    "epoch": 27,
+    "train_concept_mse": 0.338795919418335,
+    "train_teacher_kl_t2": 2.82529052734375,
+    "train_total": 0.4235546326637268,
+    "source_valid_concept_mse": 0.40316149592399597,
+    "source_valid_teacher_kl_t2": 2.9524824619293213
+  },
+  {
+    "epoch": 28,
+    "train_concept_mse": 0.3341919693946838,
+    "train_teacher_kl_t2": 2.7669930000305176,
+    "train_total": 0.4172017548084259,
+    "source_valid_concept_mse": 0.39821168780326843,
+    "source_valid_teacher_kl_t2": 2.8849575519561768
+  },
+  {
+    "epoch": 29,
+    "train_concept_mse": 0.32949611377716065,
+    "train_teacher_kl_t2": 2.721664758682251,
+    "train_total": 0.4111460528373718,
+    "source_valid_concept_mse": 0.392900288105011,
+    "source_valid_teacher_kl_t2": 2.8029470443725586
+  },
+  {
+    "epoch": 30,
+    "train_concept_mse": 0.32530678153038023,
+    "train_teacher_kl_t2": 2.677890163421631,
+    "train_total": 0.4056434848308563,
+    "source_valid_concept_mse": 0.387119323015213,
+    "source_valid_teacher_kl_t2": 2.8222594261169434
+  }
+]

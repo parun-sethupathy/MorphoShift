@@ -1,0 +1,8 @@
+{
+ "cv_macro_f1": 91.44,
+ "expected": 91.44,
+ "noise03_drop": 1.62,
+ "expected_drop": 1.62,
+ "agreement_run105_base": 1.0,
+ "passed": true
+}

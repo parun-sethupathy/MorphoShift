@@ -1,0 +1,9 @@
+{
+ "rows_fitted": 36983,
+ "n_terms": 53,
+ "n_pairs": 3,
+ "outer_bags": 1,
+ "interactions": 3,
+ "non_monotone_declared_curves": 0,
+ "seconds": 154.3
+}

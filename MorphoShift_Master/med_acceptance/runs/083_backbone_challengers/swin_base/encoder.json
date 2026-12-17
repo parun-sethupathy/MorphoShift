@@ -1,0 +1,11 @@
+{
+  "model": "torchvision.swin_b",
+  "block": 2,
+  "checkpoint": {
+    "url": "https://download.pytorch.org/models/swin_b-68c6b09e.pth",
+    "sha256": "68c6b09e73c66f27db19af59df563497fac4fc7889e42d82a0858b32c451a893",
+    "verification": "publisher SHA256 prefix"
+  },
+  "torch": "2.8.0+cu128",
+  "timm": "1.0.31"
+}

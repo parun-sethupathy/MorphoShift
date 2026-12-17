@@ -1,0 +1,118 @@
+{
+  "runner_sha256": "486127cd453eb53d8dde478cf18af4bf8c641364aee3cf5bdae9e8d323ee1d49",
+  "concepts_sha256": "59ab4e15224e0283333657094dea0f5c85d8113fd676d25ce2939d6a19cb3fd5",
+  "prior_inputs": {
+    "manifest.csv": "fdf74e01d4bd97ae284a71d005a9b4294d8e29d4603e46da5a85e9c3dd70e797",
+    "config.json": "27bffb93098b5a29766fd34a782712872ef910d97d61e2ef109552e1233b6c3c",
+    "matched_ebm.joblib": "c475233e23ccb7638680764b13cc1d95d11f69d8900dec98b4587177b457e646",
+    "clean_scoring.npz": "8fb69b018100cba1865799ceef33a8a318d77f18266a4734a2cefe04c9c6e2c3",
+    "noise03_scoring.npz": "b833dd657def3ada0816dd25f918a76764b01746511aa5054a31a4cd9ad2d1b0",
+    "training_noise_augmentation.npz": "54e8fe245f537b5a2ddf4f72e4e7dbaa8765e571d997124f0f16d9de827678b2",
+    "noise_seed42.pt": "ade3c6b0294eda6ebc81556f044e81c4b201f57be14a270e6820485b10fc63d0",
+    "noise_seed43.pt": "b5fd647f17a247e1bd6d7758a34575c97dd72889446da229e1ebd47611707d68",
+    "noise_seed44.pt": "8f3309c0c1c4a910b04a712777172a90c246f61ab19effe2d07a71b37186fec2"
+  },
+  "blur_config_sha256": "e0196be6cdc4cd8bb8d66fcc46c313451ba1146882e2a81b325742bee6d0c2df",
+  "blur_runner_sha256": "8808cbd3979ba77a67facf4975fd150f8595dac3a05fd2b93a4b487c190f4c15",
+  "blur_caches": {
+    "score_defocus_00000.npz": "971012968c0270b0ebb284094c20bf9ebaf48d83b9920def18e14b6610c177c4",
+    "score_defocus_00512.npz": "0ad3c5ce9f0f0176105aea5e02e523dd021b7647cd713340df7849f82d21f450",
+    "score_defocus_01024.npz": "43b3d1b8dabb611fc21570dc78b81e00c7b669703798ce619f29c176319c7de1",
+    "score_defocus_01536.npz": "ac3da6f04f7f426af8e2f022a56663043182f6d4b950f08a62a23cd3d9bd6104",
+    "score_defocus_02048.npz": "f2e97c593871ee93d3dfebfdb53b10d802ae851915e3f8900642beb84446b904",
+    "score_defocus_02560.npz": "f6ef4ff1db6bbde02e916fcca3c3476c6cb6619bd97ba77032dc7415a096e2bf",
+    "score_defocus_03072.npz": "fc70384005621d85b717d876ddba135db87f78173d53d479b9f58cc0ca25e9a3",
+    "score_defocus_03584.npz": "d03e425b02923a00fd85fed30c09f36d172841c0b4456be751d6fa54a96407b6",
+    "score_defocus_04096.npz": "e2b16c300ea3b4697048d295b6ca15888c172534c58d4c0b91e03a9b17351640",
+    "score_defocus_04608.npz": "9b1361ac8b5d9add388df9b2222651d91e09b0c3af44e4d3428539f7a4989645",
+    "score_defocus_05120.npz": "6faf6e35dd440fe8e50fef18d071c35f98357ef611316f232ce7a9f32d1ed313",
+    "score_defocus_05632.npz": "0b5d80809f1c0d8737e148202952e944ee99f944b62a823e4907b05efd3450b7",
+    "score_defocus_06144.npz": "e8ba99e08964e7cce3996f389fc3d5553a8b754594e16a958f2132daf50fc0de",
+    "score_defocus_06656.npz": "2e95f3b9c45c370599784f57f7772f0b1f635f136f085d5725fbf95f3fad599c",
+    "score_defocus_07168.npz": "edd3319929da1ffdbdb71268c3424fff305d3d4e4ae4b732272680eee88a260b",
+    "score_defocus_07680.npz": "6c16590ec83a1610dd8a8ca6f7b9260be91aa843ee96abd93cfcd0f5c1fe7823",
+    "score_motion_00000.npz": "89eefc5dca370080f49a88973f28699e257cf91304ca9d64b14d7ea893f7689d",
+    "score_motion_00512.npz": "23b035fee50edada3098fb7ffd5ef85a466bffd619a7f3759d2c308de50f0229",
+    "score_motion_01024.npz": "c459cb7b442e2133cef65bc3547318e8ac5f32305a91f69327045081c45ca611",
+    "score_motion_01536.npz": "57252f8e4401d61d9344b8d9e367a00d97893697084d3c256813819066979b1a",
+    "score_motion_02048.npz": "89a8326498c56d8bcf948d05c08c053414e56abec3425e2859464f1dc97b2cda",
+    "score_motion_02560.npz": "cf63fffeff42d61ca180e367c22af076e76abea4c08cc008e76ca8150eb3c4ed",
+    "score_motion_03072.npz": "7c70681090a847539a752f065e1f64d539092908aea46ed8ab94f3d3c7b228fe",
+    "score_motion_03584.npz": "14e11a35109a6d6894b0651294302be9245a153cd38bda6cf6263920f7e26ccb",
+    "score_motion_04096.npz": "6e91f9be5b6134dafa5726856dda71c4a4bd2eeef11b1a8691db81b68dd5dca6",
+    "score_motion_04608.npz": "c0975b5b80b8c274fbdeebc6a6d8bd63104121f4d5fdfeff959fc25a765ec271",
+    "score_motion_05120.npz": "c8252ad24b93fe65cd6550137d2a8c38c0a87d9e24844fbb41b51e72146650f6",
+    "score_motion_05632.npz": "f4e79cf29b46134ee7bc3544da989d51e0dd87a86948ed42e6844dce4fe3ac15",
+    "score_motion_06144.npz": "362c2323a4bf7a3a02f2a80557669bcc6a0c725effa6c6acc5536bd5593c7f3a",
+    "score_motion_06656.npz": "470140e50b3b9d526c6a2f616d9a87f5176495e4e4a4d28a0d19a1063182b7d6",
+    "score_motion_07168.npz": "458826ac01af99c5d9c6ceb2db6563f61ad774bc598b36deb20b0fde6edd1c17",
+    "score_motion_07680.npz": "9094f0ff754a9da7c735c8be985e1f798c1e726eb9f3aaa540f4502026cc783a"
+  },
+  "source_archive_md5": "545596d0ec137e70b44cdddf5d28bec5",
+  "fit_feature_sha256": "179d241c186097a4ae97df2f85efe09fbd8fd011e481532a63123c94db260949",
+  "v4_sha256": "7bd56e876de3a598cd69557d2a76fb1d6d4a1a68ec13d47089a618c76d39e6d4",
+  "symmetry_cache_sha256": "d8df534c80b5e4294a026b74d67cd3614b63a062a4c09431264c0518aa198ae8",
+  "roles": {
+    "fit": 16852,
+    "augmentation": 5000,
+    "scoring": 7790
+  },
+  "scoring_days": 9,
+  "schema": [
+    "Area",
+    "Eccentricity",
+    "Solidity",
+    "numBlobs",
+    "FeretDiameter",
+    "MinorAxisLength",
+    "Extent",
+    "Area_over_PerimeterSquared",
+    "texture_entropy",
+    "texture_average_contrast",
+    "mirror_asymmetry_over_span",
+    "half_turn_asymmetry_over_span",
+    "quarter_turn_asymmetry_over_span",
+    "gray_level_skew",
+    "estimated_biovolume",
+    "grid_edge_density",
+    "grid_edge_alignment",
+    "grid_repetition_strength",
+    "contrast_vertical_reflection_difference",
+    "contrast_horizontal_reflection_difference",
+    "contrast_half_turn_difference",
+    "contrast_quarter_turn_difference"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "projection_epochs": 40,
+  "interactions": 3,
+  "conditions": [
+    "clean",
+    "noise03",
+    "defocus",
+    "motion"
+  ],
+  "new_direct_preprocessing": "raw fixed measurements with no quality trigger",
+  "exposure": {
+    "per_day": 32,
+    "darken": [
+      0.8,
+      -12
+    ],
+    "brighten": [
+      1.2,
+      12
+    ],
+    "rotate_degrees": 90
+  },
+  "gate": {
+    "condition": "motion",
+    "motion_gain": 0.01,
+    "motion_error_reduction": 0.05,
+    "clean_tolerance_vs_archive": 0.005
+  },
+  "sealed_tests_accessed": false
+}

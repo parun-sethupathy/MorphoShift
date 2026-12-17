@@ -1,0 +1,33 @@
+{
+  "pairs": 315,
+  "fixed": 30,
+  "broken": 0,
+  "mean_margin_delta": 2.5047741935451286,
+  "mean_at_reference": 0.828978987736467,
+  "mean_named_terms": {
+    "texture_average_gray_level": 1.072987116071995,
+    "quarter_turn_asymmetry_over_span": 0.7785078832322243,
+    "grid_edge_alignment": 0.48590980350467494,
+    "grid_repetition_strength": 0.4762278616044749,
+    "texture_entropy": 0.40233433668857715,
+    "Eccentricity": 0.17725983085409575,
+    "contrast_half_turn_difference": 0.09536358983013352,
+    "Extent": 0.06867798880162042,
+    "contrast_horizontal_reflection_difference": 0.06415929959533966,
+    "MinorAxisLength": 0.027681282075552597,
+    "mirror_asymmetry_over_span": 0.019343261823139075,
+    "estimated_biovolume": 0.018937734974035142,
+    "grid_edge_density": 0.004841068642208358,
+    "Solidity": 0.0012129181852166783,
+    "FeretDiameter": -0.020849750372706068,
+    "Area": -0.02715999888958754,
+    "Area_over_PerimeterSquared": -0.07956795080094334,
+    "numBlobs": -0.09830417610034167,
+    "contrast_vertical_reflection_difference": -0.17024395007077184,
+    "contrast_quarter_turn_difference": -0.1766525594442587,
+    "texture_average_contrast": -0.19653966748385754,
+    "half_turn_asymmetry_over_span": -0.41120450574360584,
+    "gray_level_skew": -0.8371262111685529
+  },
+  "reference": "Median on the 892 SYKE images, used only to center the post-hoc explanation."
+}

@@ -1,0 +1,12 @@
+{
+  "model": "tnt_b_patch16_224.in1k",
+  "block": 5,
+  "checkpoint": {
+    "sha256": "ca69a9461af376f01062e63ffa620f1bf70d7655c71f9d20858ac3d73df128e8",
+    "size": 261749048,
+    "url": "https://huggingface.co/timm/tnt_b_patch16_224.in1k/resolve/872e25da4c52ad29f35e42d94cbdfdec6ebdd103/model.safetensors",
+    "revision": "872e25da4c52ad29f35e42d94cbdfdec6ebdd103"
+  },
+  "torch": "2.8.0+cu128",
+  "timm": "1.0.31"
+}

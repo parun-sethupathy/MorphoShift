@@ -1,0 +1,26 @@
+{
+ "baseline": {
+  "cv_macro_f1": 91.44,
+  "expected": 91.44,
+  "noise03_drop": 1.62,
+  "expected_drop": 1.62
+ },
+ "combo_ns": {
+  "cv_macro_f1": 91.52,
+  "expected": 91.52,
+  "noise03_drop": 1.46
+ },
+ "tolerance": 0.05,
+ "checks": {
+  "baseline_f1": true,
+  "baseline_drop": true,
+  "combo_ns_f1": true
+ },
+ "passed": true,
+ "copied_from_run105": {
+  "equiv_clean.npz": "ae2eb13b02399a995ddd2a1c3510cdbc7d08c9aca794a0b364c7cb898f383f61",
+  "equiv_noise03.npz": "8d6473996649560ed29916dd988b8ad08d1127dd51c2f0240908ff9c6a648dd7",
+  "g8_corr.json": "d1029768f5ad6231af81559e6f1ab477909209c2ee200225c9537bf02de1334b"
+ },
+ "folds": "run 105 GroupKFold(5), 42 training days"
+}

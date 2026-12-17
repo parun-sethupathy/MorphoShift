@@ -1,0 +1,5 @@
+# Is the Scottish gain specific to predicted visible-cell count?
+
+Use run 079's fixed predictions and nested folds. Compare the predicted count and direct IFCB blob control head-to-head with the same bootstrap and weights. Check all single-day omissions and report the largest Skeletonema date separately. This is a retrospective sensitivity analysis. Define the largest date from counts in the acquisition manifest.
+
+Refit two diagnostics using the identical nested folds and standardized logistic recipe. First, use the predicted cell count rounded to a whole cell. Second, add only the signed log-count prediction error to the original 23 concepts. The second arm is only possible when the human count is known. It detects class information encoded in estimation error and cannot be an inference model. Score residual and rounded arms with the same weights. The audit does not alter the previous selection result. The broader model should advance only with a new multi-genus cohort and explicit controls against simple blob measures.

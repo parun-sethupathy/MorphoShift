@@ -1,0 +1,21 @@
+# Run 117: Phase D preparation, summary (8 December 2026, about 00:00)
+
+Nothing was scored. No SYKE 2022 or FlowCam image was decoded. Archives and files were read as raw bytes for hashing, and SYKE PNG headers were read by byte offset; no image library was imported (`members_check.py` asserts this). The smoke tests opened only 20 Utö 2021 crops (run 099 data) and 20 CytoSense fitting crops. All work ran on the CPU, with at most 2 processes. The closing proof script printed `hash ok 28 bad 0` and `compile ok`; run 108 `frozen.json` checks 12/12.
+
+**Files:** `SYKE_MEMBERS.md`, `SYKE2022_MAPPING.csv`, `DAPLANKTON_MEMBERS.md`, `PROTOCOL_SYKE2022_FINAL.md`, `PROTOCOL_DAPLANKTON_FINAL.md`, this summary; scripts `score_syke.py` and `score_dap.py` (with `front117.py`, `libworker117.py`, smoke-only `cpu_shim117.py`), `members_check.py` and its outputs, `v2_inputs_check.py`.
+
+**Findings**
+- SYKE 2022: the MD5 matches the download record. 63,074 images in 50 folders; no `Unclassifiable` folder; no duplicate bytes. The mapped cohort is 17,652 images in 4 Med classes (the ten run 099 folders). `Prorocentrum_cordatum` is excluded (a different species from the Med *P. redfieldii*).
+- **SYKE 2022 file names carry no sample or bin** (`<old class>_<n>.png`; the time stamps are export dates). The set is a curated training set from 2016 to 2019 (about 114 samples), not whole natural samples.
+- **DAPlankton SEA IFCB is a 256x256 re-encoded copy of 31 SYKE 2022 classes** (identical counts per class). Byte hashes cannot see this. It does not matter for leakage, since no model ever used SEA, but scoring SYKE 2022 also uses up SEA IFCB as an independent test.
+- DAPlankton: the manifest hash matches and all 111,924 files are byte-verified. The FlowCam reserve has 0 byte overlap with anything else. There are no culture or sample ids and no pixel scale, and all images are already 256x256. Only 4 LAB labels map to Med classes, so Design 1 is not run.
+- Literature: Kraft's split is not recoverable (stratified 60/20/20, weighted F1 0.95 on a test set padded 50/50 with unclassifiable images). DAPlankton's no-adaptation baseline is 38.5 with AlexNet and 28.9 with ResNet-18; both project notes were right.
+- Smoke tests pass. On the 20 Utö crops, the predictions agree with run 099's GPU predictions on 19 of 20 for LIB-R4 and 20 of 20 for the other three models. The LIB-R4 v2 input builder reproduces run 108's matrix exactly (difference 0.0 on 27,385 Med training crops).
+
+**Points that need the desktop session's attention (the protocols set defaults so they are runnable as written)**
+1. **SYKE bootstrap:** decision 4 assumed a bin bootstrap, which this data cannot support. The protocol uses a paired image bootstrap and a file-index block bootstrap, and lets the wider one govern, by analogy with decision 10. Both still treat crops from one sample as partly independent, so the non-inferiority and repair verdicts are less firm than planned. Confirm, or set a stricter rule, before run 118 dates the amendment.
+2. **Tier B 0.82** was a weighted F1 on Kraft's natural-sample set; here it is checked as macro-F1 on four mapped classes of a curated set. Kept as decided, with the caveat written in.
+3. **GPU needed for both scoring passes:** the frozen encoder and estimators are hard-wired to CUDA, so the passes wait for run 116 to free the GPU.
+4. **F1, if it passes adoption, changes the Swin encoder.** `score_syke.py` stops on such an entry; run 118 must add the second front-end pass. F2 bundles must be in run 108 format.
+
+**Addendum, 8 December 2026, about 00:10.** The desktop session accepted run 117 and settled the four points. (1) The image and file-index block bootstraps stay, with the wider interval governing. The protocol now states that about 114 samples lie behind the set, so both intervals are optimistic, and that any better or worse verdict needs the same sign in at least 3 of the 4 per-class F1 differences, otherwise it is inconclusive (`score_syke.verdict`, unit-checked on 9 cases). (2) Tier B is kept, with the caveat. (3) The passes wait for runs 116 and 118. (4) `score_syke.py` now has the F1 second Swin pass, gated by run 118 `SCORING_ENTRIES.md`. Its self-test, with frozen files standing in for F1, reproduced the first pass exactly. The smoke test with real run 118 files comes later. Nothing was scored.

@@ -1,0 +1,6 @@
+{
+  "stage": "measurement_gate",
+  "state": "failed_stop_rule",
+  "fixed_grid": "closed",
+  "router": "closed"
+}

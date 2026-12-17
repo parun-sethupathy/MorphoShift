@@ -1,0 +1,18 @@
+{
+ "matrices_identical_to_run105": true,
+ "n_terms": 53,
+ "pairs": [
+  "MinorAxisLength & efd_entropy",
+  "grid_edge_alignment & grid_repetition_strength",
+  "grid_repetition_strength & efd_h4"
+ ],
+ "pairs_allowed": true,
+ "declared_curves_non_monotonic": 0,
+ "declared_curves_present": 10,
+ "in_sample_macro_f1_estimate_view_sanity_only": 94.9,
+ "copied_from_run105": {
+  "equiv_clean.npz": "ae2eb13b02399a995ddd2a1c3510cdbc7d08c9aca794a0b364c7cb898f383f61",
+  "equiv_noise03.npz": "8d6473996649560ed29916dd988b8ad08d1127dd51c2f0240908ff9c6a648dd7",
+  "g8_corr.json": "d1029768f5ad6231af81559e6f1ab477909209c2ee200225c9537bf02de1334b"
+ }
+}

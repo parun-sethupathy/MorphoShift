@@ -1,0 +1,518 @@
+{
+  "status": "provisional MedPlanktonSet model",
+  "local_noise_filter_applied": false,
+  "prediction": {
+    "class": "Chaetoceros_spp",
+    "class_probability": 0.9349037136557404,
+    "class_logit": 3.715422458001032,
+    "class_intercept": 0.0,
+    "top_three": [
+      {
+        "class": "Chaetoceros_spp",
+        "probability": 0.9349037136557404
+      },
+      {
+        "class": "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus",
+        "probability": 0.054627788113914076
+      },
+      {
+        "class": "Asterionellopsis_cf._glacialis",
+        "probability": 0.008548872988519635
+      }
+    ],
+    "concepts": [
+      {
+        "concept": "Area",
+        "model_value": 6.3911776040074555,
+        "value": 595.5586760987633,
+        "transform": "log1p",
+        "source": "estimated",
+        "class_logit_contribution": -0.18389577937948426
+      },
+      {
+        "concept": "Eccentricity",
+        "model_value": 0.8237471670028774,
+        "value": 0.8237471670028774,
+        "transform": "identity",
+        "source": "estimated",
+        "class_logit_contribution": -0.5649633751414537
+      },
+      {
+        "concept": "Solidity",
+        "model_value": 0.8469968699961313,
+        "value": 0.8469968699961313,
+        "transform": "identity",
+        "source": "estimated",
+        "class_logit_contribution": 0.5603495864328791
+      },
+      {
+        "concept": "numBlobs",
+        "model_value": 1.7497396387127795,
+        "value": 4.753104595275139,
+        "transform": "log1p",
+        "source": "estimated",
+        "class_logit_contribution": 0.3571602815898345
+      },
+      {
+        "concept": "FeretDiameter",
+        "model_value": 4.819277262589348,
+        "value": 122.87552893984717,
+        "transform": "log1p",
+        "source": "estimated",
+        "class_logit_contribution": 0.05169509033715235
+      },
+      {
+        "concept": "MinorAxisLength",
+        "model_value": 3.1573065803824663,
+        "value": 22.50719584344104,
+        "transform": "log1p",
+        "source": "estimated",
+        "class_logit_contribution": 0.5397906672960744
+      },
+      {
+        "concept": "Extent",
+        "model_value": 0.5578120734644096,
+        "value": 0.5578120734644096,
+        "transform": "identity",
+        "source": "estimated",
+        "class_logit_contribution": 0.10816360311329329
+      },
+      {
+        "concept": "Area_over_PerimeterSquared",
+        "model_value": 0.05192832824472895,
+        "value": 0.05192832824472895,
+        "transform": "identity",
+        "source": "estimated",
+        "class_logit_contribution": 0.00023935403151786536
+      },
+      {
+        "concept": "texture_entropy",
+        "model_value": 6.119593112498522,
+        "value": 6.119593112498522,
+        "transform": "identity",
+        "source": "estimated",
+        "class_logit_contribution": -0.01248491493172615
+      },
+      {
+        "concept": "texture_average_contrast",
+        "model_value": 73.77085124678412,
+        "value": 73.77085124678412,
+        "transform": "identity",
+        "source": "estimated",
+        "class_logit_contribution": 0.20971993821282486
+      },
+      {
+        "concept": "texture_average_gray_level",
+        "model_value": 123.75113998062909,
+        "value": 123.75113998062909,
+        "transform": "identity",
+        "source": "estimated",
+        "class_logit_contribution": 0.08700669273684958
+      },
+      {
+        "concept": "mirror_asymmetry_over_span",
+        "model_value": 0.03128355092380028,
+        "value": 0.03128355092380028,
+        "transform": "identity",
+        "source": "estimated",
+        "class_logit_contribution": 0.19423871785762042
+      },
+      {
+        "concept": "half_turn_asymmetry_over_span",
+        "model_value": 0.022816865979530084,
+        "value": 0.022816865979530084,
+        "transform": "identity",
+        "source": "estimated",
+        "class_logit_contribution": 0.38393555540888363
+      },
+      {
+        "concept": "quarter_turn_asymmetry_over_span",
+        "model_value": 0.08000417452961474,
+        "value": 0.08000417452961474,
+        "transform": "identity",
+        "source": "estimated",
+        "class_logit_contribution": 0.07664151689365392
+      },
+      {
+        "concept": "gray_level_skew",
+        "model_value": -0.6605778651237489,
+        "value": -0.6605778651237489,
+        "transform": "identity",
+        "source": "estimated",
+        "class_logit_contribution": 0.061859358388859476
+      },
+      {
+        "concept": "estimated_biovolume",
+        "model_value": 8.185752295635638,
+        "value": 3588.4429260365096,
+        "transform": "log1p",
+        "source": "estimated",
+        "class_logit_contribution": -0.08540792806980921
+      },
+      {
+        "concept": "grid_edge_density",
+        "model_value": 0.0016766085844139335,
+        "value": 0.0016766085844139335,
+        "transform": "identity",
+        "source": "calculated",
+        "class_logit_contribution": 0.052433494256063556
+      },
+      {
+        "concept": "grid_edge_alignment",
+        "model_value": 0.17585187948823103,
+        "value": 0.17585187948823103,
+        "transform": "identity",
+        "source": "calculated",
+        "class_logit_contribution": 1.6980285820452954
+      },
+      {
+        "concept": "grid_repetition_strength",
+        "model_value": 0.526722072602718,
+        "value": 0.526722072602718,
+        "transform": "identity",
+        "source": "calculated",
+        "class_logit_contribution": 0.18091201692270298
+      }
+    ],
+    "grid_384": [
+      {
+        "y": 0,
+        "x": 0,
+        "valid_pixels": 2304,
+        "local_values": {
+          "grid_edge_density": 0.0,
+          "grid_edge_alignment": 0.06810519032590781,
+          "grid_repetition_strength": 0.0940292259711705
+        }
+      },
+      {
+        "y": 0,
+        "x": 96,
+        "valid_pixels": 2304,
+        "local_values": {
+          "grid_edge_density": 0.0,
+          "grid_edge_alignment": 0.07724204760607323,
+          "grid_repetition_strength": 0.07774127668906453
+        }
+      },
+      {
+        "y": 96,
+        "x": 0,
+        "valid_pixels": 9216,
+        "local_values": {
+          "grid_edge_density": 0.0,
+          "grid_edge_alignment": 0.03565874938249771,
+          "grid_repetition_strength": 0.16516031343598403
+        }
+      },
+      {
+        "y": 96,
+        "x": 96,
+        "valid_pixels": 9216,
+        "local_values": {
+          "grid_edge_density": 0.0010850694444444445,
+          "grid_edge_alignment": 0.39588004064054405,
+          "grid_repetition_strength": 0.8408615782995967
+        }
+      },
+      {
+        "y": 0,
+        "x": 192,
+        "valid_pixels": 2304,
+        "local_values": {
+          "grid_edge_density": 0.0,
+          "grid_edge_alignment": 0.03670545329134756,
+          "grid_repetition_strength": 0.16482693354361522
+        }
+      },
+      {
+        "y": 0,
+        "x": 288,
+        "valid_pixels": 2304,
+        "local_values": {
+          "grid_edge_density": 0.002745995423340961,
+          "grid_edge_alignment": 0.4601299534850128,
+          "grid_repetition_strength": 0.4509244563144257
+        }
+      },
+      {
+        "y": 96,
+        "x": 192,
+        "valid_pixels": 9216,
+        "local_values": {
+          "grid_edge_density": 0.013020833333333334,
+          "grid_edge_alignment": 0.5847443964074452,
+          "grid_repetition_strength": 0.8447338779858692
+        }
+      },
+      {
+        "y": 96,
+        "x": 288,
+        "valid_pixels": 9216,
+        "local_values": {
+          "grid_edge_density": 0.001973684210526316,
+          "grid_edge_alignment": 0.10952757489389717,
+          "grid_repetition_strength": 0.7800160637191595
+        }
+      },
+      {
+        "y": 192,
+        "x": 0,
+        "valid_pixels": 9216,
+        "local_values": {
+          "grid_edge_density": 0.0,
+          "grid_edge_alignment": 0.13153649390882124,
+          "grid_repetition_strength": 0.8704024568093278
+        }
+      },
+      {
+        "y": 192,
+        "x": 96,
+        "valid_pixels": 9216,
+        "local_values": {
+          "grid_edge_density": 0.0,
+          "grid_edge_alignment": 0.13179267491157498,
+          "grid_repetition_strength": 0.7656539240331136
+        }
+      },
+      {
+        "y": 288,
+        "x": 0,
+        "valid_pixels": 2304,
+        "local_values": {
+          "grid_edge_density": 0.0,
+          "grid_edge_alignment": 0.1303886149363637,
+          "grid_repetition_strength": 0.8847496957257849
+        }
+      },
+      {
+        "y": 288,
+        "x": 96,
+        "valid_pixels": 2304,
+        "local_values": {
+          "grid_edge_density": 0.0,
+          "grid_edge_alignment": 0.11222971831523923,
+          "grid_repetition_strength": 0.23930719211185533
+        }
+      },
+      {
+        "y": 192,
+        "x": 192,
+        "valid_pixels": 9216,
+        "local_values": {
+          "grid_edge_density": 0.0,
+          "grid_edge_alignment": 0.07696239572439917,
+          "grid_repetition_strength": 0.34399979772204703
+        }
+      },
+      {
+        "y": 192,
+        "x": 288,
+        "valid_pixels": 9216,
+        "local_values": {
+          "grid_edge_density": 0.0,
+          "grid_edge_alignment": 0.030619555950458725,
+          "grid_repetition_strength": 0.13612748945800435
+        }
+      },
+      {
+        "y": 288,
+        "x": 192,
+        "valid_pixels": 2304,
+        "local_values": {
+          "grid_edge_density": 0.0,
+          "grid_edge_alignment": 0.05016563466356304,
+          "grid_repetition_strength": 0.06397161298033432
+        }
+      },
+      {
+        "y": 288,
+        "x": 288,
+        "valid_pixels": 2304,
+        "local_values": {
+          "grid_edge_density": 0.0,
+          "grid_edge_alignment": 0.1122210396271803,
+          "grid_repetition_strength": 0.10551050492006164
+        }
+      }
+    ]
+  },
+  "edit": {
+    "concept": "Eccentricity",
+    "value": 0.5,
+    "prediction": {
+      "class": "Chaetoceros_spp",
+      "class_probability": 0.9456775026435331,
+      "class_logit": 3.5299221666249583,
+      "class_intercept": 0.0,
+      "top_three": [
+        {
+          "class": "Chaetoceros_spp",
+          "probability": 0.9456775026435331
+        },
+        {
+          "class": "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus",
+          "probability": 0.041919839238311274
+        },
+        {
+          "class": "Asterionellopsis_cf._glacialis",
+          "probability": 0.010111016391032563
+        }
+      ],
+      "concepts": [
+        {
+          "concept": "Area",
+          "model_value": 6.3911776040074555,
+          "value": 595.5586760987633,
+          "transform": "log1p",
+          "source": "estimated",
+          "class_logit_contribution": -0.18389577937948426
+        },
+        {
+          "concept": "Eccentricity",
+          "model_value": 0.5,
+          "value": 0.5,
+          "transform": "identity",
+          "source": "user_edit",
+          "class_logit_contribution": -0.7504636665175277
+        },
+        {
+          "concept": "Solidity",
+          "model_value": 0.8469968699961313,
+          "value": 0.8469968699961313,
+          "transform": "identity",
+          "source": "estimated",
+          "class_logit_contribution": 0.5603495864328791
+        },
+        {
+          "concept": "numBlobs",
+          "model_value": 1.7497396387127795,
+          "value": 4.753104595275139,
+          "transform": "log1p",
+          "source": "estimated",
+          "class_logit_contribution": 0.3571602815898345
+        },
+        {
+          "concept": "FeretDiameter",
+          "model_value": 4.819277262589348,
+          "value": 122.87552893984717,
+          "transform": "log1p",
+          "source": "estimated",
+          "class_logit_contribution": 0.05169509033715235
+        },
+        {
+          "concept": "MinorAxisLength",
+          "model_value": 3.1573065803824663,
+          "value": 22.50719584344104,
+          "transform": "log1p",
+          "source": "estimated",
+          "class_logit_contribution": 0.5397906672960744
+        },
+        {
+          "concept": "Extent",
+          "model_value": 0.5578120734644096,
+          "value": 0.5578120734644096,
+          "transform": "identity",
+          "source": "estimated",
+          "class_logit_contribution": 0.10816360311329329
+        },
+        {
+          "concept": "Area_over_PerimeterSquared",
+          "model_value": 0.05192832824472895,
+          "value": 0.05192832824472895,
+          "transform": "identity",
+          "source": "estimated",
+          "class_logit_contribution": 0.00023935403151786536
+        },
+        {
+          "concept": "texture_entropy",
+          "model_value": 6.119593112498522,
+          "value": 6.119593112498522,
+          "transform": "identity",
+          "source": "estimated",
+          "class_logit_contribution": -0.01248491493172615
+        },
+        {
+          "concept": "texture_average_contrast",
+          "model_value": 73.77085124678412,
+          "value": 73.77085124678412,
+          "transform": "identity",
+          "source": "estimated",
+          "class_logit_contribution": 0.20971993821282486
+        },
+        {
+          "concept": "texture_average_gray_level",
+          "model_value": 123.75113998062909,
+          "value": 123.75113998062909,
+          "transform": "identity",
+          "source": "estimated",
+          "class_logit_contribution": 0.08700669273684958
+        },
+        {
+          "concept": "mirror_asymmetry_over_span",
+          "model_value": 0.03128355092380028,
+          "value": 0.03128355092380028,
+          "transform": "identity",
+          "source": "estimated",
+          "class_logit_contribution": 0.19423871785762042
+        },
+        {
+          "concept": "half_turn_asymmetry_over_span",
+          "model_value": 0.022816865979530084,
+          "value": 0.022816865979530084,
+          "transform": "identity",
+          "source": "estimated",
+          "class_logit_contribution": 0.38393555540888363
+        },
+        {
+          "concept": "quarter_turn_asymmetry_over_span",
+          "model_value": 0.08000417452961474,
+          "value": 0.08000417452961474,
+          "transform": "identity",
+          "source": "estimated",
+          "class_logit_contribution": 0.07664151689365392
+        },
+        {
+          "concept": "gray_level_skew",
+          "model_value": -0.6605778651237489,
+          "value": -0.6605778651237489,
+          "transform": "identity",
+          "source": "estimated",
+          "class_logit_contribution": 0.061859358388859476
+        },
+        {
+          "concept": "estimated_biovolume",
+          "model_value": 8.185752295635638,
+          "value": 3588.4429260365096,
+          "transform": "log1p",
+          "source": "estimated",
+          "class_logit_contribution": -0.08540792806980921
+        },
+        {
+          "concept": "grid_edge_density",
+          "model_value": 0.0016766085844139335,
+          "value": 0.0016766085844139335,
+          "transform": "identity",
+          "source": "calculated",
+          "class_logit_contribution": 0.052433494256063556
+        },
+        {
+          "concept": "grid_edge_alignment",
+          "model_value": 0.17585187948823103,
+          "value": 0.17585187948823103,
+          "transform": "identity",
+          "source": "calculated",
+          "class_logit_contribution": 1.6980285820452954
+        },
+        {
+          "concept": "grid_repetition_strength",
+          "model_value": 0.526722072602718,
+          "value": 0.526722072602718,
+          "transform": "identity",
+          "source": "calculated",
+          "class_logit_contribution": 0.18091201692270298
+        }
+      ]
+    }
+  }
+}

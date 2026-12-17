@@ -1,0 +1,10 @@
+{
+  "action": "remove regenerable DA spatial feature cache for architecture 2 storage",
+  "target": "C:\\Users\\prune\\OneDrive\\Desktop\\XAI CBM STUFF\\XAI CBM Coalations\\MorphoShift_Master\\prelock\\runs\\002_swin_features\\features.npy",
+  "bytes": 4465112192,
+  "sha256": "ABFBBACE2C50ADC166E4C6ADAE14635514153D4F0906F9BAC65A95960EC92910",
+  "source_manifest": "MorphoShift_Master\\prelock\\data\\manifest.csv",
+  "encoder_weights": "MorphoShift_Master\\prelock\\cache\\torch\\hub\\checkpoints\\swin_t-704ceda3.pth",
+  "config": "MorphoShift_Master\\prelock\\runs\\002_swin_features\\config.json",
+  "source_images_preserved": true
+}

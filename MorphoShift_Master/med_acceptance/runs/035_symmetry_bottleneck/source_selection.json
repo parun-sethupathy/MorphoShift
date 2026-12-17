@@ -1,0 +1,7 @@
+{
+  "base_macro_f1": 0.8751118274708475,
+  "expanded_macro_f1": 0.8837172718015167,
+  "fold_wins": 3,
+  "qualified": true,
+  "criteria": "at least .005 pooled gain and two winning folds"
+}

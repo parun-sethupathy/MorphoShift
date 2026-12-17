@@ -1,0 +1,41 @@
+{
+ "model": "LIB-R4 v2",
+ "run": "108_lib_r4_v2_freeze",
+ "frozen": "2026-12-06",
+ "source_config": "run 106 combo_ns",
+ "files": {
+  "MorphoShift_Master/med_acceptance/runs/108_lib_r4_v2_freeze/AMENDMENT.md": "c75df6b651c79b226d97900ae270216296575a37a7646345e6d7a8437bb719dc",
+  "MorphoShift_Master/med_acceptance/runs/108_lib_r4_v2_freeze/run.py": "b88f49268a2e6b10ca6aa99dd1bdd3a53d18499911e54074ec0f060f5463f066",
+  "MorphoShift_Master/med_acceptance/runs/108_lib_r4_v2_freeze/models.joblib": "73e148a792e772ab665da0e8e0dd83131304ebe13ee963779f150b6639140e40",
+  "MorphoShift_Master/med_acceptance/runs/105_glass_box_ablation/run.py": "3ec9b43edc9b0fd19ec9e16d96bad08f22f4c6837e86cd1f15f7b16270d22e6f",
+  "MorphoShift_Master/med_acceptance/runs/103_measurement_repair/run.py": "c059808b13152a20e04efdc86f52f426b476af4ca6ccbcaf9d492a54efa6e73e",
+  "MorphoShift_Master/med_acceptance/runs/103_measurement_repair/library_v3.py": "b1467b7273cb437b9f315e4c3f1c3f6ce445257aca052558f0460c4a37019394",
+  "research/novelty_search/step3/library.py": "56867d331c1454a4d95ac9cd0e411ccceb16e9413ef1d13db011f3ad61242d2c",
+  "research/novelty_search/step3/pilots.py": "deb069a8642820b45e92492e7d5a49e2e4556b26ed9ef95022e0e70d5adefd44",
+  "MorphoShift_Master/med_acceptance/runs/097_reserved_test/evaluate.py": "ed22580f99ee8876fcd4d3d1c34f5571005dee74b1a29d58dd0a70b81b6a8aa4",
+  "MorphoShift_Master/med_acceptance/runs/108_lib_r4_v2_freeze/work/equiv_clean.npz": "ae2eb13b02399a995ddd2a1c3510cdbc7d08c9aca794a0b364c7cb898f383f61",
+  "MorphoShift_Master/med_acceptance/runs/108_lib_r4_v2_freeze/work/equiv_noise03.npz": "8d6473996649560ed29916dd988b8ad08d1127dd51c2f0240908ff9c6a648dd7",
+  "MorphoShift_Master/med_acceptance/runs/108_lib_r4_v2_freeze/work/g8_corr.json": "d1029768f5ad6231af81559e6f1ab477909209c2ee200225c9537bf02de1334b"
+ },
+ "checks": {
+  "matrices_identical_to_run105": true,
+  "n_terms": 53,
+  "pairs": [
+   "MinorAxisLength & efd_entropy",
+   "grid_edge_alignment & grid_repetition_strength",
+   "grid_repetition_strength & efd_h4"
+  ],
+  "pairs_allowed": true,
+  "declared_curves_non_monotonic": 0,
+  "declared_curves_present": 10,
+  "in_sample_macro_f1_estimate_view_sanity_only": 94.9,
+  "copied_from_run105": {
+   "equiv_clean.npz": "ae2eb13b02399a995ddd2a1c3510cdbc7d08c9aca794a0b364c7cb898f383f61",
+   "equiv_noise03.npz": "8d6473996649560ed29916dd988b8ad08d1127dd51c2f0240908ff9c6a648dd7",
+   "g8_corr.json": "d1029768f5ad6231af81559e6f1ab477909209c2ee200225c9537bf02de1334b"
+  }
+ },
+ "held_out_evaluated": false,
+ "development_scored": false,
+ "reserved_accessed": false
+}

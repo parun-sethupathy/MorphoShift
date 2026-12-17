@@ -1,0 +1,31 @@
+{
+ "n": 500,
+ "n_valid": 500,
+ "estimator_input_check_max_abs_diff_vs_frozen_encode": 0.022317886352539062,
+ "mask_area_share_mean": 0.0807,
+ "mask_area_share_dilated_mean": 0.2098,
+ "cam": {
+  "inside_mean": 0.2319,
+  "inside_median": 0.2389,
+  "ratio_to_area_median": 3.004,
+  "share_of_crops_above_chance": 0.996
+ },
+ "cam_dil": {
+  "inside_mean": 0.4132,
+  "inside_median": 0.4171,
+  "ratio_to_area_median": 2.01,
+  "share_of_crops_above_chance": 0.99
+ },
+ "gxi": {
+  "inside_mean": 0.0363,
+  "inside_median": 0.0308,
+  "ratio_to_area_median": 0.414,
+  "share_of_crops_above_chance": 0.0
+ },
+ "gxi_dil": {
+  "inside_mean": 0.1513,
+  "inside_median": 0.1458,
+  "ratio_to_area_median": 0.718,
+  "share_of_crops_above_chance": 0.038
+ }
+}

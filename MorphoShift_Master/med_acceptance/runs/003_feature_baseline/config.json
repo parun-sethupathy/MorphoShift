@@ -1,0 +1,108 @@
+{
+  "source_sha256": "3fc88c663034296957ac75c75838a726e599ed750901a2b2dc42a28e8ca68e63",
+  "seed": 42,
+  "split": "5-fold stratified by class, grouped by full IFCB recording session; fold 0 reserved, fold 1 development, 2-4 train",
+  "class_rule": "Top 15 training-frequency categories, selected before feature scores",
+  "concepts": {
+    "V4": [
+      "Area",
+      "Eccentricity",
+      "Solidity",
+      "numBlobs"
+    ],
+    "V2": [
+      "texture_entropy"
+    ]
+  },
+  "transform": "log1p Area and numBlobs; other features unchanged",
+  "excluded_degenerate": 2,
+  "roles": {
+    "train": 29708,
+    "development": 9629,
+    "reserved_test": 9206
+  },
+  "sessions_by_role": {
+    "development": 142,
+    "reserved_test": 143,
+    "train": 479
+  },
+  "class_counts": {
+    "Chaetoceros_spp": {
+      "development": 2225,
+      "reserved_test": 2420,
+      "train": 8048
+    },
+    "Asterionellopsis_cf._glacialis": {
+      "development": 1096,
+      "reserved_test": 1099,
+      "train": 3351
+    },
+    "Leptocylindrus_spp": {
+      "development": 768,
+      "reserved_test": 655,
+      "train": 2664
+    },
+    "Centric_diatoms": {
+      "development": 709,
+      "reserved_test": 566,
+      "train": 1823
+    },
+    "Thalassionema_spp": {
+      "development": 611,
+      "reserved_test": 585,
+      "train": 1749
+    },
+    "Hemiaulus_hauckii_Hemiaulus_sinensis": {
+      "development": 531,
+      "reserved_test": 545,
+      "train": 1575
+    },
+    "Haslea_silbo": {
+      "development": 478,
+      "reserved_test": 495,
+      "train": 1519
+    },
+    "Cryptophyceae": {
+      "development": 295,
+      "reserved_test": 400,
+      "train": 1327
+    },
+    "Tenuicylindrus_belgicus": {
+      "development": 479,
+      "reserved_test": 425,
+      "train": 1317
+    },
+    "Pseudo-nitzschia_spp._2_cells": {
+      "development": 368,
+      "reserved_test": 389,
+      "train": 1194
+    },
+    "Proboscia_spp._Rhizosolenia_spp": {
+      "development": 366,
+      "reserved_test": 369,
+      "train": 1142
+    },
+    "Thalassiosira_gravida": {
+      "development": 794,
+      "reserved_test": 489,
+      "train": 1129
+    },
+    "Chaetoceros_curvisetus_Chaetoceros_pseudocurvisetus": {
+      "development": 317,
+      "reserved_test": 338,
+      "train": 1035
+    },
+    "Pyramimonas_spp": {
+      "development": 295,
+      "reserved_test": 135,
+      "train": 953
+    },
+    "Lauderia_annulata": {
+      "development": 297,
+      "reserved_test": 296,
+      "train": 882
+    }
+  },
+  "acceptance_gate": "development macro-F1 >= 0.40 for additive EBM and no label leakage in the five inputs; this is a feasibility gate, not a paper benchmark",
+  "reserved_test_evaluated": false
+}

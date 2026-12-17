@@ -1,0 +1,43 @@
+{
+  "title": "MedPlanktonSet -  A dataset of labeled IFCB images from the Mediterranean Sea",
+  "doi": "10.5281/zenodo.15471023",
+  "publication_date": "2025-06-05",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Mente MS & Houliez E",
+      "affiliation": "Stazione Zoologica Anton Dohrn"
+    },
+    {
+      "name": "Scalco E.",
+      "affiliation": "Stazione Zoologica Anton Dohrn"
+    },
+    {
+      "name": "Roselli L.",
+      "affiliation": "Stazione Zoologica Anton Dohrn"
+    },
+    {
+      "name": "Sarno D.",
+      "affiliation": "Stazione Zoologica Anton Dohrn"
+    }
+  ],
+  "resource_type": {
+    "title": "Dataset",
+    "type": "dataset"
+  },
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "relations": {
+    "version": [
+      {
+        "index": 0,
+        "is_last": true,
+        "parent": {
+          "pid_type": "recid",
+          "pid_value": "15471022"
+        }
+      }
+    ]
+  }
+}
