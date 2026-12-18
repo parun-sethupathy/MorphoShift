@@ -1,7 +1,8 @@
 # MorphoShift: NAMED, a glass-box decision layer for IFCB plankton classification
 
 This repository has the code, the run protocols and the result files behind the paper submitted to
-*Artificial Intelligence Review* (Springer). The citation is added once the paper is published.
+*Artificial Intelligence Review* (Springer). The citation is added once the paper is published. This release (v3.2) is
+archived in Zenodo: https://doi.org/10.5281/zenodo.25368499.
 
 NAMED (named measurement additive model with estimated day priors) classifies Imaging FlowCytobot (IFCB)
 plankton images. Its decision layer is an explainable boosting machine (EBM) over named
@@ -52,7 +53,8 @@ the trained models. You cannot recompute the named measurements, so you cannot r
   lines). It is available on reasonable request from the corresponding author named in the paper. `WITHHELD.md` lists each file with its SHA-256 hash.
 
 - Images and measurement tables. Get the images from their sources (below).
-- Held-out prediction files. These and the per-crop measurement tables will be in the Zenodo deposit given in the paper.
+- Held-out prediction files and the per-crop measurement tables. They are available on reasonable request from the
+  corresponding author named in the paper.
 - Run 097 (the first sealed test), the split manifest and the sealed prediction file of run 132.
 
 ## The trained model
